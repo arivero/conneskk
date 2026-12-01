@@ -4476,6 +4476,37 @@ checked_by(magnetic_period_finite_vertex, gpt_6_2_sol, by_hand).
 checked_by(magnetic_period_finite_vertex, gpt_6_2_sol, python("Independent harmonic-source quadrature and residual energy using the Result 92 neutral pencil at Galerkin degrees 6, 8 and 12.")).
 addresses(t13, magnetic_period_finite_vertex).
 
+%% Fourth-colour vector transfer in the round chiral interval.
+hypothesis(fourth_colour_scalar_domain, "Minimal complex adjoint scalar action of 89.2 with the E46 component retained at both walls under its natural first-order Robin domain. A small definite-weight expectation and positive gap for the other nongluonic vectors of the initial weak-broken member.").
+hypothesis(fourth_colour_vector_domain, "Round sphere, uniform Cartan gradient, degree-zero E_i4 massive vector with both external walls Dirichlet, positive chiral zero-mode profiles, and minimal common bulk gauge kinetic term with no extra source contacts.").
+claim(fourth_colour_fractional_scalar, proposition, conditional, "Proposition 111.1", "A Robin E46 root scalar has weak spin one half and zero hypercharge. Its expectation leaves exactly colour inside the previous connected colour-photon group, lifts the photon at leading order, and has zero first projected Dirac mass insertion.").
+source(fourth_colour_fractional_scalar, 'results/111_fourth_colour_current_on_the_chiral_interval.md', 'the-electric-charge-of-the-interval').
+depends(fourth_colour_fractional_scalar, k3_ade_charge_embedding).
+depends(fourth_colour_fractional_scalar, ade_interval_yukawa).
+depends(fourth_colour_fractional_scalar, hyp(fourth_colour_scalar_domain)).
+attempted_by(fourth_colour_fractional_scalar, gpt_6_2_astra).
+checked_by(fourth_colour_fractional_scalar, gpt_6_2_astra, by_hand).
+checked_by(fourth_colour_fractional_scalar, gpt_6_2_sol, by_hand).
+addresses(t18, fourth_colour_fractional_scalar).
+
+claim(fourth_colour_vector_transfer, proposition, conditional, "Proposition 111.2 and Corollary 111.3", "The mixed fourth-colour vector transfer is a positive Dirichlet Green pairing with a sphere-constant exchange and an unavoidable first pole. At zero ordinary Higgs expectation, reflected left and right profiles equate the projected electron and neutrino transfer at all spacelike momenta and remove the even Dirichlet levels.").
+source(fourth_colour_vector_transfer, 'results/111_fourth_colour_current_on_the_chiral_interval.md', 'the-complete-vector-exchange-between-opposite-chiralities').
+depends(fourth_colour_vector_transfer, ade_interval_yukawa).
+depends(fourth_colour_vector_transfer, hyp(fourth_colour_vector_domain)).
+attempted_by(fourth_colour_vector_transfer, gpt_6_2_astra).
+checked_by(fourth_colour_vector_transfer, gpt_6_2_astra, by_hand).
+checked_by(fourth_colour_vector_transfer, gpt_6_2_sol, by_hand).
+addresses(t13, fourth_colour_vector_transfer).
+addresses(t18, fourth_colour_vector_transfer).
+
+claim(fourth_colour_finite_coefficients, claim, numerical, "Result 111, two fixed slabs", "At the two recorded Cartan slabs the fourth-colour coefficients in g3-squared times radius-squared units are (1.822251,1.579643) and (0.963044,0.843497) for neutrino and electron.").
+source(fourth_colour_finite_coefficients, 'results/111_fourth_colour_current_on_the_chiral_interval.md', 'the-complete-vector-exchange-between-opposite-chiralities').
+depends(fourth_colour_finite_coefficients, fourth_colour_vector_transfer).
+attempted_by(fourth_colour_finite_coefficients, gpt_6_2_astra).
+checked_by(fourth_colour_finite_coefficients, gpt_6_2_astra, python).
+checked_by(fourth_colour_finite_coefficients, gpt_6_2_sol, python("Independent Dirichlet boundary-value solve and Gauss-Legendre profiles on the two slabs and the reflected member.")).
+addresses(t13, fourth_colour_finite_coefficients).
+
 %% Volume-normalized curvature residues on closed manifolds.
 hypothesis(curvature_volume_normalization, "Calibrate the residue at the leading pole to Riemannian volume per fibre rank. Use the same factor at the curvature pole.").
 hypothesis(curvature_kinetic_reference, "Subtract the residue of the Levi-Civita connection Laplacian on the same spinors, or compare the full form trace with degree zero on the de Rham particle.").
