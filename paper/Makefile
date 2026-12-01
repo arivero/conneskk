@@ -8,7 +8,10 @@ LECTURE_PDFS = $(LECTURES:%=%.pdf) $(LECTURES:%=%_mobile.pdf)
 LECTURE_PLOTS = $(addprefix plots/lecture-,worldsheet.pdf circle-spectrum.pdf interval-window.pdf fibre-winding.pdf m-circle.pdf phase-torus.pdf)
 SUMMER_PLOTS = $(addprefix plots/summer-,window.pdf shared-circle.pdf running.pdf soft-mode.pdf)
 .PHONY: all lecture supplement supplements html docs clean
-all: $(PAPERS:%=%.pdf) $(PAPERS:%=%_mobile.pdf) $(LECTURE_PDFS)
+all: $(PAPERS:%=%.pdf) $(PAPERS:%=%_mobile.pdf) $(LECTURE_PDFS) ../docs/magnetic_period_response.pdf
+
+../docs/magnetic_period_response.pdf: ../results/110_quark_sources_and_the_magnetic_period.md
+	pandoc $< --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=22mm -V colorlinks=true -o $@
 
 define build
 	pdflatex -interaction=nonstopmode $(2) $(3) >/dev/null || true

@@ -4447,6 +4447,35 @@ attempted_by(gh29_current_profile_difference, codex_gpt_6).
 checked_by(gh29_current_profile_difference, terra_6_1, by_hand).
 addresses(t18, gh29_current_profile_difference).
 
+%% Constant quark sources and the magnetic period on the two tensor branches.
+hypothesis(magnetic_period_qcd_source, "Four-dimensional positive-mass QCD at a smooth minimum with positive susceptibility. The independent ordinary pseudoscalar source is aligned with its mass, and each pinning potential and the mirror threshold is source independent.").
+hypothesis(magnetic_period_pinning, "Nonzero unit electric sheet harmonic and no additional shift breaking on the minimal charge-fourteen tensor completion.").
+hypothesis(magnetic_period_pole_limit, "Electric surface mode much heavier than the QCD pole, minimal kinematics and fermion lifts, and the two central 500 GeV fits of 92.").
+
+claim(magnetic_period_source, proposition, conditional, "Proposition 110.1 and Corollary 110.2", "For mass-aligned constant quark sources the relaxed response is the relaxed colour curvature divided by the source mass. The unit electric harmonic and minimal tensor colour angle force the magnetic phase to advance by minus the applied strong or quark mass angle while this curvature vanishes.").
+source(magnetic_period_source, 'results/110_quark_sources_and_the_magnetic_period.md', 'constant-sources-and-the-equilibrium-period').
+depends(magnetic_period_source, root_qcd_angle).
+depends(magnetic_period_source, tensor_sphere_pushforward).
+depends(magnetic_period_source, wrapped_string_phase_potential).
+depends(magnetic_period_source, hyp(magnetic_period_qcd_source)).
+depends(magnetic_period_source, hyp(magnetic_period_pinning)).
+attempted_by(magnetic_period_source, gpt_6_2_astra).
+checked_by(magnetic_period_source, gpt_6_2_astra, by_hand).
+checked_by(magnetic_period_source, gpt_6_2_sol, by_hand).
+addresses(t13, magnetic_period_source).
+
+claim(magnetic_period_finite_vertex, claim, numerical, "Result 110, finite magnetic phase projection", "At the two 500 GeV inverse solutions, the strongly electric-pinned magnetic phase has radii 165.6680 and 165.9560 GeV but signed electron vertices per mass -0.000359262 and -0.0000720840 per GeV in the stated orientation.").
+source(magnetic_period_finite_vertex, 'results/110_quark_sources_and_the_magnetic_period.md', 'the-kinetic-cost-of-magnetic-compensation').
+depends(magnetic_period_finite_vertex, magnetic_period_source).
+depends(magnetic_period_finite_vertex, dual_tensor_finite_fit).
+depends(magnetic_period_finite_vertex, dual_tensor_transverse_pencil).
+depends(magnetic_period_finite_vertex, hyp(magnetic_period_pole_limit)).
+attempted_by(magnetic_period_finite_vertex, gpt_6_2_astra).
+checked_by(magnetic_period_finite_vertex, gpt_6_2_astra, python).
+checked_by(magnetic_period_finite_vertex, gpt_6_2_sol, by_hand).
+checked_by(magnetic_period_finite_vertex, gpt_6_2_sol, python("Independent harmonic-source quadrature and residual energy using the Result 92 neutral pencil at Galerkin degrees 6, 8 and 12.")).
+addresses(t13, magnetic_period_finite_vertex).
+
 %% Volume-normalized curvature residues on closed manifolds.
 hypothesis(curvature_volume_normalization, "Calibrate the residue at the leading pole to Riemannian volume per fibre rank. Use the same factor at the curvature pole.").
 hypothesis(curvature_kinetic_reference, "Subtract the residue of the Levi-Civita connection Laplacian on the same spinors, or compare the full form trace with degree zero on the de Rham particle.").
