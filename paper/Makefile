@@ -8,12 +8,15 @@ LECTURE_PDFS = $(LECTURES:%=%.pdf) $(LECTURES:%=%_mobile.pdf)
 LECTURE_PLOTS = $(addprefix plots/lecture-,worldsheet.pdf circle-spectrum.pdf interval-window.pdf fibre-winding.pdf m-circle.pdf phase-torus.pdf)
 SUMMER_PLOTS = $(addprefix plots/summer-,window.pdf shared-circle.pdf running.pdf soft-mode.pdf)
 .PHONY: all lecture supplement supplements html docs clean
-all: $(PAPERS:%=%.pdf) $(PAPERS:%=%_mobile.pdf) $(LECTURE_PDFS) ../docs/magnetic_period_response.pdf ../docs/interval_leptoquark_current.pdf
+all: $(PAPERS:%=%.pdf) $(PAPERS:%=%_mobile.pdf) $(LECTURE_PDFS) ../docs/magnetic_period_response.pdf ../docs/interval_leptoquark_current.pdf ../docs/hopf_angular_current.pdf
 
 ../docs/magnetic_period_response.pdf: ../results/110_quark_sources_and_the_magnetic_period.md
 	pandoc $< --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=22mm -V colorlinks=true -o $@
 
 ../docs/interval_leptoquark_current.pdf: ../results/111_fourth_colour_current_on_the_chiral_interval.md
+	pandoc $< --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=22mm -V colorlinks=true -o $@
+
+../docs/hopf_angular_current.pdf: ../results/112_restored_hopf_current_and_angular_threshold.md
 	pandoc $< --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=22mm -V colorlinks=true -o $@
 
 define build

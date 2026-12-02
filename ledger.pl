@@ -4507,6 +4507,51 @@ checked_by(fourth_colour_finite_coefficients, gpt_6_2_astra, python).
 checked_by(fourth_colour_finite_coefficients, gpt_6_2_sol, python("Independent Dirichlet boundary-value solve and Gauss-Legendre profiles on the two slabs and the reflected member.")).
 addresses(t13, fourth_colour_finite_coefficients).
 
+%% Matter currents on the restored spin Hopf branch.
+hypothesis(hopf_round_matter_sources, "The minimal transverse spin Hopf action and the two-period quotient tensor of 97, with its prescribed horizontal degree-two doublets, one colour average, equal weak roots and no independent source contact.").
+hypothesis(hopf_normalized_dissolution, "Keep the common Einstein coefficient and its four-dimensional reduction, the colour and auxiliary norms, the locking stiffness and the six-dimensional tensor coefficient fixed at one finite member as the equal-root sphere dissolves.").
+
+claim(hopf_current_translation, theorem, conditional, "Theorem 112.1", "Three times each triplet quark-minus-lepton exchange equals the singlet exchange translated by two divided by the squared weak radius. The first azimuthal pole has residue four over 27 IY in each normalized current.").
+source(hopf_current_translation, 'results/112_restored_hopf_current_and_angular_threshold.md', 'two-matter-currents-at-restoration').
+depends(hopf_current_translation, hopf_transverse_current_pencil).
+depends(hopf_current_translation, helical_probe_current).
+depends(hopf_current_translation, hyp(hopf_round_matter_sources)).
+attempted_by(hopf_current_translation, gpt_6_2_astra).
+checked_by(hopf_current_translation, gpt_6_2_astra, by_hand).
+checked_by(hopf_current_translation, terra_6_1, partial("3 December: round harmonic averages, common pencils, factor 1/3 and pole residue 4/(27 IY), conditional on the supplied current forms and source normalization")).
+addresses(t14, hopf_current_translation).
+addresses(t18, hopf_current_translation).
+
+claim(hopf_angular_gravity_scale, corollary, conditional, "Corollary 112.2", "The sourced angular gap squared is four thirds of the squared reduced Planck mass divided by the tensor-subtracted weak norm. The exact broken photon norm bounds the azimuthal scalar mass from below near restoration in Planck units.").
+source(hopf_angular_gravity_scale, 'results/112_restored_hopf_current_and_angular_threshold.md', 'absolute-scale-of-the-azimuthal-pole').
+depends(hopf_angular_gravity_scale, hopf_current_translation).
+depends(hopf_angular_gravity_scale, dual_tensor_round_poles).
+depends(hopf_angular_gravity_scale, dual_tensor_photon_cost).
+depends(hopf_angular_gravity_scale, hopf_supported_spin_product).
+attempted_by(hopf_angular_gravity_scale, gpt_6_2_astra).
+checked_by(hopf_angular_gravity_scale, gpt_6_2_astra, by_hand).
+checked_by(hopf_angular_gravity_scale, terra_6_1, partial("3 December: eliminate the period area using the tensor product/ratio and M4 squared equals 2CV; checked the broken-side AM-GM inequality under the supplied quadratic reduction")).
+addresses(t14, hopf_angular_gravity_scale).
+
+claim(hopf_current_w_correction, proposition, conditional, "Proposition 112.3", "At positive spacelike momentum the neutral translation defect is of order W mass to the fourth. In the charged channels its leading value is 18 IW times the squared W mass times the squared propagated Hopf amplitude.").
+source(hopf_current_w_correction, 'results/112_restored_hopf_current_and_angular_threshold.md', 'the-leading-correction-from-a-massive-w').
+depends(hopf_current_w_correction, hopf_current_translation).
+depends(hopf_current_w_correction, rooted_current_projection).
+depends(hopf_current_w_correction, hyp(hopf_normalized_dissolution)).
+attempted_by(hopf_current_w_correction, gpt_6_2_astra).
+checked_by(hopf_current_w_correction, gpt_6_2_astra, by_hand).
+checked_by(hopf_current_w_correction, terra_6_1, partial("3 December: squared gradient projection 1/6 and surviving charged half give 18 IW from the supplied W mass normalization, conditional on the perturbation expansion")).
+addresses(t14, hopf_current_w_correction).
+
+claim(hopf_current_translation_test, claim, numerical, "Result 112, registered current comparisons", "The fixed finite fit gives an angular endpoint mass of 8.94425 TeV and a maximum finite error of 0.037 percent in the held-out translation ratios. Two further shapes give charged slope coefficients 42.2726 through 42.2768 versus the prediction 42.2772.").
+source(hopf_current_translation_test, 'results/112_restored_hopf_current_and_angular_threshold.md', 'comparison-with-the-finite-weak-fit').
+depends(hopf_current_translation_test, hopf_current_w_correction).
+depends(hopf_current_translation_test, hopf_finite_current_fit).
+attempted_by(hopf_current_translation_test, gpt_6_2_astra).
+checked_by(hopf_current_translation_test, gpt_6_2_astra, python).
+checked_by(hopf_current_translation_test, terra_6_1, python("independent degree-10 replay of the finite-current and charged-slope comparisons")).
+addresses(t14, hopf_current_translation_test).
+
 %% Volume-normalized curvature residues on closed manifolds.
 hypothesis(curvature_volume_normalization, "Calibrate the residue at the leading pole to Riemannian volume per fibre rank. Use the same factor at the curvature pole.").
 hypothesis(curvature_kinetic_reference, "Subtract the residue of the Levi-Civita connection Laplacian on the same spinors, or compare the full form trace with degree zero on the de Rham particle.").
