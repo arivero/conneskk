@@ -13,6 +13,10 @@
 
 The November review of the existing results reproduced the three finite fits and checked the constrained fluctuation operators. The weak inverse is local near the round limit. Its analytic neighbourhood has no certified numerical size at the fitted point. [Fit and operator checks](paper/NUMERICAL_CHECKS.md) · [Compact-sphere inverse](results/78_finite_weak_pole_and_current_match.md#compact-sphere-regularity-of-the-finite-inverse)
 
+## Fixed-input orbifold comparison from the QFTbook chapter
+
+The gauge–Higgs unification chapter raises the possibility that a heavy tower leaves a finite contribution to the weak pole ratio when the interval shrinks. The endpoint programme can test this on an independent family. Start with a flat $SU(3)$ theory on $S^1/\mathbb Z_2$, choose the same $SU(2)\times U(1)$ parity at both walls, a constant broken-direction $A_5$ background, and a single canonical bulk kinetic term. Hold $m_W$ and the canonically normalized four-dimensional gauge coupling fixed as $R$ varies. Solve the full adjoint pole spectrum with its orbifold parities. Compare the light pole ratio to the zero-mode result in the same normalization. Then introduce one specified boundary kinetic term with an independently fixed coefficient and repeat the comparison. A finite threshold surviving these matching conditions would identify the extra physical input responsible for nondecoupling. A ratio already present in the $SU(3)$ generator normalization belongs to the tree-level baseline. The position and residues of the matter-visible poles in result 112 provide the corresponding current test on the spin Hopf parent. [Source chapter](https://github.com/arivero/QFTbook/blob/3f709bd72b461d8dbf14fc53b11bb97566f0374e/monograph/tex/volumes/volume_xii/chapter12_kaluza_klein_gauge_higgs_unification.tex#L327-L346) · [Hopf current](results/112_restored_hopf_current_and_angular_threshold.md)
+
 ## The question
 
 The intermediate "D = 10" object is the almost-commutative geometry M^4 x F_SM: KO-dimension 4 + 6 = 10 mod 8. The programme claims two limits of it.
