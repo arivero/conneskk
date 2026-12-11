@@ -4605,6 +4605,32 @@ checked_by(gh32_radion_sign, terra_6_1, partial("Homogeneous kinetic form, 4/7 t
 addresses(t18, gh32_radion_sign).
 
 
+%% The chiral interval at a fixed weak pole.
+hypothesis(gh33_interval_action, "Two full complex probes of 89.2 with opposite untargeted wall signs, colour and Y Neumann fields, horizontal rotation kinetic coefficient, two normalized root expectations and the prescribed coupling retunings of issue 33.").
+hypothesis(gh33_finite_data, "Fixed length, exterior crossing with a pinned Gaussian or vanishing matter-gradient coefficients with complementary signs on the linked roots. The limiting pole fits have positive rotation stiffness.").
+
+claim(gh33_chiral_threshold, theorem, conditional, "Theorem 33.1", "At fixed weak pole and vertex with d squared=kappa log(1/(mu r)), the first extra mass is asymptotic to sqrt(2d) pi^(-1/4) exp(-d squared/2)/r for 0<kappa<8/3. Extra weak poles leave fixed windows, yet the free electric cut has squared charge sum eight per family for 2<kappa<8/3.").
+source(gh33_chiral_threshold, 'results/issues/33.md', 'the-complementary-fermion-spectrum').
+depends(gh33_chiral_threshold, hyp(gh33_interval_action)).
+depends(gh33_chiral_threshold, ade_interval_yukawa).
+depends(gh33_chiral_threshold, interval_mass_green).
+attempted_by(gh33_chiral_threshold, gpt_6_3_astra).
+checked_by(gh33_chiral_threshold, terra_6_1, partial("Inverse Gaussian normalization, exponents, charges and multiplicities, free cut, calibrated pole and continuity argument under the specified regularity estimates.")).
+addresses(t11, gh33_chiral_threshold).
+addresses(t18, gh33_chiral_threshold).
+addresses(t4, gh33_chiral_threshold).
+
+claim(gh33_finite_interval, proposition, conditional, "Proposition 33.2", "At fixed L the exterior crossing gives a first extra fermion mass asymptotic to 1/r and a Robin tower with relative extra static exchange z/sin(2z)-1/2 for z=mW L. Turning off matter gradients leaves a pi/(2L) gap, longitudinal Dirac towers and zero limiting extra charged exchange.").
+source(gh33_finite_interval, 'results/issues/33.md', 'a-finite-longitudinal-direction').
+depends(gh33_finite_interval, hyp(gh33_interval_action)).
+depends(gh33_finite_interval, hyp(gh33_finite_data)).
+depends(gh33_finite_interval, ade_interval_yukawa).
+attempted_by(gh33_finite_interval, gpt_6_3_astra).
+checked_by(gh33_finite_interval, terra_6_1, partial("Robin sign and residues, limiting fits, mixed-end gap, doubled tower and full static sum, assuming the stated compactness and source estimates.")).
+addresses(t4, gh33_finite_interval).
+addresses(t18, gh33_finite_interval).
+
+
 %% Pole-subtracted quark and lepton contacts on the spin Hopf family.
 hypothesis(hopf_reciprocal_roots, "At fixed couplings and product constrain the two root amplitudes by reciprocal real rescaling. Use the horizontal transverse sources, a separating contour around the light poles and the regular form expansion in the squared root scale.").
 claim(hopf_bias_contact, proposition, conditional, "Proposition 36.1", "At fixed reciprocal root ratio the leading pole-subtracted triplet difference is three halves the total root stiffness times the projected angular susceptibility times the squared restored Hopf amplitude.").
