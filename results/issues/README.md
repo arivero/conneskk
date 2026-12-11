@@ -39,7 +39,10 @@ Issue 20 explicitly allowed a residual family. Its one-loop calculation varies t
 | [#32](https://github.com/arivero/conneskk/issues/32) | [Vortex energy, the gravitational residue and the two ends of the meridian](32.md) · [PDF](32.pdf) | The shape is flat classically. A quotient curvature term separates the transverse gravitational and weak scales, with a light spin-2 pole and a wrong-sign homogeneous direction for a large hierarchy. |
 | [#33](https://github.com/arivero/conneskk/issues/33) | [A chiral interval at a fixed weak pole](33.md) · [PDF](33.pdf) | A fixed weak pole admits either a gapped family or extra charged pairs. At fixed length the relative extra static exchange tends to zero for extended Dirac profiles and to $z/\sin(2z)-1/2$ for the localized profiles, $z=m_W L$. |
 | [#34](https://github.com/arivero/conneskk/issues/34) | [The mirror norm and the two scalar kinetic terms on the flux torus](34.md) · [PDF](34.pdf) | A degree-three quotient gives a local Dirac block. The full heat action excludes a mixed stationary point through $\Lambda/100$. An added holomorphic interaction stabilizes the norm conditionally. The scalar kinetic ratio depends on the order of the two limits. |
+| [#35](https://github.com/arivero/conneskk/issues/35) | [Unitary evolution through two interval thresholds](35.md) · [PDF](35.pdf) | Free evolution across both thresholds identifies an interval Weyl field and its nine-dimensional Dirac reduction. The two charge lifts agree on the kernel and give a ratio $7/3$ on the first excited sphere shell. [Finite sums](../../paper/interval_pair_weight.py) |
 | [#36](https://github.com/arivero/conneskk/issues/36) | [A weak-current contact from the common metric gradient](36.md) · [PDF](36.pdf) | The momentum slope and reciprocal-root response of the pole-subtracted quark-minus-lepton exchange pass the two registered tests. [Code](../../paper/hopf_current_contact.py) |
+
+Rebuild the four notes for issues 32–35 with `python3 tools/issue_pdfs.py` from the repository root using Pandoc and XeLaTeX.
 
 ## Archived branch tips
 

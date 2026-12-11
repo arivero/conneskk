@@ -8,6 +8,8 @@ The paper states results with their labels; the appendices hold the derivations 
 
 ### 1.1 The counts 9, 10 and 11
 
+The reflected interval gives a Weyl field at ten and a Dirac field at nine. Two electric generators agree on the light family and differ by a factor $7/3$ in the first sphere shell pair weight. Separate tests follow a calibrated chiral current, the flux torus and the gravitational poles. [Evolution and pair weight](results/issues/35.md) · [Fixed weak pole](results/issues/33.md) · [Mirror normalization](results/issues/34.md) · [Vortex and gravity](results/issues/32.md)
+
 The unit Einstein–Hilbert coefficient occurs at ten for the curvature coupling of the spinning particle. A periodic circle example computes the change in the residue after dimensional reduction. [Supersymmetric curvature residue](docs/susy_curvature_residue.html)
 
 The interval calculation follows three generations, their weak currents and candidate scalar partners. [Two limits of the finite KO-six window](paper/two_endpoint_limits.tex)

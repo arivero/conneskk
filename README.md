@@ -2,6 +2,10 @@
 
 The deep index of developments is [INDEX.md](INDEX.md). The machine-readable ledger of claims, dependencies, checks and contradictions is [ledger.pl](ledger.pl).
 
+## The two limits
+
+A candidate for ten is a Weyl field on $M^4\times S^5\times I$ with a specified wall. Its lowest interval channel gives a twisted nine-dimensional Dirac field. Resolving a second, reflected interval opens the eleven-dimensional spectrum. Weak symmetry restoration requires a separate condition on the area. The [evolution bound and electric current test](results/issues/35.md) distinguish the energy windows and two lifts of the same light charge. The [research plan](STRATEGY.md#a-common-fermion-test-for-the-two-limits) compares the chiral interval, flux torus and gravitating vortex alternatives.
+
 ## Results and review status
 
 The supersymmetric extension of the 2004 critical-dimension proposal compares two geometric measurements of scalar curvature. On every closed Riemannian manifold of dimension $d>2$, the ordinary Hodge residue gives $-(d-2)/24$ and the residue relative to the scalar sector gives $-(d-2)/8$. In dimensions 26 and ten, respectively, their negatives equal the curvature measured by small geodesic balls. The paper identifies which other operators share the coefficients and why scalar-flat metrics cannot distinguish them. [Paper](docs/susy_curvature_residue.html) · [PDF](docs/susy_curvature_residue.pdf) · [2004 original](https://a.rivero.nom.es/research/0409022.pdf)

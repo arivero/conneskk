@@ -4675,6 +4675,67 @@ addresses(t16, gh34_normal_circle).
 addresses(t18, gh34_normal_circle).
 
 
+%% Transport of interval and disc spinors.
+hypothesis(gh35_product, "The static reflected particle Hamiltonian of Theorem 35.2, a parallel real diagonal link, periodic spatial box and two prescribed lengths. The three growing bands use ell=Rh and d=Rh squared.").
+hypothesis(gh35_probe, "The signed disc generator with a fixed C1 real potential of coefficient equal to the absolute bordered transmission in shape units.").
+hypothesis(gh35_currents, "One periodic family at zero link with minimal free Dirac pair currents in infinite external volume. Either the parallel charge alone or its sum with the round isometry action of coordinate charge 2/3. No extra vertices.").
+hypothesis(gh35_comparison, "The winding member with h=1/16, Astar=R squared and ER=80, 1000, 12000 as registered in commit 8511ca9.").
+
+claim(gh35_window, theorem, proved, "Theorem 35.1", "A domain-valued finite isometry with residual delta intertwines the unitary groups to error at most T delta. The critical seesaw gives generator error of order inverse tau and undressed error of order inverse square root tau.").
+source(gh35_window, 'results/issues/35.md', 'evolution-in-a-transported-window').
+depends(gh35_window, l01_resolvent).
+depends(gh35_window, l14_covariant).
+depends(gh35_window, l44_light_mass).
+attempted_by(gh35_window, gpt_6_3_astra).
+checked_by(gh35_window, terra_6_1, partial("Embedded versus full resolvent, finite-window evolution and seesaw estimates.")).
+addresses(t0, gh35_window).
+addresses(t14, gh35_window).
+
+claim(gh35_reflected, theorem, conditional, "Theorem 35.2", "The reflected ten-dimensional Weyl interval field reduces to a twisted Dirac field on the five-sphere. The transported evolution error is O(T(h^2+h^(3-p))) on energies R^(-1) h^(-p) through both tower thresholds for 0<p<3.").
+source(gh35_reflected, 'results/issues/35.md', 'a-hamiltonian-on-the-reflected-product').
+depends(gh35_reflected, hyp(gh35_product)).
+depends(gh35_reflected, gh35_window).
+depends(gh35_reflected, gh1_wall_scaling).
+depends(gh35_reflected, gh1_winding_family).
+attempted_by(gh35_reflected, gpt_6_3_astra).
+checked_by(gh35_reflected, terra_6_1, partial("Clifford Hamiltonian and parity, domain rotation and spectral bound using the separated-domain estimates of 54.")).
+addresses(t14, gh35_reflected).
+addresses(t18, gh35_reflected).
+
+claim(gh35_disc, proposition, conditional, "Propositions 35.3 and 35.4", "A signed disc pair transfers with probability sin squared of the scaled splitting time. A scalar probe on that scale gives an eight-state evolution with the two compressed potentials and controlled leakage.").
+source(gh35_disc, 'results/issues/35.md', 'a-scalar-probe-that-mixes-the-disc-modes').
+depends(gh35_disc, hyp(gh35_probe)).
+depends(gh35_disc, gh35_window).
+depends(gh35_disc, l30_disc).
+depends(gh35_disc, l29_compression).
+depends(gh35_disc, gh10_radial_transmission).
+depends(gh35_disc, gh10_pullback_prefactor).
+attempted_by(gh35_disc, gpt_6_3_astra).
+checked_by(gh35_disc, terra_6_1, partial("Singular pair transfer, correction identity and residual assuming the cited uniform shape gap and equivariant multiplicity.")).
+addresses(t14, gh35_disc).
+
+claim(gh35_pair_ratio, proposition, conditional, "Proposition 35.5", "On one sphere shell the geometric and coefficient charge sums have ratio 1+4u/15. Across the three bands the free-cut ratio divided by (ER)^2 tends to (n+4)/(3(n+5)(n+2)) for n=5,6,7.").
+source(gh35_pair_ratio, 'results/issues/35.md', 'measuring-the-two-electric-lifts').
+depends(gh35_pair_ratio, hyp(gh35_currents)).
+depends(gh35_pair_ratio, gh35_reflected).
+depends(gh35_pair_ratio, gh1_berger_charge_kernel).
+depends(gh35_pair_ratio, l47_killing_form).
+attempted_by(gh35_pair_ratio, gpt_6_3_astra).
+checked_by(gh35_pair_ratio, terra_6_1, partial("Casimir factor, shell charges, interval multiplicities, continuum angular integral, wall and cutoff estimates.")).
+addresses(t14, gh35_pair_ratio).
+addresses(t18, gh35_pair_ratio).
+
+claim(gh35_pair_test, claim, numerical, "Issue 35, registered pair comparison", "At the three registered energies the finite reflected spectrum gives the scaled ratios within 0.335 percent of the predicted values under floating-point wall bounds.").
+source(gh35_pair_test, 'results/issues/35.md', 'measuring-the-two-electric-lifts').
+depends(gh35_pair_test, gh35_pair_ratio).
+depends(gh35_pair_test, hyp(gh35_comparison)).
+attempted_by(gh35_pair_test, gpt_6_3_astra).
+checked_by(gh35_pair_test, gpt_6_3_astra, python).
+checked_by(gh35_pair_test, terra_6_1, python("All three sums reproduced. Independent SciPy root sum for ER=80 gave 0.042819007357365664.")).
+addresses(t14, gh35_pair_test).
+addresses(t18, gh35_pair_test).
+
+
 %% Pole-subtracted quark and lepton contacts on the spin Hopf family.
 hypothesis(hopf_reciprocal_roots, "At fixed couplings and product constrain the two root amplitudes by reciprocal real rescaling. Use the horizontal transverse sources, a separating contour around the light poles and the regular form expansion in the squared root scale.").
 claim(hopf_bias_contact, proposition, conditional, "Proposition 36.1", "At fixed reciprocal root ratio the leading pole-subtracted triplet difference is three halves the total root stiffness times the projected angular susceptibility times the squared restored Hopf amplitude.").
