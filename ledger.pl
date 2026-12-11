@@ -4631,6 +4631,50 @@ addresses(t4, gh33_finite_interval).
 addresses(t18, gh33_finite_interval).
 
 
+%% The marked elliptic translation and the mirror action.
+hypothesis(gh34_heat_action, "Positive heat action on flat external space times A and a degree-three elliptic flux line, with a marked translation, Wilson singlet and traceless three-form varying in fixed mirror directions.").
+hypothesis(gh34_wall_action, "On a Wilson chart take the even cubic holomorphic mirror trace with no singlet tadpole, a prescribed angular mass, constant matched Kahler metric and optional canonical vectorlike messenger.").
+hypothesis(gh34_periodic_circles, "Scale one primitive real circle normal to the mirror and adjoin a periodic circle with the radii of Proposition 34.4, keeping the full complex spin module.").
+
+claim(gh34_local_mirror, lemma, conditional, "Lemma 34.0", "For the invariant function algebra the marked translation becomes a local parallel endomorphism on the elliptic quotient, with three degree-one eigenlines and the same kinetic operator and heat trace.").
+source(gh34_local_mirror, 'results/issues/34.md', 'fields-and-retained-states').
+depends(gh34_local_mirror, gh8_three_torus_blocks).
+attempted_by(gh34_local_mirror, gpt_6_3_astra).
+checked_by(gh34_local_mirror, terra_6_1, partial("Direct-sum metric, parallel splitting, degree and trace on the isometric covering.")).
+addresses(t16, gh34_local_mirror).
+
+claim(gh34_mirror_heat, proposition, conditional, "Proposition 34.1", "All Landau levels contribute a common coth factor. The four-torus tower gives kinetic factors 1-C/3 and 1-C. For amplitudes through one hundredth of the cutoff there is no mixed stationary point of this heat action.").
+source(gh34_mirror_heat, 'results/issues/34.md', 'heat-action-with-both-compact-towers').
+depends(gh34_mirror_heat, hyp(gh34_heat_action)).
+depends(gh34_mirror_heat, gh8_three_torus_blocks).
+depends(gh34_mirror_heat, l51_window).
+depends(gh34_mirror_heat, l51_rank_one_pattern).
+attempted_by(gh34_mirror_heat, gpt_6_3_astra).
+checked_by(gh34_mirror_heat, terra_6_1, partial("Mirror orientations, signed linear blocks, heat multiplicity, kinetic and potential coefficients, and uniform Cauchy remainder.")).
+addresses(t8, gh34_mirror_heat).
+addresses(t16, gh34_mirror_heat).
+
+claim(gh34_wall_norm, proposition, conditional, "Propositions 34.2 and 34.3", "An additional holomorphic wall interaction stabilizes the signed two-thirds quotient on a branch. A small parent heat contribution lowers the norm ratio at small fields, and a finite vectorlike messenger lowers the mass quotient for unequal positive amplitudes.").
+source(gh34_wall_norm, 'results/issues/34.md', 'a-wall-interaction-and-its-response-to-the-parent-potential').
+depends(gh34_wall_norm, hyp(gh34_wall_action)).
+depends(gh34_wall_norm, gh34_mirror_heat).
+attempted_by(gh34_wall_norm, gpt_6_3_astra).
+checked_by(gh34_wall_norm, terra_6_1, partial("F-flat branch, normalized Hessian, perturbative sign and singlet deformation, exact messenger poles and majorization.")).
+addresses(t8, gh34_wall_norm).
+addresses(t16, gh34_wall_norm).
+
+claim(gh34_normal_circle, proposition, conditional, "Proposition 34.4 and Corollary 34.5", "Shrinking a primitive circle normal to the mirror preserves the three mass maps in a doubled nine-dimensional spin module. The heat kinetic ratio tends to one half on shrinking first and zero at high cutoff first.").
+source(gh34_normal_circle, 'results/issues/34.md', 'a-shrinking-direction-and-an-opening-tower').
+depends(gh34_normal_circle, hyp(gh34_periodic_circles)).
+depends(gh34_normal_circle, gh34_mirror_heat).
+depends(gh34_normal_circle, gh34_local_mirror).
+attempted_by(gh34_normal_circle, gpt_6_3_astra).
+checked_by(gh34_normal_circle, terra_6_1, partial("Primitive direction, Fourier estimate, anisotropic remainder test, extra-circle count and shifted lattice Gaussian limits.")).
+addresses(t14, gh34_normal_circle).
+addresses(t16, gh34_normal_circle).
+addresses(t18, gh34_normal_circle).
+
+
 %% Pole-subtracted quark and lepton contacts on the spin Hopf family.
 hypothesis(hopf_reciprocal_roots, "At fixed couplings and product constrain the two root amplitudes by reciprocal real rescaling. Use the horizontal transverse sources, a separating contour around the light poles and the regular form expansion in the squared root scale.").
 claim(hopf_bias_contact, proposition, conditional, "Proposition 36.1", "At fixed reciprocal root ratio the leading pole-subtracted triplet difference is three halves the total root stiffness times the projected angular susceptibility times the squared restored Hopf amplitude.").
