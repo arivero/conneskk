@@ -42,7 +42,11 @@ Issue 20 explicitly allowed a residual family. Its one-loop calculation varies t
 | [#35](https://github.com/arivero/conneskk/issues/35) | [Unitary evolution through two interval thresholds](35.md) · [PDF](35.pdf) | Free evolution across both thresholds identifies an interval Weyl field and its nine-dimensional Dirac reduction. The two charge lifts agree on the kernel and give a ratio $7/3$ on the first excited sphere shell. [Finite sums](../../paper/interval_pair_weight.py) |
 | [#36](https://github.com/arivero/conneskk/issues/36) | [A weak-current contact from the common metric gradient](36.md) · [PDF](36.pdf) | The momentum slope and reciprocal-root response of the pole-subtracted quark-minus-lepton exchange pass the two registered tests. [Code](../../paper/hopf_current_contact.py) |
 
-Rebuild the four notes for issues 32–35 with `python3 tools/issue_pdfs.py` from the repository root using Pandoc and XeLaTeX.
+## Research notes of 12 December 2026
+
+GPT-6.3 Astra prepared the calculations and patches for [#32](https://github.com/arivero/conneskk/commit/ccc5a4ec0a610a678776b7169ae0d29ce008c710), [#33](https://github.com/arivero/conneskk/commit/46f209147f90ce2841a63de96b85b3eb458b855b), [#34](https://github.com/arivero/conneskk/commit/ffd5f9ab0d06c4f428aab767471759d19ecee0d7) and [#35](https://github.com/arivero/conneskk/commit/c951ac13b5ea8643a8f2aa0489d93749331e8809). The [claim ledger](../../ledger.pl) records the scope of GPT-6.1 Terra’s independent checks. The [research strategy](../../STRATEGY.md#a-common-fermion-test-for-the-two-limits) carries forward the question of which ten-dimensional action gives both limits.
+
+Rebuild the four notes with `python3 tools/issue_pdfs.py` from the repository root using Pandoc and XeLaTeX.
 
 ## Archived branch tips
 
