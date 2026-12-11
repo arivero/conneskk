@@ -4552,6 +4552,59 @@ checked_by(hopf_current_translation_test, gpt_6_2_astra, python).
 checked_by(hopf_current_translation_test, terra_6_1, python("independent degree-10 replay of the finite-current and charged-slope comparisons")).
 addresses(t14, hopf_current_translation_test).
 
+%% Vortex energy and gravitational observables on the spin Hopf branch.
+hypothesis(gh32_hopf_inputs, "Fixed bulk coefficient, fluxes, weak area and colour radius of the equal-root Hopf solutions, with the scale dilaton following b. The compact value of 2CV and the shape are calibrated inputs.").
+hypothesis(gh32_einstein_terms, "Independent constant Einstein coefficient for the base or an effective wrapped weak wall with the inherited isometry connection, unchanged bulk kinetic data and the stated stress prescription.").
+hypothesis(gh32_quotient_curvature, "Positive six-dimensional Gauss-Bonnet coefficient on the colour quotient, minimal transverse-traceless metric derivatives and minimal stress probes.").
+hypothesis(gh32_radions, "Independent homogeneous metric radii with no further derivative terms, except for the optional independent Jordan coefficient Z_U of the logarithmic volume kinetic term.").
+
+claim(gh32_shape, proposition, conditional, "Proposition 32.1", "At fixed physical area the classical Hopf vacuum energy vanishes along the polar family. The gauge and matter wall data leave an intrinsic Einstein term free.").
+source(gh32_shape, 'results/issues/32.md', 'the-shape-and-the-einstein-term').
+depends(gh32_shape, hyp(gh32_hopf_inputs)).
+depends(gh32_shape, shared_polar_solution).
+depends(gh32_shape, hopf_supported_spin_product).
+depends(gh32_shape, ade_interval_yukawa).
+attempted_by(gh32_shape, gpt_6_3_astra).
+checked_by(gh32_shape, terra_6_1, partial("Vortex and curvature cancellation and wall inputs on the cited solutions.")).
+addresses(t18, gh32_shape).
+
+claim(gh32_einstein, proposition, conditional, "Proposition 32.2", "An inherited wrapped Einstein term adds Mw squared times r squared over three to the round weak norm. Supporting it by tension and monopole doubles that addition.").
+source(gh32_einstein, 'results/issues/32.md', 'the-shape-and-the-einstein-term').
+depends(gh32_einstein, hyp(gh32_einstein_terms)).
+depends(gh32_einstein, hopf_angular_gravity_scale).
+attempted_by(gh32_einstein, gpt_6_3_astra).
+checked_by(gh32_einstein, terra_6_1, partial("Einstein normalization and weak norm in the displayed kinetic and stress comparison.")).
+addresses(t18, gh32_einstein).
+
+claim(gh32_tensor_poles, proposition, conditional, "Proposition 32.3", "The quotient curvature term weights the external tensor kinetic form by curvature with integral 16 pi alpha. It preserves the quadratic vector action and lowers the first round spin-two squared mass to beta Delta, with relative residue one third on one doublet component.").
+source(gh32_tensor_poles, 'results/issues/32.md', 'the-stress-poles-of-a-curvature-term-on-the-quotient').
+depends(gh32_tensor_poles, hyp(gh32_quotient_curvature)).
+depends(gh32_tensor_poles, gh32_shape).
+depends(gh32_tensor_poles, hopf_current_translation).
+attempted_by(gh32_tensor_poles, gpt_6_3_astra).
+checked_by(gh32_tensor_poles, terra_6_1, partial("Antisymmetric Lovelock linearization, factor 16 pi, constant and angular weights.")).
+addresses(t18, gh32_tensor_poles).
+
+claim(gh32_meridian, proposition, conditional, "Proposition 32.4", "At fixed colour norm the first weak tensor mass grows as a to the minus five sevenths at fixed shape, while a fixed-length long neck gives an odd squared mass asymptotic to four times the bulk coefficient divided by the curvature coefficient and length squared, with a nonzero single-cap residue.").
+source(gh32_meridian, 'results/issues/32.md', 'endpoint-masses-from-a-smooth-sphere').
+depends(gh32_meridian, gh32_tensor_poles).
+depends(gh32_meridian, gh1_vortex_neck).
+depends(gh32_meridian, hopf_scalar_windows).
+depends(gh32_meridian, dual_tensor_photon_cost).
+attempted_by(gh32_meridian, gpt_6_3_astra).
+checked_by(gh32_meridian, terra_6_1, partial("Meridian factor four and cap residue under the stated concentration and first moment estimates.")).
+addresses(t14, gh32_meridian).
+addresses(t18, gh32_meridian).
+
+claim(gh32_radion_sign, proposition, conditional, "Proposition 32.5", "With independent radii the constant base and quotient additions have a negative homogeneous direction below bulk fraction 4/7. A Jordan volume kinetic coefficient above the displayed threshold repairs that block.").
+source(gh32_radion_sign, 'results/issues/32.md', 'a-volume-test-and-a-possible-repair').
+depends(gh32_radion_sign, hyp(gh32_radions)).
+depends(gh32_radion_sign, gh32_tensor_poles).
+attempted_by(gh32_radion_sign, gpt_6_3_astra).
+checked_by(gh32_radion_sign, terra_6_1, partial("Homogeneous kinetic form, 4/7 threshold and repair coefficient.")).
+addresses(t18, gh32_radion_sign).
+
+
 %% Pole-subtracted quark and lepton contacts on the spin Hopf family.
 hypothesis(hopf_reciprocal_roots, "At fixed couplings and product constrain the two root amplitudes by reciprocal real rescaling. Use the horizontal transverse sources, a separating contour around the light poles and the regular form expansion in the squared root scale.").
 claim(hopf_bias_contact, proposition, conditional, "Proposition 36.1", "At fixed reciprocal root ratio the leading pole-subtracted triplet difference is three halves the total root stiffness times the projected angular susceptibility times the squared restored Hopf amplitude.").
