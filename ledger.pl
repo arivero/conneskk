@@ -4552,6 +4552,26 @@ checked_by(hopf_current_translation_test, gpt_6_2_astra, python).
 checked_by(hopf_current_translation_test, terra_6_1, python("independent degree-10 replay of the finite-current and charged-slope comparisons")).
 addresses(t14, hopf_current_translation_test).
 
+%% Pole-subtracted quark and lepton contacts on the spin Hopf family.
+hypothesis(hopf_reciprocal_roots, "At fixed couplings and product constrain the two root amplitudes by reciprocal real rescaling. Use the horizontal transverse sources, a separating contour around the light poles and the regular form expansion in the squared root scale.").
+claim(hopf_bias_contact, proposition, conditional, "Proposition 36.1", "At fixed reciprocal root ratio the leading pole-subtracted triplet difference is three halves the total root stiffness times the projected angular susceptibility times the squared restored Hopf amplitude.").
+source(hopf_bias_contact, 'results/issues/36.md', 'reciprocal-rescaling-and-the-constraint').
+depends(hopf_bias_contact, hopf_current_w_correction).
+depends(hopf_bias_contact, hyp(hopf_reciprocal_roots)).
+attempted_by(hopf_bias_contact, gpt_6_3_astra).
+checked_by(hopf_bias_contact, gpt_6_3_astra, by_hand).
+checked_by(hopf_bias_contact, terra_6_1, partial("Re-derived projection coefficient, pole-subtracted slope, reciprocal rescaling, harmonic link and current normalization, conditional on the cited forms and coordinate Ward identity.")).
+addresses(t14, hopf_bias_contact).
+addresses(t18, hopf_bias_contact).
+claim(hopf_bias_test, claim, numerical, "Issue 36, registered comparison", "At epsilon 1e-10 the static heavy contact gives scaled slope 1.123261 and reciprocal-bias ratio 1.327950, within 0.3 percent at both tested degrees.").
+source(hopf_bias_test, 'results/issues/36.md', 'registered-comparison').
+depends(hopf_bias_test, hopf_bias_contact).
+depends(hopf_bias_test, hopf_finite_current_fit).
+attempted_by(hopf_bias_test, gpt_6_3_astra).
+checked_by(hopf_bias_test, gpt_6_3_astra, python).
+checked_by(hopf_bias_test, terra_6_1, python("Independent harmonic-chain check and reproduction of the existing pencil calculation at both basis degrees.")).
+addresses(t14, hopf_bias_test).
+
 %% Volume-normalized curvature residues on closed manifolds.
 hypothesis(curvature_volume_normalization, "Calibrate the residue at the leading pole to Riemannian volume per fibre rank. Use the same factor at the curvature pole.").
 hypothesis(curvature_kinetic_reference, "Subtract the residue of the Levi-Civita connection Laplacian on the same spinors, or compare the full form trace with degree zero on the de Rham particle.").
