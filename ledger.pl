@@ -4756,6 +4756,91 @@ checked_by(hopf_bias_test, gpt_6_3_astra, python).
 checked_by(hopf_bias_test, terra_6_1, python("Independent harmonic-chain check and reproduction of the existing pencil calculation at both basis degrees.")).
 addresses(t14, hopf_bias_test).
 
+%% The geometric photon and two winding directions in the reflected product.
+hypothesis(reflected_winding_action, "Linear nonzero windings, flux-supported radius and walls of 54, one independent periodic family, the common coefficient and scale of (1), Neumann vector profiles, projected gauge and form sector and no extra doublet or wall kinetic term.").
+hypothesis(reflected_geometric_vertex, "Zero link. Use the actual isometry lift on the spinor and both twisting factors, Levi-Civita connection and massless eigenline of the neutral pencil, without a direct five-form source or an extra dipole vertex. Free Dirac cuts and leading radiative widths.").
+hypothesis(reflected_comparison, "The two finite winding members and three observables of a3f531a with Astar=R squared and h=1/2 or 3/4. The comparison uses the analytic sphere matrix elements.").
+hypothesis(reflected_gravity_multiplier, "One positive scalar multiplier on the Einstein, cosmological and flux terms, normalized at restoration. The added square sets c exp(sigma)=1 on the solution. Keep the sphere radius, winding, flux and microscopic coefficients fixed.").
+hypothesis(reflected_static_probe, "A static smooth charge connection on the external spatial torus, independent of all compact internal coordinates and small enough for a relative bound below one. Retain the linear photon couplings.").
+
+claim(reflected_winding_pole, proposition, conditional, "Proposition 113.1", "The common coefficient trace and flux lift give e squared over g3 squared equal to 3/8. The charged squared mass divided by the sum of the squared winding frequencies is c(1-c squared)/sqrt(1+c squared), with c determined by the wall.").
+source(reflected_winding_pole, 'results/113_reflected_photon_and_winding.md', 'one-action-for-the-gauge-norms-and-the-weak-mass').
+depends(reflected_winding_pole, hyp(reflected_winding_action)).
+depends(reflected_winding_pole, gh1_winding_family).
+depends(reflected_winding_pole, gh1_berger_flux_radius).
+depends(reflected_winding_pole, l47_killing_form).
+attempted_by(reflected_winding_pole, gpt_6_3_astra).
+checked_by(reflected_winding_pole, terra_6_1, partial("Re-derived trace weights, curvature cross terms, charged mass, reflection, five-form doubling and photon normalization in the projected action.")).
+addresses(t4, reflected_winding_pole).
+addresses(t18, reflected_winding_pole).
+
+claim(reflected_aspect, corollary, conditional, "Corollary 113.2", "For ell=Rh and d=Rh squared the electric norm stays finite, MW grows as h to the minus one half and the form pole loses its minimal current weight. At the critical area the weak poles return to zero. A shrinking square has a finite weak mass.").
+source(reflected_aspect, 'results/113_reflected_photon_and_winding.md', 'one-action-for-the-gauge-norms-and-the-weak-mass').
+depends(reflected_aspect, reflected_winding_pole).
+depends(reflected_aspect, gh1_spectral_plateaus).
+attempted_by(reflected_aspect, gpt_6_3_astra).
+checked_by(reflected_aspect, terra_6_1, partial("Canonical neutral Gram matrix, heavy and form masses, residue estimate and aspect powers.")).
+addresses(t14, reflected_aspect).
+addresses(t18, reflected_aspect).
+
+claim(reflected_geometric_dipole, theorem, conditional, "Theorem 113.3", "The photon sees the full lifted charge and a Pauli insertion minus one quarter of the vertical Hermitian Clifford action with its axial matrix. The local first-shell form factor is minus half the orbital charge.").
+source(reflected_geometric_dipole, 'results/113_reflected_photon_and_winding.md', 'the-electric-vertex').
+depends(reflected_geometric_dipole, hyp(reflected_geometric_vertex)).
+depends(reflected_geometric_dipole, reflected_winding_pole).
+depends(reflected_geometric_dipole, gh1_berger_charge_kernel).
+depends(reflected_geometric_dipole, gh35_reflected).
+attempted_by(reflected_geometric_dipole, gpt_6_3_astra).
+checked_by(reflected_geometric_dipole, terra_6_1, partial("Checked Koszul and Clifford factors in the stated convention and the ideal compression. The Lorentzian action and rephasing conventions are assumed.")).
+addresses(t18, reflected_geometric_dipole).
+
+claim(reflected_shell_cuts, theorem, conditional, "Theorem 113.4", "The geometric first-shell threshold ratio tends to 4/3. A dipole cut to the Killing one-form opens earlier. For one light coefficient the sum of partial photon widths divided by decaying mass cubed is e squared R squared over 288 pi.").
+source(reflected_shell_cuts, 'results/113_reflected_photon_and_winding.md', 'timelike-and-real-photons-on-a-finite-member').
+depends(reflected_shell_cuts, reflected_geometric_dipole).
+depends(reflected_shell_cuts, gh1_wall_scaling).
+depends(reflected_shell_cuts, gh35_pair_ratio).
+attempted_by(reflected_shell_cuts, gpt_6_3_astra).
+checked_by(reflected_shell_cuts, terra_6_1, partial("Wall overlap algebra, shell degeneracies, Pauli signs and radiative Parseval factors. Three independent unequal signed-mass traces checked numerically.")).
+addresses(t14, reflected_shell_cuts).
+addresses(t18, reflected_shell_cuts).
+
+claim(reflected_inclusive_cut, theorem, conditional, "Theorem 113.5", "Across five, six and seven resolved internal directions the free geometric to coefficient pair-weight ratio divided by (ER)^2 tends to (n+3)/(6(n+5)(n+2)) including all dipole transitions.").
+source(reflected_inclusive_cut, 'results/113_reflected_photon_and_winding.md', 'the-inclusive-cut-at-increasing-resolution').
+depends(reflected_inclusive_cut, reflected_shell_cuts).
+depends(reflected_inclusive_cut, gh35_pair_ratio).
+attempted_by(reflected_inclusive_cut, gpt_6_3_astra).
+checked_by(reflected_inclusive_cut, terra_6_1, partial("Doubled parity trace, relative coefficients, squared-domain commutator and concentration, principal anticommutator, radial integrals and three limits.")).
+addresses(t14, reflected_inclusive_cut).
+addresses(t18, reflected_inclusive_cut).
+
+claim(reflected_tensor_match, proposition, conditional, "Proposition 113.6", "Fixed gravitational normalization in the common-multiplier prescription forces J=1/c along the broken branch. The limiting extra neutral pole has relative residue r and squared mass 8(1+r)/R squared.").
+source(reflected_tensor_match, 'results/113_reflected_photon_and_winding.md', 'a-fixed-gravitational-coefficient-and-a-second-neutral-pole').
+depends(reflected_tensor_match, hyp(reflected_gravity_multiplier)).
+depends(reflected_tensor_match, reflected_winding_pole).
+attempted_by(reflected_tensor_match, gpt_6_3_astra).
+checked_by(reflected_tensor_match, terra_6_1, partial("Background scalar equation, Jordan and Weyl reduction, homogeneous scalar metric, neutral eigenvector and cross-end normalization. No full stability result.")).
+addresses(t18, reflected_tensor_match).
+
+claim(reflected_applied_field, proposition, conditional, "Proposition 113.7", "For a small static external photon independent of the internal coordinates the reflected evolution on prepared lower states converges to the nine-dimensional Dirac evolution with geometric charge and dipole.").
+source(reflected_applied_field, 'results/113_reflected_photon_and_winding.md', 'transport-in-an-applied-electromagnetic-field').
+depends(reflected_applied_field, hyp(reflected_static_probe)).
+depends(reflected_applied_field, reflected_geometric_dipole).
+depends(reflected_applied_field, gh35_window).
+attempted_by(reflected_applied_field, gpt_6_3_astra).
+checked_by(reflected_applied_field, terra_6_1, partial("Parity and graph bound for the static perturbation and Duhamel residual conditional on the transported domain estimate of 35.2.")).
+addresses(t14, reflected_applied_field).
+addresses(t18, reflected_applied_field).
+
+claim(reflected_photon_test, claim, numerical, "Result 113, finite comparison", "The six finite predictions for the two fermion cuts and the lowest share of the weighted radiative sum agree within 0.001 percent at 128 and 256 cells.").
+source(reflected_photon_test, 'results/113_reflected_photon_and_winding.md', 'registered-finite-comparison').
+depends(reflected_photon_test, hyp(reflected_comparison)).
+depends(reflected_photon_test, reflected_shell_cuts).
+attempted_by(reflected_photon_test, gpt_6_3_astra).
+checked_by(reflected_photon_test, gpt_6_3_astra, python).
+checked_by(reflected_photon_test, terra_6_1, python("Reproduced both resolutions of the midpoint singular-value and polarization trace computation. The spherical factors are inputs.")).
+addresses(t14, reflected_photon_test).
+addresses(t18, reflected_photon_test).
+
+
 %% Volume-normalized curvature residues on closed manifolds.
 hypothesis(curvature_volume_normalization, "Calibrate the residue at the leading pole to Riemannian volume per fibre rank. Use the same factor at the curvature pole.").
 hypothesis(curvature_kinetic_reference, "Subtract the residue of the Levi-Civita connection Laplacian on the same spinors, or compare the full form trace with degree zero on the de Rham particle.").

@@ -8,7 +8,7 @@ The paper states results with their labels; the appendices hold the derivations 
 
 ### 1.1 The counts 9, 10 and 11
 
-The reflected interval gives a Weyl field at ten and a Dirac field at nine. Two electric generators agree on the light family and differ by a factor $7/3$ in the first sphere shell pair weight. Separate tests follow a calibrated chiral current, the flux torus and the gravitational poles. [Evolution and pair weight](results/issues/35.md) · [Fixed weak pole](results/issues/33.md) · [Mirror normalization](results/issues/34.md) · [Vortex and gravity](results/issues/32.md)
+The reflected interval gives a Weyl field at ten and a Dirac field at nine. The two charge lifts agree on the light family. The first excited shell gives a squared-charge ratio $7/3$ and a limiting geometric pair threshold ratio $4/3$ after the dipole is included. [Geometric vertex, winding and absolute norms](results/113_reflected_photon_and_winding.md) · [PDF](docs/reflected_photon.pdf) Separate tests follow a calibrated chiral current, the flux torus and the gravitational poles. [Evolution and pair weight](results/issues/35.md) · [Fixed weak pole](results/issues/33.md) · [Mirror normalization](results/issues/34.md) · [Vortex and gravity](results/issues/32.md)
 
 The unit Einstein–Hilbert coefficient occurs at ten for the curvature coupling of the spinning particle. A periodic circle example computes the change in the residue after dimensional reduction. [Supersymmetric curvature residue](docs/susy_curvature_residue.html)
 
