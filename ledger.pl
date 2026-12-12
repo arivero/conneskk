@@ -4841,6 +4841,98 @@ addresses(t14, reflected_photon_test).
 addresses(t18, reflected_photon_test).
 
 
+%% The aspect of two intervals on a fixed Minkowski base.
+hypothesis(aspect_minkowski, "Fixed external Minkowski metric, radius, windings and area. Vary only the homogeneous log aspect with positive kinetic term on the winding branch of 54. No matching of the tensor scale to observed gravity.").
+hypothesis(aspect_stiffness, "Ordinary positive winding gradient coefficients and, in the quartic test, the specified positive internal fourth power.").
+hypothesis(aspect_wall_spectrum, "Parity-even energy of a zero-link independent reflected family, all twisted sphere modes, periodic or half-shifted outer tower. Remove bulk, isolated faces and corners at identical parameters and keep nonzero windings along faces.").
+hypothesis(aspect_vector_spectrum, "Projected transverse sector of 113.1 extended with identical Neumann axial gradients for metric, coefficient and coexact vectors. 21 four-vector towers. Omit other boson harmonics, scalars and fluctuations of the background.").
+hypothesis(aspect_match, "Use only the displayed subtracted determinants for the shape potential, with no additional finite local or isolated-wall matching terms.").
+hypothesis(aspect_scalar_pairing, "For each family 32 copies of real forms of degrees 0,1,2 in each of four parity sectors, with a common squared mass offset. Half-integral x frequencies and the same z translation as the fermion.").
+hypothesis(aspect_finite_data, "Unit sphere and critical area, unit windings, X=sqrt(1+A squared), k=A, optional scalar mass squared eight. Areas and tolerances of registrations 5383c6d, bbf0be5 and 4d62a75.").
+
+claim(aspect_classical, proposition, conditional, "Proposition 114.1", "At fixed area the classical gradient energy fixes the winding-adjusted aspect to the square root of the stiffness ratio. A first-direction quartic gives a cubic equation and the tree scaling d proportional to ell squared.").
+source(aspect_classical, 'results/114_minkowski_aspect_selection.md', 'classical-winding-gradients').
+depends(aspect_classical, hyp(aspect_minkowski)).
+depends(aspect_classical, hyp(aspect_stiffness)).
+depends(aspect_classical, gh1_winding_family).
+depends(aspect_classical, reflected_winding_pole).
+attempted_by(aspect_classical, gpt_6_3_astra).
+checked_by(aspect_classical, terra_6_1, partial("Checked quadratic and quartic winding minimization on linear representatives.")).
+addresses(t14, aspect_classical).
+
+claim(aspect_fermion, proposition, conditional, "Proposition 114.2", "The reflected determinant splits into continuous-x images, nonzero z windings on the Robin faces and the finite x interaction. The last two terms depend on the fermion wall.").
+source(aspect_fermion, 'results/114_minkowski_aspect_selection.md', 'fermions-including-the-moving-wall').
+depends(aspect_fermion, hyp(aspect_minkowski)).
+depends(aspect_fermion, hyp(aspect_wall_spectrum)).
+depends(aspect_fermion, gh1_wall_scaling).
+depends(aspect_fermion, gh35_reflected).
+attempted_by(aspect_fermion, gpt_6_3_astra).
+checked_by(aspect_fermion, terra_6_1, partial("Mode counts, determinant factorization, Robin face sign, heat identity and interaction normalization.")).
+addresses(t14, aspect_fermion).
+addresses(t18, aspect_fermion).
+
+claim(aspect_vectors, lemma, conditional, "Lemma 114.3", "The Neumann gauge and form interaction including the face images and its first two log-aspect derivatives are bounded by a constant times area over the sixth power of the shorter length.").
+source(aspect_vectors, 'results/114_minkowski_aspect_selection.md', 'gauge-and-form-fluctuations').
+depends(aspect_vectors, hyp(aspect_minkowski)).
+depends(aspect_vectors, hyp(aspect_vector_spectrum)).
+depends(aspect_vectors, reflected_winding_pole).
+attempted_by(aspect_vectors, gpt_6_3_astra).
+checked_by(aspect_vectors, terra_6_1, partial("63 polarization count, Neumann subtraction kernel, derivative estimate for the specified positive matrix sector.")).
+addresses(t4, aspect_vectors).
+addresses(t14, aspect_vectors).
+
+claim(aspect_unpaired, theorem, conditional, "Theorem 114.4", "At sufficiently small fixed area the projected one-loop potential has a unique minimum. One periodic family has log aspect asymptotic to -0.02363748 times the area fraction. The three-periodic plus one twisted family ratio tends to 1.06516574.").
+source(aspect_unpaired, 'results/114_minkowski_aspect_selection.md', 'shape-of-the-unpaired-spectrum').
+depends(aspect_unpaired, hyp(aspect_match)).
+depends(aspect_unpaired, aspect_fermion).
+depends(aspect_unpaired, aspect_vectors).
+depends(aspect_unpaired, two_endpoint_flavour_wall).
+attempted_by(aspect_unpaired, gpt_6_3_astra).
+checked_by(aspect_unpaired, terra_6_1, partial("Leading heat factors, first wall derivative, theta convexity and periodic tilt. Uniform image estimate clarified in the text.")).
+addresses(t14, aspect_unpaired).
+addresses(t18, aspect_unpaired).
+
+claim(aspect_second_order, proposition, conditional, "Proposition 114.5", "For unit radius and unit critical area the coefficient of area squared in the periodic log aspect is -0.17477936 including sphere curvature, the two faces and their interaction.").
+source(aspect_second_order, 'results/114_minkowski_aspect_selection.md', 'the-first-correction-to-the-periodic-tilt').
+depends(aspect_second_order, aspect_unpaired).
+attempted_by(aspect_second_order, gpt_6_3_astra).
+checked_by(aspect_second_order, terra_6_1, partial("Re-derived the tilt coefficients and independently evaluated the curvature, face and interaction derivatives with Python and SciPy.")).
+addresses(t14, aspect_second_order).
+
+claim(aspect_paired, theorem, conditional, "Theorem 114.6", "Matching the leading short-cycle weight while shifting the scalar x tower gives an isolated global minimum r asymptotic to (P/(A Qstar))^(1/9) at small area for positive Qstar. The curvature to energy ratio tends to 81/4.").
+source(aspect_paired, 'results/114_minkowski_aspect_selection.md', 'a-spectrum-with-a-growing-intermediate-band').
+depends(aspect_paired, hyp(aspect_scalar_pairing)).
+depends(aspect_paired, hyp(aspect_match)).
+depends(aspect_paired, aspect_fermion).
+depends(aspect_paired, aspect_vectors).
+depends(aspect_paired, two_endpoint_flavour_wall).
+attempted_by(aspect_paired, gpt_6_3_astra).
+checked_by(aspect_paired, terra_6_1, partial("Real scalar sectors, bulk mass and face coefficients, odd images, two-tail comparison and curvature. The explicit uniform lower bound and projected scope were clarified.")).
+addresses(t14, aspect_paired).
+addresses(t18, aspect_paired).
+
+claim(aspect_dirac_path, corollary, conditional, "Corollary 114.7", "At this selected ratio the two lengths have powers 4/9 and 5/9 of area. The weak mass grows with inverse power 1/18 and remains parametrically below the first axial frequency while the Dirac reduction survives.").
+source(aspect_dirac_path, 'results/114_minkowski_aspect_selection.md', 'a-spectrum-with-a-growing-intermediate-band').
+depends(aspect_dirac_path, aspect_paired).
+depends(aspect_dirac_path, gh35_reflected).
+depends(aspect_dirac_path, reflected_aspect).
+attempted_by(aspect_dirac_path, gpt_6_3_astra).
+checked_by(aspect_dirac_path, terra_6_1, partial("Hierarchy powers and mode ordering in the stated Gaussian sectors.")).
+addresses(t14, aspect_dirac_path).
+addresses(t18, aspect_dirac_path).
+
+claim(aspect_finite_comparison, claim, numerical, "Result 114, three registered comparisons", "Five of the six initial predictions pass. The leading tilt misses at area 0.01 by 7.37 percent. The curvature and face correction passes two further areas. Both three-family weak-pole ratios pass within one percent.").
+source(aspect_finite_comparison, 'results/114_minkowski_aspect_selection.md', 'tests-at-finite-area').
+depends(aspect_finite_comparison, hyp(aspect_finite_data)).
+depends(aspect_finite_comparison, aspect_second_order).
+depends(aspect_finite_comparison, aspect_dirac_path).
+attempted_by(aspect_finite_comparison, gpt_6_3_astra).
+checked_by(aspect_finite_comparison, gpt_6_3_astra, python).
+checked_by(aspect_finite_comparison, terra_6_1, python("Reproduced both resolutions of all ten comparisons with the supplied Python program, including the leading-order miss.")).
+addresses(t14, aspect_finite_comparison).
+addresses(t18, aspect_finite_comparison).
+
+
 %% Volume-normalized curvature residues on closed manifolds.
 hypothesis(curvature_volume_normalization, "Calibrate the residue at the leading pole to Riemannian volume per fibre rank. Use the same factor at the curvature pole.").
 hypothesis(curvature_kinetic_reference, "Subtract the residue of the Levi-Civita connection Laplacian on the same spinors, or compare the full form trace with degree zero on the de Rham particle.").
