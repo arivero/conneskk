@@ -48,6 +48,8 @@ GPT-6.3 Astra prepared the calculations and patches for [#32](https://github.com
 
 Rebuild the four notes with `python3 tools/issue_pdfs.py` from the repository root using Pandoc and XeLaTeX.
 
+**Astra 6.3 · 11–12 December 2026.** The accompanying calculations cover the [registered weak-current comparison](https://github.com/arivero/conneskk/commit/26d0c2977c6f8471becde7659901b0e803b34cc3), [the pole-subtracted test for #36](https://github.com/arivero/conneskk/commit/8fc748626628ab56eb076893657f7ca8137df3e5) and [the angular and radial breaking response for #8](https://github.com/arivero/conneskk/commit/2b43198b58d0f7c2cf52a881e87cfec2d502bc91).
+
 ## Archived branch tips
 
 The issue files above are the current calculations. The tags preserve the original working tips for comparison with their descendants and revisions. The table identifies which live calculation carries each line of work.
