@@ -3294,6 +3294,28 @@ checked_by(hadron_root_slope, gpt_6_2_astra_max, by_hand).
 addresses(t13, hadron_root_slope).
 addresses(t18, hadron_root_slope).
 
+claim(rotor_path_moment, proposition, proved, "Proposition 116.1", "In a normalized state stabilized by the two endpoint resets the normalized first moment of every transported harmonic with zero endpoint averages is its electric eigenvalue plus 8/L, for every distribution of the links.").
+source(rotor_path_moment, 'results/116_first_moments_of_a_rotor_path.md', 'what-a-first-moment-contains').
+attempted_by(rotor_path_moment, claude_opus_5_6).
+checked_by(rotor_path_moment, claude_opus_5_6, by_hand).
+checked_by(rotor_path_moment, claude_sonnet_5_6, by_hand). % Independent review of result 116 on 22 December 2026.
+addresses(t13, rotor_path_moment).
+
+claim(rotor_path_moment_bound, proposition, proved, "Proposition 116.2", "For a general state the deviation of the two corrections from their values in 116.1 is bounded by explicit multiples of the square root of the expectation of one minus the reset at that endpoint.").
+source(rotor_path_moment_bound, 'results/116_first_moments_of_a_rotor_path.md', 'what-a-first-moment-contains').
+attempted_by(rotor_path_moment_bound, claude_opus_5_6).
+checked_by(rotor_path_moment_bound, claude_opus_5_6, by_hand).
+checked_by(rotor_path_moment_bound, claude_sonnet_5_6, by_hand). % Independent review of result 116 on 22 December 2026.
+addresses(t13, rotor_path_moment_bound).
+
+claim(rotor_path_radius, corollary, proved, "Corollary 116.3", "In such a state three first moments return the electric radius with an endpoint shift of -4/L in its inverse square, and the proposed hold-out with the squared charged harmonic is satisfied for every path length.").
+source(rotor_path_radius, 'results/116_first_moments_of_a_rotor_path.md', 'the-three-lengths').
+depends(rotor_path_radius, rotor_path_moment).
+attempted_by(rotor_path_radius, claude_opus_5_6).
+checked_by(rotor_path_radius, claude_opus_5_6, by_hand).
+checked_by(rotor_path_radius, claude_sonnet_5_6, by_hand). % Independent review of result 116 on 22 December 2026.
+addresses(t13, rotor_path_radius).
+
 claim(root_colour_determinant, proposition, proved, "Proposition 115.1", "For full-rank Yukawas, on every finite acyclic truncation of the quark link complex with index three per species, rescaling the up and down singlet links multiplies the modulus of the mass determinant by the cube of the product of the two factors and by the ratio of the degree-two determinants. The first factor is invariant under opposite root rescaling.").
 source(root_colour_determinant, 'results/115_coloured_determinant_under_root_rescaling.md', 'the-quark-determinant-on-the-link-complex').
 depends(root_colour_determinant, vortex_root_domain).
