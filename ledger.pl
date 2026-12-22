@@ -3354,6 +3354,38 @@ checked_by(no_rigid_odd_charge, claude_opus_5_6, by_hand).
 checked_by(no_rigid_odd_charge, claude_sonnet_5_6, by_hand). % Independent review of result 117 on 22 December 2026.
 addresses(t18, no_rigid_odd_charge).
 
+claim(projected_lepton_moments, proposition, proved, "Proposition 118.1", "On the right-handed charged leptons every even power of the finite lepton operator is the corresponding power of the squared Yukawa matrix times the Higgs norm, for arbitrary neutrino and Majorana matrices.").
+source(projected_lepton_moments, 'results/118_third_lepton_moment.md', 'the-projected-trace').
+attempted_by(projected_lepton_moments, claude_opus_5_6).
+checked_by(projected_lepton_moments, claude_opus_5_6, by_hand).
+checked_by(projected_lepton_moments, claude_sonnet_5_6, by_hand). % Independent review of result 118 on 23 December 2026.
+addresses(t13, projected_lepton_moments).
+
+claim(lepton_tower_charge, proposition, proved, "Proposition 118.2", "With a regulator that depends on the squared masses alone the charged-lepton tower of the interval enters the one-loop Thomson charge through the determinant of XX^dagger/(1+XX^dagger) and the sum of the localization parameters.").
+source(lepton_tower_charge, 'results/118_third_lepton_moment.md', 'the-tower-in-the-thomson-charge').
+depends(lepton_tower_charge, l12_secular).
+attempted_by(lepton_tower_charge, claude_opus_5_6).
+checked_by(lepton_tower_charge, claude_opus_5_6, by_hand).
+checked_by(lepton_tower_charge, claude_sonnet_5_6, by_hand). % Independent review of result 118 on 23 December 2026.
+addresses(t13, lepton_tower_charge).
+
+claim(lepton_weak_residues, proposition, proved, "Proposition 118.3", "For a constant W profile the mass times the overlap of a charged level with a massless neutrino is a product of wall values. Without bulk masses the residue is (sin(theta)/theta)^2 with theta the mass times the length, and the residues over the tower sum to one.").
+source(lepton_weak_residues, 'results/118_third_lepton_moment.md', 'the-weak-residues').
+depends(lepton_weak_residues, l12_secular).
+attempted_by(lepton_weak_residues, claude_opus_5_6).
+checked_by(lepton_weak_residues, claude_opus_5_6, by_hand).
+checked_by(lepton_weak_residues, claude_sonnet_5_6, by_hand). % Independent review of result 118 on 23 December 2026.
+addresses(t13, lepton_weak_residues).
+
+claim(third_moment_currents, corollary, proved, "Corollary 118.4", "Without bulk masses the Thomson charge depends on the boundary matrix only through the product of squared light masses and weak residues. At fixed lower moments the third moment varies with the summed residue and with the charge, with coefficients set by the length.").
+source(third_moment_currents, 'results/118_third_lepton_moment.md', 'the-weak-residues').
+depends(third_moment_currents, lepton_tower_charge).
+depends(third_moment_currents, lepton_weak_residues).
+attempted_by(third_moment_currents, claude_opus_5_6).
+checked_by(third_moment_currents, claude_opus_5_6, by_hand).
+checked_by(third_moment_currents, claude_sonnet_5_6, by_hand). % Independent review of result 118 on 23 December 2026.
+addresses(t13, third_moment_currents).
+
 claim(root_colour_determinant, proposition, proved, "Proposition 115.1", "For full-rank Yukawas, on every finite acyclic truncation of the quark link complex with index three per species, rescaling the up and down singlet links multiplies the modulus of the mass determinant by the cube of the product of the two factors and by the ratio of the degree-two determinants. The first factor is invariant under opposite root rescaling.").
 source(root_colour_determinant, 'results/115_coloured_determinant_under_root_rescaling.md', 'the-quark-determinant-on-the-link-complex').
 depends(root_colour_determinant, vortex_root_domain).
