@@ -3316,6 +3316,44 @@ checked_by(rotor_path_radius, claude_opus_5_6, by_hand).
 checked_by(rotor_path_radius, claude_sonnet_5_6, by_hand). % Independent review of result 116 on 22 December 2026.
 addresses(t13, rotor_path_radius).
 
+claim(odd_charge_lattice, proposition, proved, "Proposition 117.1", "On every field of the adjoint parent the phase of the electric charge times the parity of B-L times fermion parity is a colour-centre element, so a neutral colour-singlet fermionic operator has odd B-L.").
+source(odd_charge_lattice, 'results/117_open_neutrino_line.md', 'charges-of-odd-operators').
+attempted_by(odd_charge_lattice, claude_opus_5_6).
+checked_by(odd_charge_lattice, claude_opus_5_6, by_hand).
+checked_by(odd_charge_lattice, claude_sonnet_5_6, by_hand). % Independent review of result 117 on 22 December 2026.
+addresses(t18, odd_charge_lattice).
+
+claim(open_neutrino_line, proposition, conditional, "Proposition 117.2", "At zero ordinary Higgs expectation and zero momentum transfer the fourth-colour tower gives a neutral odd operator with an interval density that vanishes at the walls and projects on the neutrino zero mode with the coefficient of result 111.").
+source(open_neutrino_line, 'results/117_open_neutrino_line.md', 'the-operator').
+depends(open_neutrino_line, fourth_colour_vector_transfer).
+attempted_by(open_neutrino_line, claude_opus_5_6).
+checked_by(open_neutrino_line, claude_opus_5_6, by_hand).
+checked_by(open_neutrino_line, claude_sonnet_5_6, by_hand). % Independent review of result 117 on 22 December 2026.
+addresses(t18, open_neutrino_line).
+
+claim(open_line_ratio, corollary, conditional, "Corollary 117.3", "To leading chiral order the strengths of the charged and the neutral pion in the open line have the ratio two to one, with the coefficient of the two-lepton form factor, and the sum of both operator orders is equal on the three pions.").
+source(open_line_ratio, 'results/117_open_neutrino_line.md', 'one-lepton-and-two-leptons').
+depends(open_line_ratio, open_neutrino_line).
+attempted_by(open_line_ratio, claude_opus_5_6).
+checked_by(open_line_ratio, claude_opus_5_6, by_hand).
+checked_by(open_line_ratio, claude_sonnet_5_6, by_hand). % Independent review of result 117 on 22 December 2026.
+addresses(t18, open_line_ratio).
+
+claim(open_line_strength, proposition, conditional, "Proposition 117.4", "The strength of the open line summed over the neutrino tower is the integral of its squared density and does not depend on the end signs of the neutrino bundle.").
+source(open_line_strength, 'results/117_open_neutrino_line.md', 'the-tower').
+depends(open_line_strength, open_neutrino_line).
+attempted_by(open_line_strength, claude_opus_5_6).
+checked_by(open_line_strength, claude_opus_5_6, by_hand).
+checked_by(open_line_strength, claude_sonnet_5_6, by_hand). % Independent review of result 117 on 22 December 2026.
+addresses(t18, open_line_strength).
+
+claim(no_rigid_odd_charge, proposition, proved, "Proposition 117.5", "An odd symmetry of the bulk action that acts locally on the bulk fields with a constant parameter and closes on translations is neutral under every bulk gauge generator, B-L included, in a rigid theory.").
+source(no_rigid_odd_charge, 'results/117_open_neutrino_line.md', 'is-it-a-supercharge').
+attempted_by(no_rigid_odd_charge, claude_opus_5_6).
+checked_by(no_rigid_odd_charge, claude_opus_5_6, by_hand).
+checked_by(no_rigid_odd_charge, claude_sonnet_5_6, by_hand). % Independent review of result 117 on 22 December 2026.
+addresses(t18, no_rigid_odd_charge).
+
 claim(root_colour_determinant, proposition, proved, "Proposition 115.1", "For full-rank Yukawas, on every finite acyclic truncation of the quark link complex with index three per species, rescaling the up and down singlet links multiplies the modulus of the mass determinant by the cube of the product of the two factors and by the ratio of the degree-two determinants. The first factor is invariant under opposite root rescaling.").
 source(root_colour_determinant, 'results/115_coloured_determinant_under_root_rescaling.md', 'the-quark-determinant-on-the-link-complex').
 depends(root_colour_determinant, vortex_root_domain).
