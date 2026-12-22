@@ -3294,6 +3294,35 @@ checked_by(hadron_root_slope, gpt_6_2_astra_max, by_hand).
 addresses(t13, hadron_root_slope).
 addresses(t18, hadron_root_slope).
 
+claim(root_colour_determinant, proposition, proved, "Proposition 115.1", "For full-rank Yukawas, on every finite acyclic truncation of the quark link complex with index three per species, rescaling the up and down singlet links multiplies the modulus of the mass determinant by the cube of the product of the two factors and by the ratio of the degree-two determinants. The first factor is invariant under opposite root rescaling.").
+source(root_colour_determinant, 'results/115_coloured_determinant_under_root_rescaling.md', 'the-quark-determinant-on-the-link-complex').
+depends(root_colour_determinant, vortex_root_domain).
+attempted_by(root_colour_determinant, claude_opus_5_6).
+checked_by(root_colour_determinant, claude_opus_5_6, by_hand).
+checked_by(root_colour_determinant, claude_sonnet_5_6, by_hand). % Independent review of result 115 on 22 December 2026, second version.
+addresses(t13, root_colour_determinant).
+addresses(t18, root_colour_determinant).
+
+claim(root_colour_scale, proposition, conditional, "Proposition 115.2", "At one loop and fixed microscopic colour coupling the slope of the six-flavour QCD scale under opposite root rescaling vanishes at zeroth order in the ratio of quark mass to internal gap, for every tower and mirror splitting. The neutron slope is the signed sum of quark contents plus the top content times the slope of the degree-two and colour-level determinants.").
+source(root_colour_scale, 'results/115_coloured_determinant_under_root_rescaling.md', 'the-response-of-the-qcd-scale-and-of-the-neutron').
+depends(root_colour_scale, root_colour_determinant).
+depends(root_colour_scale, hadron_root_slope).
+attempted_by(root_colour_scale, claude_opus_5_6).
+checked_by(root_colour_scale, claude_opus_5_6, by_hand).
+checked_by(root_colour_scale, claude_sonnet_5_6, by_hand). % Independent review of result 115 on 22 December 2026, second version.
+addresses(t13, root_colour_scale).
+addresses(t18, root_colour_scale).
+
+claim(common_root_colour_scale, corollary, conditional, "Corollary 115.3", "Common root rescaling moves the logarithm of the six-flavour QCD scale by 4/7 when six mirror quarks have masses proportional to the roots. The ordinary families contribute at second order in the ratio of quark mass to internal gap.").
+source(common_root_colour_scale, 'results/115_coloured_determinant_under_root_rescaling.md', 'the-direction-that-moves-the-scale').
+depends(common_root_colour_scale, root_colour_determinant).
+depends(common_root_colour_scale, mirror_scalar_gluons).
+attempted_by(common_root_colour_scale, claude_opus_5_6).
+checked_by(common_root_colour_scale, claude_opus_5_6, by_hand).
+checked_by(common_root_colour_scale, claude_sonnet_5_6, by_hand). % Independent review of result 115 on 22 December 2026, second version.
+addresses(t13, common_root_colour_scale).
+addresses(t18, common_root_colour_scale).
+
 claim(weak_root_curvature, proposition, proved, "Proposition 82.2", "At equal root norms the leading Fermi contact has zero first logarithmic derivative under opposite rescaling and curvature 4/(3 rho). The gradient projection removes a calculable part of the charged orbit norm at second order.").
 source(weak_root_curvature, 'results/82_opposite_root_response_of_the_nucleon.md', '').
 depends(weak_root_curvature, rooted_current_projection).
