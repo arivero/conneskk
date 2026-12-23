@@ -3354,6 +3354,22 @@ checked_by(no_rigid_odd_charge, claude_opus_5_6, by_hand).
 checked_by(no_rigid_odd_charge, claude_sonnet_5_6, by_hand). % Independent review of result 117 on 22 December 2026.
 addresses(t18, no_rigid_odd_charge).
 
+claim(open_doublet_line, proposition, conditional, "Proposition 117.6", "The fourth-colour exchange with the lepton of the weak doublet left open is a neutral odd operator with B-L = -1 and both right-handed channels. Its zero-mode coefficients are C_nu and C_e, and the strength of pi- to e over pi0 to nu is 2 C_e^2/C_nu^2, equal to 2 on the reflected family only.").
+source(open_doublet_line, 'results/117_open_neutrino_line.md', 'the-open-line-of-the-weak-doublet').
+depends(open_doublet_line, open_neutrino_line).
+attempted_by(open_doublet_line, claude_opus_5_6).
+checked_by(open_doublet_line, claude_opus_5_6, by_hand).
+checked_by(open_doublet_line, claude_opus_5_6, python("paper/odd_insertion.py: both coefficients from the left density, ratios 1.503 and 1.534 on the two slabs")).
+checked_by(open_doublet_line, claude_sonnet_5_6, by_hand). % Independent review of the additions to result 117 on 23 December 2026.
+addresses(t18, open_doublet_line).
+
+claim(octet_spinor_for_odd_charge, proposition, proved, "Proposition 117.7", "An odd charge of an asymptotically free light theory with gluons that commutes with colour, closes on translations and is conserved up to terms of positive mass dimension requires a colour-octet spinor with its charges, if all couplings vanish in the ultraviolet and the charge comes from a local current of linearly realized fields. No field of the adjoint parent is a colour octet with B-L nonzero.").
+source(octet_spinor_for_odd_charge, 'results/117_open_neutrino_line.md', 'is-it-a-supercharge').
+attempted_by(octet_spinor_for_odd_charge, claude_opus_5_6).
+checked_by(octet_spinor_for_odd_charge, claude_opus_5_6, by_hand).
+checked_by(octet_spinor_for_odd_charge, claude_sonnet_5_6, by_hand). % Independent review of the additions to result 117 on 23 December 2026.
+addresses(t18, octet_spinor_for_odd_charge).
+
 claim(projected_lepton_moments, proposition, proved, "Proposition 118.1", "On the right-handed charged leptons every even power of the finite lepton operator is the corresponding power of the squared Yukawa matrix times the Higgs norm, for arbitrary neutrino and Majorana matrices.").
 source(projected_lepton_moments, 'results/118_third_lepton_moment.md', 'the-projected-trace').
 attempted_by(projected_lepton_moments, claude_opus_5_6).

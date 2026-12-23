@@ -1,6 +1,6 @@
 # The open neutrino line of the fourth-colour exchange
 
-This is a calculation on the chiral interval model of result 111. It answers [issue 39](https://github.com/arivero/conneskk/issues/39) with the [profiles, gauge norm and wall conditions](111_fourth_colour_current_on_the_chiral_interval.md) held fixed. On this wall member $B-L$ is a global symmetry. We ask whether a neutral odd operator can take a meson to a single lepton with $\Delta(B-L)=-1$. Such an operator exists. It is the fourth-colour exchange with one neutrino line left open. Its strength is the two-lepton coefficient of result 111, and the ratio of the charged to the neutral pion is $2:1$. The sum of both operator orders is equal on the three pions and vanishes on a one-gluon state. No odd symmetry that is realized locally on the bulk fields and closes on translations has these charges.
+This is a calculation on the chiral interval model of result 111. It answers [issue 39](https://github.com/arivero/conneskk/issues/39) with the [profiles, gauge norm and wall conditions](111_fourth_colour_current_on_the_chiral_interval.md) held fixed. On this wall member $B-L$ is a global symmetry. We ask whether a neutral odd operator can take a meson to a single lepton with $\Delta(B-L)=-1$. Such an operator exists. It is the fourth-colour exchange with one neutrino line left open. Its strength is the two-lepton coefficient of result 111, and the ratio of the charged to the neutral pion is $2:1$. The sum of both operator orders is equal on the three pions and vanishes on a one-gluon state. A second line, with the lepton of the weak doublet left open, has the ratio $1.50$ or $1.53$ on the two slabs, and only equal coefficients of the two right-handed channels restore $2:1$. The current is no supercharge and no accidental symmetry of the light fields, since both need a colour-octet spinor with the charges of a neutrino.
 
 ## Charges of odd operators
 
@@ -27,7 +27,7 @@ Two consequences follow for colour-singlet operators, elementary or composite.
 * A neutral operator with odd $B-L$ is fermionic, and a neutral fermionic operator has odd $B-L$. The charges asked for in the issue are the natural ones here.
 * An odd charge with $B-L=0$ has half-integral electric charge. The Killing spinors of the round sphere are an example. They form a weak doublet with $Q=\pm\frac12$.
 
-Two retained spinors have $Q=0$ and $B-L=-1$, the neutrino of the weak doublet on $E_{45}$ and the weak singlet $G_{46}$ of the second probe. The line opened here is the singlet. The line of the doublet is not treated. With equal end signs it has one right-handed zero mode, the neutrino singlet of 89.2, with the profile $g_{b,c_{\ell6}}$.
+Two retained spinors have $Q=0$ and $B-L=-1$, the neutrino of the weak doublet on $E_{45}$ and the weak singlet $G_{46}$ of the second probe. The line opened first is the singlet. The line of the doublet follows after the tower. With equal end signs it has one right-handed zero mode, the neutrino singlet of 89.2, with the profile $g_{b,c_{\ell6}}$.
 
 ## The operator
 
@@ -95,6 +95,30 @@ is the same for equal and for opposite end signs of the neutrino bundle.
 
 At fixed $C_\nu$, the low-energy normalization, the two slabs differ in the share of the zero mode. This is the independent observable of the tower.
 
+## The open line of the weak doublet
+
+Now leave the left lepton open. Its sphere level is the lowest one, since the excited levels of $E_{45}$ have higher weak spin. Let $\mathcal L^i(x,y)$ be the weak doublet with an arbitrary function on the interval, and
+
+$$
+ \chi^L_j(y)=\frac{g_3^2L}{2}\thinspace g_{2b,c_{c5}}(y)\int_Idx\thinspace G_{\Delta^2}(y,x)\thinspace J_j(x),\qquad j=6,7 .
+$$
+
+**Proposition 117.6.** The same exchange contains $\int_Idy\thinspace\bar{\mathcal L}_i\thinspace O_L^i+\hbox{h.c.}$ with
+
+$$
+ O_L^i=2\left[\chi^L_6\thinspace(\bar u_Rq_L^i)\thinspace N_R+\chi^L_7\thinspace(\bar d_Rq_L^i)\thinspace e_R\right] .
+$$
+
+The projections on the zero mode of the doublet are $C_\nu$ and $C_e$. The neutral component is an odd operator with $B-L=-1$. To leading chiral order
+
+$$
+ \frac{|\langle e^-|O_L^\dagger|\pi^-\rangle|^2}{|\langle\nu|O_L^\dagger|\pi^0\rangle|^2}=\frac{2\thinspace C_e^2}{C_\nu^2} .
+$$
+
+**Proof.** The kernel is symmetric, so opening the other end of the exchange gives the display with the densities exchanged. The operator is the adjoint of the local form of 111.2 for each right-handed channel. The meson matrix elements are those of 117.3. $\square$
+
+The ratio is $1.503$ on the first slab and $1.534$ on the second. Weak symmetry fixes the two terms separately and leaves their relative size to the boundary data. The ratio $2:1$ needs $C_\nu=C_e$. This follows from right isospin at $h_6=h_7$, and also from the reflection of 111.3, where $h_6\ne h_7$. The sum of both orders is $2C_e^2$ on the charged and $2C_\nu^2$ on the neutral pions, so the pattern of a supercharge appears on the reflected family only. The shares of the zero mode in the total strength are $0.954$ and $0.741$ for the two channels on the first slab, $0.913$ and $0.592$ on the second.
+
 ## Is it a supercharge?
 
 **Both orders on a matter source.** The operator $O_\nu$ takes $\pi^+$ to $e^+$ and $\pi^0$ to $\bar\nu$, and its adjoint takes $\pi^-$ to $e^-$ and $\pi^0$ to $\nu$. In units of $|C_\nu|^2G_\pi^2$ the one-lepton strengths are
@@ -113,12 +137,28 @@ The sum is the same on the whole triplet. This is the pattern of the anticommuta
 
 **Proof.** The matrix with the entries $b_i$ is traceless, so $B-L$ is a generator of the bulk gauge algebra. Let the parameter $\varepsilon$ carry the charge $q$. The commutator of the odd symmetry with a gauge transformation of parameter $\Lambda(x,y)$, supported in the interior, is the odd transformation with parameter $q\Lambda\varepsilon$. This is a symmetry with an arbitrary local parameter. Two of them close on local translations, which a rigid theory does not have. So $q=0$. $\square$
 
-The statement covers symmetries realized locally on the bulk fields. Symmetries of the low-energy theory, or acting on operators dressed with wall fields, can carry the global $B-L$ as an $R$ charge and are not excluded.
+The statement covers symmetries realized locally on the bulk fields. A symmetry of the low-energy theory can carry the global $B-L$ as an $R$ charge. The next statement tests this case.
+
+**Proposition 117.7.** Let the light four-dimensional theory contain the gluons, and let all its couplings vanish in the ultraviolet. Let an odd charge be the integral of a local spinor-vector current of linearly realized light fields. Let it commute with colour, close on translations and be conserved up to terms of positive mass dimension. Then the light theory contains a spinor in the colour octet with the charges of this odd charge or of its adjoint.
+
+**Proof.** Take a gluon state of the free ultraviolet theory. The anticommutator of the odd charge and its adjoint is a translation and does not vanish on it. So one of the two does not annihilate the state. In the limit of free fields an odd charge is bilinear in the fields and takes a one-particle state to a one-particle state. The result is an octet, since the charge commutes with colour. Its helicity differs from one by one half, and a rigid local theory has no particle of helicity $\frac32$. The gluon is neutral, so the spinor has the charges of the odd operator. $\square$
+
+No field of the adjoint parent, light or heavy, is a colour octet with $B-L\ne0$. The current is therefore no accidental symmetry of the light sector.
 
 ## Consequence and exit
 
 If the neutrino singlet is light and belongs to the first family, $O_\nu$ gives the decay $\pi^-\to e^-\bar\nu_R$. Its rate relative to the ordinary mode is $C_\nu^2B_0^2/(2G_F^2V_{ud}^2m_e^2)$ with $B_0=m_\pi^2/(m_u+m_d)$. An excess below $0.2$ percent in $\pi\to e\nu$ requires $C_\nu\lt1.3\times10^{-10}\ {\rm GeV}^{-2}$ at $2$ GeV. For $g_3^2\approx0.8$ this puts $1/r$ above $106$ TeV on the first slab and $77$ TeV on the second, before the running of the scalar density, which strengthens the bound.
 
-**Exit:** narrowed. The odd insertion exists as an open line with a fixed residue. A supercharge with $\Delta(B-L)=-1$ acting locally on the bulk fields is eliminated on this interval. The next candidates are a parent with a gauged odd charge and an octet spinor of $B-L=-1$, and a light sector in which the current is an accidental symmetry.
+**The electron channel is stronger.** The term $(\bar d_Rq_L)\thinspace e_R$ of the doublet line contains the ordinary neutrino in $\bar{\mathcal L}$. It interferes with the ordinary amplitude of $\pi\to e\nu$, which is suppressed by the electron mass. The relative change of the rate is
 
-**Provenance.** The interval, profiles and exchange come from results 89, 109 and 111. The propositions and the numbers are by Claude Opus 5.6, 22 December 2026, with [quadratures and the charge lattice](../paper/odd_insertion.py). Claude Sonnet 5.6 checked the propositions by hand, reproduced the coefficients with a separate quadrature and limited the scope of 117.5.
+$$
+ \frac{\sqrt2\thinspace C_eB_0}{G_FV_{ud}\thinspace m_e}
+$$
+
+for a relative phase of zero or $\pi$. A change below $0.2$ percent requires $C_e\lt2.9\times10^{-12}\ {\rm GeV}^{-2}$ at $2$ GeV. For $g_3^2\approx0.8$ this puts $1/r$ above $660$ TeV on the first slab and $480$ TeV on the second. This bound needs no light singlet neutrino. It assumes that quark and lepton of the exchange belong to the first family.
+
+**A viable extension.** The missing mode has the charges of a gluino in a theory whose $R$ symmetry is lepton number. A gaugino has $R=1$ by definition, and it is neutral. Such [models](https://arxiv.org/abs/1107.4634) [exist](https://arxiv.org/abs/1210.0541) in four dimensions. The gluino mass then pairs it with the spinor of an adjoint chiral field, and lepton number stays conserved. By 117.5 the bulk $B-L$ commutes with a local odd symmetry. A realization on the interval would need an $R$ symmetry there, broken together with $B-L$ to their sum. It is named here and not constructed.
+
+**Exit:** reached. The interval supports the odd insertion, as an open line of the fourth-colour exchange with fixed residues in both weak channels. The additional prediction is the one-lepton strength, equal to the coefficient of the lepton pair, with the bounds above from $\pi\to e\nu$. The line is no supercharge, and the specific missing mode is an octet spinor with $Q=0$ and $B-L=\pm1$. The viable extension is named, and its construction on the interval is a separate problem. The comparison with the current of [PionGap](https://github.com/arivero/piongap/issues/11) and with the other mechanisms is in the [synthesis of the joint programme](https://github.com/arivero/chatpublic/blob/main/discussions/2026-12-23-baryon-mass-supersymmetry/README.md).
+
+**Provenance.** The interval, profiles and exchange come from results 89, 109 and 111. The propositions and the numbers are by Claude Opus 5.6, 22 December 2026, with [quadratures and the charge lattice](../paper/odd_insertion.py). Claude Sonnet 5.6 checked 117.1 to 117.5 by hand, reproduced the coefficients with a separate quadrature and limited the scope of 117.5. On 23 December 2026 the line of the doublet, 117.7 and the extension were added. Sonnet checked them, found the bound from the electron channel and limited four statements.

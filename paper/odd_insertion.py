@@ -84,6 +84,17 @@ for h_colour, h_lepton in ((0.2, -0.3), (0.25, -0.45)):
             assert signs != "equal" or (abs(e[0]) < 1e-9 and abs(overlap[0] ** 2 / c0 ** 2 - 1) < 1e-4)
         reference = {(0.2, "nu"): 1.822251, (0.2, "e "): 1.579643, (0.25, "nu"): 0.963044, (0.25, "e "): 0.843497}[(h_colour, name)]
         assert abs(c0 - reference) < 2e-5                                                  # table of result 111
+    # open line of the weak doublet: the density sits at the left lepton, the exchange ends on the right-handed pair
+    doublet, quark, found = profile(2 * B, (H5 - h_lepton) / (2 * B)), profile(2 * B, (H5 - h_colour) / (2 * B)), {}
+    for name, link in zip(("nu", "e "), LINKS):
+        right = profile(B, (link - h_colour) / B) * profile(B, (link - h_lepton) / B)
+        chi = LENGTH / 2 * quark * line(right, gap)
+        c0, total = w @ (chi * doublet), w @ chi ** 2
+        found[name] = c0
+        print("  doublet line, %s: C = %.6f, total strength S = %.6f, share of the zero mode %.4f" % (name, c0, total, c0 ** 2 / total))
+        reference = {(0.2, "nu"): 1.822251, (0.2, "e "): 1.579643, (0.25, "nu"): 0.963044, (0.25, "e "): 0.843497}[(h_colour, name)]
+        assert abs(c0 - reference) < 2e-5
+    print("  doublet line: strength of pi- -> e_R over pi0 -> nu_R = %.4f" % (2 * found["e "] ** 2 / found["nu"] ** 2))
 
 # 2. one-lepton strengths of the pions: O = 2 C [(ubar_L u_R) nu_L + (dbar_L u_R) e_L]
 F_pi, m_pi, m_e, G, V = 92.2e-3, 0.13957, 0.000511, 1.1664e-5, 0.9737
@@ -96,4 +107,8 @@ print("with pi0-eta mixing %.4f: %.3f" % (eps, 2 / (1 + eps / np.sqrt(3)) ** 2))
 excess = 2e-3
 cmax = np.sqrt(2 * excess) * G * V * m_e / B0
 print("pi -> e nu_R below %.1e of pi -> e nu: C <= %.2e GeV^-2 at 2 GeV" % (excess, cmax))
+cemax = excess * G * V * m_e / (np.sqrt(2) * B0)                                            # interference of the electron channel with V-A
+print("electron channel, interference: C_e <= %.2e GeV^-2, 1/r above %.0f and %.0f TeV for g_3^2 = 0.8"
+      % (cemax, np.sqrt(1.579643 * .8 / cemax) / 1e3, np.sqrt(0.843497 * .8 / cemax) / 1e3))
+assert abs(cemax / 2.9e-12 - 1) < 0.02
 print("all assertions hold")
