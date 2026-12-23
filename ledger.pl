@@ -3409,6 +3409,35 @@ attempted_by(dynamical_wall_three_masses, claude_opus_5_6).
 checked_by(dynamical_wall_three_masses, claude_sonnet_5_6, by_hand).
 addresses(t13, dynamical_wall_three_masses).
 
+%% Lepton families as zero modes of a form-valued field (result 124).
+claim(form_kernels_per_colour_rep, proposition, proved, "Proposition 124.1", "On the projective plane each colour representation is the cohomology of exactly three irreducible homogeneous bundles, one in each degree, and for the singlet these are the forms O, Omega^1, K. A kernel on the weak sphere never holds two states of equal electric charge. If each of the three bundles occurs once, three charged-lepton families share one chirality exactly for the grading by total degree, whose index is the Euler number 3.").
+source(form_kernels_per_colour_rep, 'results/124_lepton_families_as_form_kernels.md', '1-which-kernels-carry-three-lepton-families').
+attempted_by(form_kernels_per_colour_rep, claude_fable_5_2).
+checked_by(form_kernels_per_colour_rep, claude_sonnet_5_6, by_hand).
+addresses(t13, form_kernels_per_colour_rep).
+addresses(t18, form_kernels_per_colour_rep).
+
+claim(colour_invariant_family_coupling, proposition, proved, "Proposition 124.2", "The wedge product with the Kaehler form and its adjoint generate all complex three by three matrices on the three harmonic forms, so every overlap matrix X is a colour-invariant coupling of the root. If the coupling is a cup product, X is triangular and the product of the three masses is |h_0|^3.").
+source(colour_invariant_family_coupling, 'results/124_lepton_families_as_form_kernels.md', '2-the-overlap-matrix').
+depends(colour_invariant_family_coupling, form_kernels_per_colour_rep).
+attempted_by(colour_invariant_family_coupling, claude_fable_5_2).
+checked_by(colour_invariant_family_coupling, claude_sonnet_5_6, by_hand).
+addresses(t13, colour_invariant_family_coupling).
+
+claim(cup_product_mass_relations, theorem, conditional, "Theorem 124.3", "If the coupling is a cup product with classes h_0, h_1, h_2, one class gives the masses (1,1,1), (0,1,1) or (0,0,1), the pair h_0, h_1 gives m_2/m_3 >= 0.68, the pair h_0, h_2 and the exponential give m_2^2 = m_1 m_3, and h_1, h_2 give m_1 = 0. At M_Z the charged leptons have m_2^2/(m_1 m_3) = 12.4 and m_2/m_3 = 0.059, so every restricted choice fails.").
+source(cup_product_mass_relations, 'results/124_lepton_families_as_form_kernels.md', '3-the-cup-product-restricted-classes-and-the-test').
+depends(cup_product_mass_relations, colour_invariant_family_coupling).
+attempted_by(cup_product_mass_relations, claude_fable_5_2).
+checked_by(cup_product_mass_relations, claude_fable_5_2, python("paper/lepton_families_form_kernels.py, blocks 3 and 6")).
+checked_by(cup_product_mass_relations, claude_sonnet_5_6, by_hand).
+addresses(t13, cup_product_mass_relations).
+
+claim(no_string_on_colour_line, proposition, proved, "Proposition 124.4", "In the total space S^5 x S^2 every map of a two-sphere projects to the colour base with degree zero, and the three-sphere over a colour line bounds. Closed strings and membranes have no wrapping number on a colour line, and no topological weight for them is defined in the parent.").
+source(no_string_on_colour_line, 'results/124_lepton_families_as_form_kernels.md', '4-strings-wrapped-on-the-colour-line').
+attempted_by(no_string_on_colour_line, claude_fable_5_2).
+checked_by(no_string_on_colour_line, claude_sonnet_5_6, by_hand).
+addresses(t13, no_string_on_colour_line).
+
 claim(compensated_hypercharge, theorem, proved, "Theorem 119.1", "If at almost every point of the internal space the Killing field of hypercharge is the field of generators T_f of the non-abelian factors, then 1/g_Y <= sum_f sqrt(2 d_f tau_f)/g_f with tau_f the supremum of tr T_f^2, for every invariant metric and weight. If it is independent of them on an open set there is no such bound.").
 source(compensated_hypercharge, 'results/119_floor_of_the_weak_angle.md', 'the-bound').
 attempted_by(compensated_hypercharge, claude_fable_5_2).
