@@ -3603,6 +3603,31 @@ checked_by(rotor_path_screened_energies, claude_opus_5_6, python("paper/rotor_pa
 checked_by(rotor_path_screened_energies, claude_sonnet_5_6, by_hand).
 addresses(t18, rotor_path_screened_energies).
 
+%% Wrapped electric string in the split orientation pattern (result 123).
+claim(split_pattern_electric_sheet, proposition, proved, "Proposition 123.1", "The electric string has sheet anomaly minus (v^2 + B) in the aligned and in the split orientation pattern. Its unit wrap on the weak sphere has one zero mode of lambda_+, one of lambda_- and two of the conjugate of rho, saturated by the determinant of the root coefficients.").
+source(split_pattern_electric_sheet, 'results/123_wrapped_string_in_the_split_pattern.md', '1-the-sheet-in-the-two-patterns').
+depends(split_pattern_electric_sheet, hopf_split_pattern_completion).
+attempted_by(split_pattern_electric_sheet, claude_fable_5_2).
+checked_by(split_pattern_electric_sheet, claude_opus_5_6, python("paper/wrapped_string_split_pattern.py blocks 1 and 2, exact fractions")).
+checked_by(split_pattern_electric_sheet, claude_sonnet_5_6, by_hand).
+addresses(t18, split_pattern_electric_sheet).
+
+claim(wrapped_string_root_bilinear, proposition, conditional, "Proposition 123.2", "For a dilute unit saddle with nonzero prefactor the wrapped electric string generates the mass term K exp(-i theta_e) eps_ab h_+^a h_-^b that mixes the two root doublets, with m_A^2 = 2|K|/(rho(1 - d_v)) at equal root norms. In the split pattern the colour angle is Theta_0 - u + theta_m and E/N = -4/3.").
+source(wrapped_string_root_bilinear, 'results/123_wrapped_string_in_the_split_pattern.md', '2-the-harmonic-as-a-four-dimensional-operator').
+depends(wrapped_string_root_bilinear, split_pattern_electric_sheet).
+attempted_by(wrapped_string_root_bilinear, claude_fable_5_2).
+checked_by(wrapped_string_root_bilinear, claude_sonnet_5_6, by_hand).
+addresses(t18, wrapped_string_root_bilinear).
+
+claim(split_pattern_no_string_mixing, no_go, proved, "Theorem 123.3", "With no coupling between the two lifts and the sheet vertices of results 86 and 90, the number of quarks of the common lift minus that of the conjugate lift is conserved by the bulk, the electric sheet and colour instantons, and changes only together with baryon number in weak instantons. The gas of wrapped electric strings generates no mass link between the lifts, hence no V_cb and V_ub of a single third family.").
+source(split_pattern_no_string_mixing, 'results/123_wrapped_string_in_the_split_pattern.md', '3-the-conserved-charge').
+depends(split_pattern_no_string_mixing, hopf_family_mass_links).
+depends(split_pattern_no_string_mixing, split_pattern_electric_sheet).
+attempted_by(split_pattern_no_string_mixing, claude_fable_5_2).
+checked_by(split_pattern_no_string_mixing, claude_opus_5_6, python("paper/wrapped_string_split_pattern.py block 3: charges of all listed vertices and of the instanton determinant")).
+checked_by(split_pattern_no_string_mixing, claude_sonnet_5_6, by_hand).
+addresses(t18, split_pattern_no_string_mixing).
+
 claim(root_colour_determinant, proposition, proved, "Proposition 115.1", "For full-rank Yukawas, on every finite acyclic truncation of the quark link complex with index three per species, rescaling the up and down singlet links multiplies the modulus of the mass determinant by the cube of the product of the two factors and by the ratio of the degree-two determinants. The first factor is invariant under opposite root rescaling.").
 source(root_colour_determinant, 'results/115_coloured_determinant_under_root_rescaling.md', 'the-quark-determinant-on-the-link-complex').
 depends(root_colour_determinant, vortex_root_domain).
