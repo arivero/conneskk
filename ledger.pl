@@ -3520,6 +3520,51 @@ prior_work(hopf_family_exchange_sign, not_found, "arXiv API searches of 23 Decem
 prior_work(hopf_lepton_orientation_anomaly, partial, "Integrality of the Green-Schwarz classes is standard, Monnier and Moore, arXiv:1808.01334. Its use to select the orientation of doublet profiles was not found.").
 prior_work(hopf_family_mass_basis, known, "Langacker and Plumacher, arXiv:hep-ph/0001204, give the formalism of family-dependent neutral vectors.").
 
+%% Orientation patterns of three families (result 121).
+hypothesis(gs_unimodular_lattice, "The anomaly of the vortex charge is cancelled by six-dimensional tensor fields with a unimodular lattice of string charges, X = alpha lambda/2 + beta v^2 + ..., alpha characteristic, without inflow from a further dimension.").
+claim(hopf_family_mass_links, proposition, proved, "Proposition 121.1", "A mass link with one root requires equal orientation of doublet and singlet. A link between opposite orientations has vortex charge plus or minus three and an odd number of internal Dirac matrices.").
+source(hopf_family_mass_links, 'results/121_orientation_patterns_of_three_families.md', '1-orientation-and-mass-links').
+depends(hopf_family_mass_links, hopf_locked_chiral_anomaly_spectrum).
+attempted_by(hopf_family_mass_links, claude_opus_5_6).
+checked_by(hopf_family_mass_links, claude_opus_5_6, by_hand).
+checked_by(hopf_family_mass_links, claude_fable_5_2, by_hand).
+addresses(t18, hopf_family_mass_links).
+claim(hopf_split_family_rotation, proposition, proved, "Proposition 121.2", "At weak restoration the coupling of the vortex field to two singlets of opposite orientation rotates the right-handed fields of the single family by kappa = mu/(sqrt 3 M), M = sqrt 2/r, and the left-handed ones by at most 2 (m_i/m_3) kappa.").
+source(hopf_split_family_rotation, 'results/121_orientation_patterns_of_three_families.md', '1-orientation-and-mass-links').
+depends(hopf_split_family_rotation, hopf_family_mass_links).
+attempted_by(hopf_split_family_rotation, claude_opus_5_6).
+checked_by(hopf_split_family_rotation, claude_opus_5_6, by_hand).
+checked_by(hopf_split_family_rotation, claude_opus_5_6, python("paper/family_orientation_patterns.py block 5: overlaps and singular vectors of the four by four mass matrix")).
+checked_by(hopf_split_family_rotation, claude_fable_5_2, by_hand).
+addresses(t18, hopf_split_family_rotation).
+claim(hopf_signed_doublet_condition, theorem, conditional, "Theorem 121.3", "With A the signed number of left doublets, quantized Green-Schwarz classes require 6 | A, and 12 | A for an even lattice. The signed number of lepton families is 3 n modulo 6. Three lepton families share one orientation. With them fixed the signed number of quark families can be 3, 1, -1, -3, each with a solution in rank two.").
+source(hopf_signed_doublet_condition, 'results/121_orientation_patterns_of_three_families.md', '2-quantized-classes').
+depends(hopf_signed_doublet_condition, hopf_lepton_orientation_anomaly).
+depends(hopf_signed_doublet_condition, hyp(gs_unimodular_lattice)).
+attempted_by(hopf_signed_doublet_condition, claude_opus_5_6).
+checked_by(hopf_signed_doublet_condition, claude_opus_5_6, by_hand).
+checked_by(hopf_signed_doublet_condition, claude_opus_5_6, python("paper/family_orientation_patterns.py, exact fractions for one to six families and all 4096 assignments")).
+checked_by(hopf_signed_doublet_condition, claude_fable_5_2, by_hand).
+overturn(hopf_signed_doublet_condition, "A cancellation by inflow from a further dimension, matter outside the species of 90.1, or a charge lattice that is not unimodular.").
+addresses(t18, hopf_signed_doublet_condition).
+claim(hopf_split_pattern_completion, proposition, conditional, "Proposition 121.4", "For signed quark number -1 the vortex-neutral representation P^2 + 3 P D completes the polynomial to (v^2 + B)(c_2(E) + l^2). The vortex charge then has no gravitational, cubic or weak anomaly in four dimensions, and the magnetic row of 92.1 has no neutral source.").
+source(hopf_split_pattern_completion, 'results/121_orientation_patterns_of_three_families.md', '2-quantized-classes').
+depends(hopf_split_pattern_completion, hopf_signed_doublet_condition).
+depends(hopf_split_pattern_completion, vortex_neutral_spectator_tensor).
+attempted_by(hopf_split_pattern_completion, claude_opus_5_6).
+checked_by(hopf_split_pattern_completion, claude_opus_5_6, python("paper/family_orientation_patterns.py block 2, exact")).
+checked_by(hopf_split_pattern_completion, claude_fable_5_2, by_hand).
+addresses(t18, hopf_split_pattern_completion).
+claim(hopf_even_vector_flavour, proposition, proved, "Proposition 121.5", "In the conjugate lift the source of each of the eight chiral fields is minus its reflection. Photon and Z couple equally to all families in every orientation pattern. In a split pattern an even vector changes flavour through the single family with coupling plus or minus 2 conj(U_3i) U_3j J_+.").
+source(hopf_even_vector_flavour, 'results/121_orientation_patterns_of_three_families.md', '3-flavour').
+depends(hopf_even_vector_flavour, hopf_family_reflection).
+depends(hopf_even_vector_flavour, hopf_family_lift_sources).
+attempted_by(hopf_even_vector_flavour, claude_opus_5_6).
+checked_by(hopf_even_vector_flavour, claude_opus_5_6, by_hand).
+checked_by(hopf_even_vector_flavour, claude_opus_5_6, python("paper/family_orientation_patterns.py block 4: parity of the lowest pole and of the eight sources at the fitted members")).
+checked_by(hopf_even_vector_flavour, claude_fable_5_2, by_hand).
+addresses(t18, hopf_even_vector_flavour).
+
 claim(root_colour_determinant, proposition, proved, "Proposition 115.1", "For full-rank Yukawas, on every finite acyclic truncation of the quark link complex with index three per species, rescaling the up and down singlet links multiplies the modulus of the mass determinant by the cube of the product of the two factors and by the ratio of the degree-two determinants. The first factor is invariant under opposite root rescaling.").
 source(root_colour_determinant, 'results/115_coloured_determinant_under_root_rescaling.md', 'the-quark-determinant-on-the-link-complex').
 depends(root_colour_determinant, vortex_root_domain).
