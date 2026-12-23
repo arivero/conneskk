@@ -3581,6 +3581,28 @@ checked_by(hopf_even_vector_flavour, claude_opus_5_6, python("paper/family_orien
 checked_by(hopf_even_vector_flavour, claude_fable_5_2, by_hand).
 addresses(t18, hopf_even_vector_flavour).
 
+%% Radius of a rotor path (result 122).
+claim(reset_defect_bounds, proposition, proved, "Propositions 122.4 and 122.5", "The reset defect kappa_d is at least the average holonomy defect of the links, and rho times its sum over the nodes is at most the energy of any trial state minus the ground energy without resets.").
+source(reset_defect_bounds, 'results/122_radius_of_a_rotor_path.md', '2-exact-statements-on-kappa_d').
+attempted_by(reset_defect_bounds, claude_fable_5_2).
+checked_by(reset_defect_bounds, claude_opus_5_6, by_hand).
+checked_by(reset_defect_bounds, claude_sonnet_5_6, by_hand).
+addresses(t18, reset_defect_bounds).
+
+claim(reset_moment_two_sided, proposition, proved, "Proposition 122.7", "For a projective reset the endpoint term of a first moment differs from its value at zero defect by a cross term and a quantity between two and four times the average of the squared harmonic on the defect part of the state.").
+source(reset_moment_two_sided, 'results/122_radius_of_a_rotor_path.md', '4-sharper-error-terms-for-result-116').
+attempted_by(reset_moment_two_sided, claude_fable_5_2).
+checked_by(reset_moment_two_sided, claude_opus_5_6, by_hand).
+checked_by(reset_moment_two_sided, claude_sonnet_5_6, by_hand).
+addresses(t18, reset_moment_two_sided).
+
+claim(rotor_path_screened_energies, proposition, conditional, "Proposition 122.9", "At leading order in strong coupling, for endpoints on one axis and no hypercharge flux, the lowest energies in the three channels are 16/3 g3^2, 3 g2^2 and 28/3 g3^2 + 3 g2^2 for four or more links and the straight electric energies for one or two links. The first plaquette correction fails the test of one metric with the hold-out label (6,0).").
+source(rotor_path_screened_energies, 'results/122_radius_of_a_rotor_path.md', '6-energies-in-the-channels-abc').
+attempted_by(rotor_path_screened_energies, claude_opus_5_6).
+checked_by(rotor_path_screened_energies, claude_opus_5_6, python("paper/rotor_path_energies.py part 2: exact search of the smallest screening graph and rational second-order corrections")).
+checked_by(rotor_path_screened_energies, claude_sonnet_5_6, by_hand).
+addresses(t18, rotor_path_screened_energies).
+
 claim(root_colour_determinant, proposition, proved, "Proposition 115.1", "For full-rank Yukawas, on every finite acyclic truncation of the quark link complex with index three per species, rescaling the up and down singlet links multiplies the modulus of the mass determinant by the cube of the product of the two factors and by the ratio of the degree-two determinants. The first factor is invariant under opposite root rescaling.").
 source(root_colour_determinant, 'results/115_coloured_determinant_under_root_rescaling.md', 'the-quark-determinant-on-the-link-complex').
 depends(root_colour_determinant, vortex_root_domain).
