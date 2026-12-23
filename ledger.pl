@@ -3479,6 +3479,39 @@ checked_by(lepton_member_phases, claude_fable_5_2, python("paper/lepton_lock_uni
 checked_by(lepton_member_phases, claude_sonnet_5_6, by_hand).
 addresses(t13, lepton_member_phases).
 
+%% The relation of the third moment to current residues on compact members (result 118) and two eliminated origins (result 126).
+claim(moment_relation_on_compact_members, proposition, proved, "Proposition 118.6", "On a compact internal space with three equal lepton families that meet in one link h times a family matrix X, the weak residue of a light lepton is one analytic function rho of its squared mass, and the regulated Thomson charge is a sum of ln m_k^2 + tau(m_k^2), for every X with small singular values. At fixed first and second moments the sum of the residues varies as one sixth of the third derivative of rho times the third moment, and the charge as -1/(9 pi P) at leading order. The currents give no condition on the masses.").
+source(moment_relation_on_compact_members, 'results/118_third_lepton_moment.md', 'the-relation-on-a-compact-member').
+depends(moment_relation_on_compact_members, third_moment_currents).
+attempted_by(moment_relation_on_compact_members, claude_opus_5_6).
+checked_by(moment_relation_on_compact_members, claude_opus_5_6, python("paper/lepton_moment_weak_sphere.py, blocks 3 and 4")).
+checked_by(moment_relation_on_compact_members, claude_sonnet_5_6, by_hand).
+addresses(t13, moment_relation_on_compact_members).
+
+claim(lepton_rotor_on_weak_sphere, proposition, proved, "Proposition 118.7", "On the round weak sphere with a doublet of vortex charge two, a singlet of charge one and the root in the lowest section of charge one, the light right-handed lepton is a rigid rotor in a constant field and its weak residue is 1 - x/6 - x^2/9 - 7x^3/540 + 2x^4/135 + ... with x the squared mass in units of the radius.").
+source(lepton_rotor_on_weak_sphere, 'results/118_third_lepton_moment.md', 'the-relation-on-a-compact-member').
+depends(lepton_rotor_on_weak_sphere, moment_relation_on_compact_members).
+attempted_by(lepton_rotor_on_weak_sphere, claude_opus_5_6).
+checked_by(lepton_rotor_on_weak_sphere, claude_opus_5_6, python("paper/lepton_moment_weak_sphere.py, blocks 1 and 2")).
+checked_by(lepton_rotor_on_weak_sphere, claude_sonnet_5_6, by_hand).
+addresses(t13, lepton_rotor_on_weak_sphere).
+
+claim(threshold_matrix_of_vector_towers, proposition, proved, "Propositions 126.1 and 126.2", "The tower of each lepton member on the colour base contains one colour singlet, its zero mode, so a tree matrix of rank one with several entries is an input. In Feynman gauge the towers of the four-dimensional Abelian vector fields multiply the tree entry (p,q) by 1 - eta |p-q|, for the minimal words of the link, and the matrix of these factors has the determinant 4 eta^2 (1 - eta).").
+source(threshold_matrix_of_vector_towers, 'results/126_thresholds_and_a_field_for_the_lepton_matrix.md', '2-the-threshold-matrix-of-the-abelian-towers').
+depends(threshold_matrix_of_vector_towers, form_kernels_per_colour_rep).
+attempted_by(threshold_matrix_of_vector_towers, claude_fable_5_2).
+checked_by(threshold_matrix_of_vector_towers, claude_fable_5_2, python("paper/lepton_tower_thresholds.py, blocks 1 to 3")).
+checked_by(threshold_matrix_of_vector_towers, claude_sonnet_5_6, by_hand).
+addresses(t13, threshold_matrix_of_vector_towers).
+
+claim(wall_field_with_tower_loop, no_go, proved, "Theorem 126.4", "Let the lepton matrix be a wall field with the renormalizable potential of 118.5 and a sum over the singular values whose negative derivative is strictly convex in the squared singular value, as for the loop of the lepton tower without bulk masses. Every stationary point with three different singular values is a maximum in the phase of the determinant, so a local minimum has at most two different masses.").
+source(wall_field_with_tower_loop, 'results/126_thresholds_and_a_field_for_the_lepton_matrix.md', '4-the-matrix-as-a-field-with-both-potentials').
+depends(wall_field_with_tower_loop, dynamical_wall_three_masses).
+attempted_by(wall_field_with_tower_loop, claude_fable_5_2).
+checked_by(wall_field_with_tower_loop, claude_fable_5_2, python("paper/lepton_tower_thresholds.py, blocks 5 and 6")).
+checked_by(wall_field_with_tower_loop, claude_sonnet_5_6, by_hand).
+addresses(t13, wall_field_with_tower_loop).
+
 claim(compensated_hypercharge, theorem, proved, "Theorem 119.1", "If at almost every point of the internal space the Killing field of hypercharge is the field of generators T_f of the non-abelian factors, then 1/g_Y <= sum_f sqrt(2 d_f tau_f)/g_f with tau_f the supremum of tr T_f^2, for every invariant metric and weight. If it is independent of them on an open set there is no such bound.").
 source(compensated_hypercharge, 'results/119_floor_of_the_weak_angle.md', 'the-bound').
 attempted_by(compensated_hypercharge, claude_fable_5_2).
