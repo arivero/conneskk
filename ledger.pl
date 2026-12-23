@@ -3415,6 +3415,111 @@ checked_by(rotor_floor, claude_fable_5_2, by_hand). % Review of result 119 on 23
 checked_by(rotor_floor, claude_sonnet_5_6, by_hand). % Review of result 119 on 23 December 2026.
 addresses(t18, rotor_floor).
 
+%% Doublet orientation and the heavy neutral exchange between two lepton families.
+hypothesis(hopf_two_family_lifts, "The neutral transverse pencil of 97 with equal root norms, minimal vertices and no independent source contact. The third lepton doublet is a copy of the first (lift I, vortex charge 2) or its complex conjugate on the weak sphere with the Hopf and auxiliary weights of the first (lift II, vortex charge -2). The Z is the lowest mode odd under the reflection, and the heavy kernel is the static sum over the other modes after removal of the photon.").
+hypothesis(hopf_collapse_truncated_path, "The fixed-shape shrink of 93.1 and 97 at fixed I_3, I_Q, Z_6, f_S and five-form action, with zero root stiffness in the scaled form, for the continuum problem with the Galerkin limit taken at each radius before the collapse. The interchange of the two limits is not proved.").
+hypothesis(gs_integral_family_lifts, "The six-dimensional species of 90.1 for three families with vortex-neutral spectators. A conjugate lift reverses the vortex charge and the six-dimensional chirality of the lepton or of the quark species of one family and keeps hypercharge and four-dimensional chirality. The anomaly is cancelled by two-forms whose classes have integer or half-integer coefficients on v^2 and p_1/2.").
+
+claim(hopf_family_reflection, lemma, proved, "Lemma 120.1", "At equal root norms the reflection of the meridian with a sign change of the rotation, Abelian and tensor profiles preserves the kinetic and mass forms of the neutral pencil. The photon is odd, the weak source of the neutrino goes to that of the electron and the Abelian source to minus that of the electron.").
+source(hopf_family_reflection, 'results/120_doublet_orientation_and_family_exchange.md', '2-the-reflection-and-the-two-lifts').
+depends(hopf_family_reflection, hopf_transverse_current_pencil).
+attempted_by(hopf_family_reflection, claude_fable_5_2).
+checked_by(hopf_family_reflection, claude_fable_5_2, by_hand).
+checked_by(hopf_family_reflection, claude_fable_5_2, python("paper/doublet_orientation_exchange.py block 3: invariance of H and K and the two source identities on the Galerkin forms of 97")).
+checked_by(hopf_family_reflection, claude_opus_5_6, by_hand). % Independent review of result 120 on 23 December 2026.
+addresses(t18, hopf_family_reflection).
+
+claim(hopf_family_lift_sources, proposition, conditional, "Proposition 120.2", "A copy at vortex charge 2 has equal doublet densities and equal sources. The line at vortex charge -2 is the unique one whose Serre dual is isometric to the line of the first family. Its densities are exchanged, its source is minus the reflected source of the first family, and its electric charges, first complementary mass and W vertex modulus are unchanged.").
+source(hopf_family_lift_sources, 'results/120_doublet_orientation_and_family_exchange.md', '2-the-reflection-and-the-two-lifts').
+depends(hopf_family_lift_sources, hopf_family_reflection).
+depends(hopf_family_lift_sources, hopf_diagonal_hypercharge).
+depends(hopf_family_lift_sources, hyp(hopf_two_family_lifts)).
+attempted_by(hopf_family_lift_sources, claude_fable_5_2).
+checked_by(hopf_family_lift_sources, claude_fable_5_2, by_hand).
+checked_by(hopf_family_lift_sources, claude_opus_5_6, by_hand). % Independent review of result 120 on 23 December 2026.
+addresses(t18, hopf_family_lift_sources).
+
+claim(hopf_family_exchange_sign, theorem, conditional, "Theorem 120.3", "With four nonnegative forms V, A1, T, A0 of the heavy kernel the ratio R_13 is -(A1+T)/(A0+V) in lift I and (A1-T)/(A0-V) in lift II. It is nonpositive in lift I on every member for every positive kernel that commutes with the reflection. In lift II both signs occur.").
+source(hopf_family_exchange_sign, 'results/120_doublet_orientation_and_family_exchange.md', '3-the-four-forms-and-the-sign').
+depends(hopf_family_exchange_sign, hopf_family_lift_sources).
+attempted_by(hopf_family_exchange_sign, claude_fable_5_2).
+checked_by(hopf_family_exchange_sign, claude_fable_5_2, by_hand).
+checked_by(hopf_family_exchange_sign, claude_fable_5_2, python("paper/doublet_orientation_exchange.py: parity selection and positivity of the four forms on seven members, sign of the ratio in lift I on all of them")).
+checked_by(hopf_family_exchange_sign, claude_opus_5_6, by_hand). % Independent review of result 120 on 23 December 2026.
+addresses(t18, hopf_family_exchange_sign).
+
+claim(hopf_family_exchange_restored, proposition, conditional, "Proposition 120.4", "At restoration V0 = 4 nu/(3 IW Mv0^2), T1 = omega/(18 IW Delta), A0 = IE/(36 IY^2 lambda_F) + (8 IE + 3 IC)^2/(2304 IY^2 fS^2) and A1 = 1/(3 IY Delta) + (4/3) Pi_h(Delta). The pole 1/(IY t) of the singlet sum has the partner 1/(3 IY (t + Delta)) in the difference form. A1 exceeds T1 whenever IW/IY exceeds omega/6.").
+source(hopf_family_exchange_restored, 'results/120_doublet_orientation_and_family_exchange.md', '4-restoration').
+depends(hopf_family_exchange_restored, hopf_family_exchange_sign).
+depends(hopf_family_exchange_restored, dual_tensor_round_poles).
+depends(hopf_family_exchange_restored, hopf_current_translation).
+depends(hopf_family_exchange_restored, finite_weak_current_inverse).
+attempted_by(hopf_family_exchange_restored, claude_fable_5_2).
+checked_by(hopf_family_exchange_restored, claude_fable_5_2, by_hand).
+checked_by(hopf_family_exchange_restored, claude_fable_5_2, python("paper/doublet_orientation_exchange.py block 2: the four closed forms against the full pencil of 97 at shape 1e-12 and zero root stiffness, relative error below 2e-6")).
+checked_by(hopf_family_exchange_restored, claude_opus_5_6, by_hand). % Independent review of result 120 on 23 December 2026.
+addresses(t18, hopf_family_exchange_restored).
+
+claim(hopf_family_exchange_collapse, proposition, conditional, "Proposition 120.5", "On the fixed-shape shrink CV V and CV T tend to shape functions nu_0 and tau_1 of a two-field problem with two period constraints and a tensor projection, CV A1 vanishes like CV a^2 and A0 = alpha_0/CV + 4 c_S^2/f_S^2. The ratio tends to -tau_1/(nu_0 + alpha_0) in lift I and to tau_1/(nu_0 - alpha_0) in lift II.").
+source(hopf_family_exchange_collapse, 'results/120_doublet_orientation_and_family_exchange.md', '5-collapse-at-fixed-shape').
+depends(hopf_family_exchange_collapse, hopf_family_exchange_sign).
+depends(hopf_family_exchange_collapse, dual_tensor_photon_cost).
+depends(hopf_family_exchange_collapse, dual_tensor_comoving_pole).
+depends(hopf_family_exchange_collapse, rooted_current_projection).
+depends(hopf_family_exchange_collapse, hyp(hopf_collapse_truncated_path)).
+attempted_by(hopf_family_exchange_collapse, claude_fable_5_2).
+checked_by(hopf_family_exchange_collapse, claude_fable_5_2, partial("derivation by hand on a finite truncation; uniform convergence not proved")).
+checked_by(hopf_family_exchange_collapse, claude_fable_5_2, python("paper/doublet_orientation_exchange.py block 4: reduced problem against the full root-free pencil at b = 1 and 0.003 of the path radius, 2e-5 for tau_1 and 3e-3 for nu_0; round value of tau_1")).
+checked_by(hopf_family_exchange_collapse, claude_sonnet_5_6, by_hand). % Closed form of A0, rate of A1, diverging penalties and ratio algebra; the shape functions numerically.
+addresses(t18, hopf_family_exchange_collapse).
+
+claim(hopf_lepton_orientation_anomaly, proposition, conditional, "Proposition 120.6", "With n_l lepton and n_q quark sectors in the conjugate lift the vortex part of the anomaly polynomial is v^2 [c (7 v^2 - lambda) - (3 - 2 n_q)(C + 12 x^2)] with c = 1 - n_q/2 - n_l/6. Integral classes need (n_q, n_l) in (0,0), (2,0), (1,3), (3,3), so the three lepton doublets share the orientation. The classes of 90.1 need (0,0). A whole family with reversed vortex charge at fixed six-dimensional chirality is a mirror family with unchanged anomaly.").
+source(hopf_lepton_orientation_anomaly, 'results/120_doublet_orientation_and_family_exchange.md', '6-which-lift-the-parent-allows').
+depends(hopf_lepton_orientation_anomaly, vortex_neutral_spectator_tensor).
+depends(hopf_lepton_orientation_anomaly, hopf_locked_chiral_anomaly_spectrum).
+depends(hopf_lepton_orientation_anomaly, hyp(gs_integral_family_lifts)).
+attempted_by(hopf_lepton_orientation_anomaly, claude_fable_5_2).
+checked_by(hopf_lepton_orientation_anomaly, claude_fable_5_2, by_hand).
+checked_by(hopf_lepton_orientation_anomaly, claude_fable_5_2, python("paper/doublet_orientation_exchange.py block 1: exact fractions for the species sum of 90.1 and for all 16 assignments")).
+checked_by(hopf_lepton_orientation_anomaly, claude_opus_5_6, by_hand).
+checked_by(hopf_lepton_orientation_anomaly, claude_opus_5_6, python("separate symbolic code for the degree-eight polynomial from the species of 90.1: the display for all sixteen assignments and the integral ones")).
+overturn(hopf_lepton_orientation_anomaly, "The paired mirror prescription of 108.4, matter outside the species of 90.1, or a cancellation mechanism whose coefficient of v^2 p_1/2 has a denominator divisible by three.").
+addresses(t18, hopf_lepton_orientation_anomaly).
+
+claim(hopf_flux_unit_lepton_degree, proposition, proved, "Proposition 120.7", "Fluxes q_P and q_C of the Hopf and auxiliary connections through the weak sphere obey q_P integer and q_C - q_P/2 integer. The line of the left lepton doublet then has degree 1 + 3k and never -3. With the lock preserved and one unit of Hopf flux the degree is -2 or 4.").
+source(hopf_flux_unit_lepton_degree, 'results/120_doublet_orientation_and_family_exchange.md', '6-which-lift-the-parent-allows').
+depends(hopf_flux_unit_lepton_degree, hopf_diagonal_hypercharge).
+attempted_by(hopf_flux_unit_lepton_degree, claude_fable_5_2).
+checked_by(hopf_flux_unit_lepton_degree, claude_fable_5_2, by_hand).
+checked_by(hopf_flux_unit_lepton_degree, claude_opus_5_6, by_hand). % Independent review of result 120 on 23 December 2026.
+checked_by(hopf_flux_unit_lepton_degree, claude_sonnet_5_6, by_hand). % Independent review of result 120 on 23 December 2026.
+addresses(t18, hopf_flux_unit_lepton_degree).
+
+claim(hopf_family_mass_basis, corollary, conditional, "Corollary 120.8", "In lift I the four-lepton operator is invariant under unitary rotations of the three doublets and needs no rotation to mass eigenstates. In lift II the even vectors couple to diag(1,1,-1), the comparison needs the row of the left charged-lepton rotation of family 3, and a mass link between the lifts has vortex charge 3, absent at single-root order.").
+source(hopf_family_mass_basis, 'results/120_doublet_orientation_and_family_exchange.md', '7-rotation-to-mass-eigenstates').
+depends(hopf_family_mass_basis, hopf_family_exchange_sign).
+attempted_by(hopf_family_mass_basis, claude_fable_5_2).
+checked_by(hopf_family_mass_basis, claude_fable_5_2, by_hand).
+checked_by(hopf_family_mass_basis, claude_opus_5_6, by_hand). % Independent review of result 120 on 23 December 2026.
+checked_by(hopf_family_mass_basis, claude_sonnet_5_6, by_hand). % Independent review of result 120 on 23 December 2026.
+addresses(t18, hopf_family_mass_basis).
+
+claim(hopf_family_exchange_numbers, claim, numerical, "Result 120, finite members", "At the central member of 97 the full pencil gives V 0.418465, A1 0.006358, T 0.000324, A0 0.042543 TeV^-2 and ratios -0.014496 in lift I and -0.016051 in lift II. On the path at fixed meridian the ratios are -0.1004 and -0.0927 at b = 1, -0.4092 and +0.0346 at b = 0.1, -0.6693 and +0.2188 at b = 0.001. The collapse limits at b = 0.001 are -7.089 and +7.099.").
+source(hopf_family_exchange_numbers, 'results/120_doublet_orientation_and_family_exchange.md', '5-collapse-at-fixed-shape').
+depends(hopf_family_exchange_numbers, hopf_family_exchange_restored).
+depends(hopf_family_exchange_numbers, hopf_family_exchange_collapse).
+depends(hopf_family_exchange_numbers, hopf_finite_current_fit).
+attempted_by(hopf_family_exchange_numbers, claude_fable_5_2).
+checked_by(hopf_family_exchange_numbers, claude_opus_5_6, python("rerun of paper/doublet_orientation_exchange.py on 23 December 2026")).
+checked_by(hopf_family_exchange_numbers, claude_sonnet_5_6, python("rerun and comparison at degree 20 on the collapse path")).
+checked_by(hopf_family_exchange_numbers, claude_fable_5_2, python("paper/doublet_orientation_exchange.py with the solvers of paper/, Jacobi degrees 12 to 30 and cubic splines, agreement of the two bases at b = 1 and 0.1")).
+addresses(t18, hopf_family_exchange_numbers).
+
+prior_work(hopf_family_lift_sources, partial, "Riemann-Roch and Serre duality on the sphere; Dolan and Szabo, arXiv:0901.2491, for fermions on a sphere with flux. The transfer to the vortex line of 94 was not found.").
+prior_work(hopf_family_exchange_sign, not_found, "arXiv API searches of 23 December 2026 for the sign of a contact between zero modes of opposite monopole charge. Frere, Libanov, Nugaev and Troitsky, arXiv:hep-ph/0309014, compute family exchange for modes of one kernel on a vortex sphere.").
+prior_work(hopf_lepton_orientation_anomaly, partial, "Integrality of the Green-Schwarz classes is standard, Monnier and Moore, arXiv:1808.01334. Its use to select the orientation of doublet profiles was not found.").
+prior_work(hopf_family_mass_basis, known, "Langacker and Plumacher, arXiv:hep-ph/0001204, give the formalism of family-dependent neutral vectors.").
+
 claim(root_colour_determinant, proposition, proved, "Proposition 115.1", "For full-rank Yukawas, on every finite acyclic truncation of the quark link complex with index three per species, rescaling the up and down singlet links multiplies the modulus of the mass determinant by the cube of the product of the two factors and by the ratio of the degree-two determinants. The first factor is invariant under opposite root rescaling.").
 source(root_colour_determinant, 'results/115_coloured_determinant_under_root_rescaling.md', 'the-quark-determinant-on-the-link-complex').
 depends(root_colour_determinant, vortex_root_domain).
