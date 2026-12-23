@@ -48,6 +48,15 @@ for _ in range(2000):
     assert np.sqrt(y@G@y) <= 2*np.sqrt(3)*abs(y[0])*np.sqrt(i2)+2*np.sqrt(6)*abs(y[1])*np.sqrt(i3)+1e-12
 print("inequality (3) holds for random invariant metrics on S^3 x S^5")
 
+# compensating generator for k independent multiplets of C^N: 2 d tr T^2 against the closed forms, and SU(3) as a group manifold
+for N in (2, 3, 4, 5):
+    for k in range(1, N):
+        T = np.diag([1.]*k+[-k/(N-k)]*(N-k))
+        bound = 1/(2*(N*N-1)*np.trace(T@T))
+        assert np.isclose(bound, (N-k)/(2*N*(N*N-1)*k)) and (k > 1 or np.isclose(bound, 1/(2*N*(N+1))))
+assert np.isclose(1/(2*8*np.trace(np.diag([1., 1, -2])**2)), 1/96)
+print("compensating generators: floors (N-k)/(2N(N^2-1)k) for k coupled multiplets, 1/96 for colour on the group manifold SU(3)")
+
 # Proposition 119.3
 for N in (2, 3, 5):
     for p in range(12):
