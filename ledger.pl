@@ -3386,6 +3386,28 @@ checked_by(third_moment_currents, claude_opus_5_6, by_hand).
 checked_by(third_moment_currents, claude_sonnet_5_6, by_hand). % Independent review of result 118 on 23 December 2026.
 addresses(t13, third_moment_currents).
 
+claim(coordinate_floor, theorem, proved, "Theorem 119.1", "If N functions with hypercharge Y coordinatize the orbits of SU(N) x U(1), then for every invariant metric and weight the norms of the Killing fields give g_Y^2/g_N^2 >= 1/(2N(N+1)Y^2).").
+source(coordinate_floor, 'results/119_floor_of_the_weak_angle.md', 'the-bound').
+attempted_by(coordinate_floor, claude_opus_5_6).
+checked_by(coordinate_floor, claude_opus_5_6, by_hand).
+checked_by(coordinate_floor, claude_sonnet_5_6, by_hand). % Independent review of result 119 on 23 December 2026.
+addresses(t18, coordinate_floor).
+
+claim(coordinate_floor_two_spheres, proposition, proved, "Inequality (3) of result 119", "For orbits S^3 x S^5 with hypercharges Y_D and Y_T every invariant metric gives 1/g_Y <= 2 sqrt(3) |Y_D|/g_2 + 2 sqrt(6) |Y_T|/g_3.").
+source(coordinate_floor_two_spheres, 'results/119_floor_of_the_weak_angle.md', 'the-bound').
+depends(coordinate_floor_two_spheres, coordinate_floor).
+attempted_by(coordinate_floor_two_spheres, claude_opus_5_6).
+checked_by(coordinate_floor_two_spheres, claude_opus_5_6, by_hand).
+checked_by(coordinate_floor_two_spheres, claude_sonnet_5_6, by_hand). % Independent review of result 119 on 23 December 2026.
+addresses(t18, coordinate_floor_two_spheres).
+
+claim(rotor_floor, proposition, proved, "Proposition 119.3", "Gauge couplings induced with positive weights by heavy multiplets of functions on one sphere S^(2N-1) satisfy the bound of Theorem 119.1 strictly.").
+source(rotor_floor, 'results/119_floor_of_the_weak_angle.md', 'couplings-induced-by-heavy-multiplets').
+attempted_by(rotor_floor, claude_opus_5_6).
+checked_by(rotor_floor, claude_opus_5_6, by_hand).
+checked_by(rotor_floor, claude_sonnet_5_6, by_hand). % Independent review of result 119 on 23 December 2026.
+addresses(t18, rotor_floor).
+
 claim(root_colour_determinant, proposition, proved, "Proposition 115.1", "For full-rank Yukawas, on every finite acyclic truncation of the quark link complex with index three per species, rescaling the up and down singlet links multiplies the modulus of the mass determinant by the cube of the product of the two factors and by the ratio of the degree-two determinants. The first factor is invariant under opposite root rescaling.").
 source(root_colour_determinant, 'results/115_coloured_determinant_under_root_rescaling.md', 'the-quark-determinant-on-the-link-complex').
 depends(root_colour_determinant, vortex_root_domain).
