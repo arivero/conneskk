@@ -3402,6 +3402,13 @@ checked_by(third_moment_currents, claude_opus_5_6, by_hand).
 checked_by(third_moment_currents, claude_sonnet_5_6, by_hand). % Independent review of result 118 on 23 December 2026.
 addresses(t13, third_moment_currents).
 
+claim(dynamical_wall_three_masses, no_go, proved, "Proposition 118.5", "For equal bulk masses, a potential of the wall matrix X that is a sum over its singular values has equal singular values at a global minimum if the function has one global minimum. Without bulk masses the loop of the lepton tower is of this kind, falls monotonically with each angle and is convex in the squared singular values. At a stationary point of the renormalizable potential of a (3,3bar) wall field with nonzero single-trace quartic the squared singular values take at most two values.").
+source(dynamical_wall_three_masses, 'results/118_third_lepton_moment.md', 'a-dynamical-wall-does-not-give-three-masses').
+depends(dynamical_wall_three_masses, lepton_tower_charge).
+attempted_by(dynamical_wall_three_masses, claude_opus_5_6).
+checked_by(dynamical_wall_three_masses, claude_sonnet_5_6, by_hand).
+addresses(t13, dynamical_wall_three_masses).
+
 claim(compensated_hypercharge, theorem, proved, "Theorem 119.1", "If at almost every point of the internal space the Killing field of hypercharge is the field of generators T_f of the non-abelian factors, then 1/g_Y <= sum_f sqrt(2 d_f tau_f)/g_f with tau_f the supremum of tr T_f^2, for every invariant metric and weight. If it is independent of them on an open set there is no such bound.").
 source(compensated_hypercharge, 'results/119_floor_of_the_weak_angle.md', 'the-bound').
 attempted_by(compensated_hypercharge, claude_fable_5_2).
