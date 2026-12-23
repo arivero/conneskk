@@ -3438,6 +3438,47 @@ attempted_by(no_string_on_colour_line, claude_fable_5_2).
 checked_by(no_string_on_colour_line, claude_sonnet_5_6, by_hand).
 addresses(t13, no_string_on_colour_line).
 
+% Lock units of the three lepton members (result 125).
+claim(lepton_member_lock_units, proposition, proved, "Propositions 125.1 and 125.2", "Every realization of a colour-singlet lepton member by a tensor index on the projective plane has an integer lock unit c, with P = -3/2 + 3c and C = C_Y - 2c. Plain spinors exist for degree 0 at c = 0 and for degree 2 at c = 1, and the member of degree one is a vector-spinor at c = 0 or 1. Electric charge, weak lift and the anomaly polynomial of 90.1 and 120.6 do not depend on c. The members of one field with equal electric charge have equal units.").
+source(lepton_member_lock_units, 'results/125_lock_units_of_the_lepton_members.md', '1-lock-units-of-the-members').
+depends(lepton_member_lock_units, form_kernels_per_colour_rep).
+attempted_by(lepton_member_lock_units, claude_fable_5_2).
+checked_by(lepton_member_lock_units, claude_fable_5_2, python("paper/lepton_lock_units.py, blocks 1 to 3")).
+checked_by(lepton_member_lock_units, claude_sonnet_5_6, by_hand).
+addresses(t13, lepton_member_lock_units).
+
+claim(lock_field_texture, proposition, conditional, "Proposition 125.3", "The charged-lepton entry between units c_p and r_q contains H_+ and the net power 1 - c_p + r_q of the conjugate lock field. If the couplings are analytic at S = 0 and epsilon = s_0/Lambda is small, the masses are of order (epsilon^2, epsilon, 1) exactly when doublets and singlets have equally many members at c = 1, one or two.").
+source(lock_field_texture, 'results/125_lock_units_of_the_lepton_members.md', '3-the-texture').
+depends(lock_field_texture, lepton_member_lock_units).
+attempted_by(lock_field_texture, claude_fable_5_2).
+checked_by(lock_field_texture, claude_fable_5_2, python("paper/lepton_lock_units.py, blocks 4 and 5")).
+checked_by(lock_field_texture, claude_sonnet_5_6, by_hand).
+addresses(t13, lock_field_texture).
+
+claim(lock_field_fixes_no_ratio, proposition, proved, "Proposition 125.4", "The lock field is parallel with constant norm, so all overlaps of the lepton members are constants. With three separate doublet fields and three separate singlet fields a link has nine independent complex couplings. For exponents (0,1,2) the invariant m_2^2/(m_1 m_3) does not depend on epsilon and takes every positive value.").
+source(lock_field_fixes_no_ratio, 'results/125_lock_units_of_the_lepton_members.md', '4-the-coefficients').
+depends(lock_field_fixes_no_ratio, lepton_member_lock_units).
+attempted_by(lock_field_fixes_no_ratio, claude_fable_5_2).
+checked_by(lock_field_fixes_no_ratio, claude_fable_5_2, python("paper/lepton_lock_units.py, block 5")).
+checked_by(lock_field_fixes_no_ratio, claude_sonnet_5_6, by_hand).
+addresses(t13, lock_field_fixes_no_ratio).
+
+claim(axial_lock_units_at_the_z_pole, proposition, conditional, "Proposition 125.5", "If the lock field orders the lepton masses, tau, mu and e have the axial lock units 1, 0, -1. In the leading light matrix of 94.4 this gives g_A(tau) - g_A(e) = +0.0024 at f_S = 5 TeV without a free coefficient. The LEP and SLD couplings give -0.0009 +- 0.0008, and the fit of one unit is 4.3 standard deviations away, so f_S has to be about 10 TeV or more.").
+source(axial_lock_units_at_the_z_pole, 'results/125_lock_units_of_the_lepton_members.md', '6-test-of-the-units-at-the-z-pole').
+depends(axial_lock_units_at_the_z_pole, lock_field_texture).
+attempted_by(axial_lock_units_at_the_z_pole, claude_fable_5_2).
+checked_by(axial_lock_units_at_the_z_pole, claude_fable_5_2, python("paper/lepton_lock_units.py, block 8")).
+checked_by(axial_lock_units_at_the_z_pole, claude_sonnet_5_6, by_hand).
+addresses(t13, axial_lock_units_at_the_z_pole).
+
+claim(lepton_member_phases, proposition, proved, "Proposition 125.7", "In the action of 124 the phases of the lepton members are broken by the root links alone, apart from their sum, which weak instantons break. An overlap matrix supported on one column keeps two massless leptons to all orders. A matrix of rank one with entries in two rows and two columns is unprotected against the thresholds of the tower. A kinetic bilinear between members of equal charge breaks the phases with a free coefficient.").
+source(lepton_member_phases, 'results/125_lock_units_of_the_lepton_members.md', '8-loops').
+depends(lepton_member_phases, form_kernels_per_colour_rep).
+attempted_by(lepton_member_phases, claude_fable_5_2).
+checked_by(lepton_member_phases, claude_fable_5_2, python("paper/lepton_lock_units.py, block 9")).
+checked_by(lepton_member_phases, claude_sonnet_5_6, by_hand).
+addresses(t13, lepton_member_phases).
+
 claim(compensated_hypercharge, theorem, proved, "Theorem 119.1", "If at almost every point of the internal space the Killing field of hypercharge is the field of generators T_f of the non-abelian factors, then 1/g_Y <= sum_f sqrt(2 d_f tau_f)/g_f with tau_f the supremum of tr T_f^2, for every invariant metric and weight. If it is independent of them on an open set there is no such bound.").
 source(compensated_hypercharge, 'results/119_floor_of_the_weak_angle.md', 'the-bound').
 attempted_by(compensated_hypercharge, claude_fable_5_2).
