@@ -118,7 +118,7 @@ $$
 
 ## 6. Scope
 
-The dictionary compares symmetry groups. It gives $X$ no size and no light field by itself. The upper arrows of the tower choose a gauge group. The lower arrows are changes of state within one version. In mean field with resets alone the state on $S^9$ jumps over the generic six ([result 127](127_freezing_of_the_rotor_and_the_unbroken_orbit.md)). The open step for the parent is a kinetic term that gives the amplitude over the labels of $M^{111}$ a finite lean.
+The dictionary compares symmetry groups. It gives $X$ no size and no light field by itself. The upper arrows of the tower choose a gauge group. The lower arrows are changes of state within one version. In mean field with resets alone the state on $S^9$ jumps over the generic six ([result 127](127_freezing_of_the_rotor_and_the_unbroken_orbit.md)). The open step for the parent is a kinetic term that gives the amplitude over the labels of $M^{111}$ a finite lean. [Result 129](129_the_six_dimensional_floor_and_the_two_ends.md) adds the quotient of $S^9$ by the weak group, a ball of six dimensions, and shows that the colour part of $X$ alone can pair the mirrors.
 
 | Result | Novelty judgment |
 |:--|:--|
