@@ -77,8 +77,8 @@ Section 1 rests on an effective Hamiltonian for one generation without dynamical
 | Result | Novelty judgment |
 |:--|:--|
 | Threshold and largest lean of one rotor, 127.1 | **Known**, from the stretching of a [run-and-tumble walk](https://arxiv.org/abs/1808.09715). |
-| Border $\frac{N-4}{2(4N-1)}$ between jump and continuous onset, 127.2 | **New here to our knowledge.** Elementary Landau expansion. The one-site operator with both kinetic terms is known for $N=3$ from [kinkable polymers](https://arxiv.org/abs/cond-mat/0409003), eq. 25. |
-| Orbit $U(3)/SU(2)$ and its labels | **Exercise.** The use as a criterion on the circle is new here to our knowledge. |
-| Freezing point of the lattice rotor with the unfitted cube energy | **New here**, for this Hamiltonian. |
+| Border $\frac{N-4}{2(4N-1)}$ between jump and continuous onset, 127.2 | **No earlier source found.** Elementary Landau expansion. The one-site operator with both kinetic terms is known for $N=3$ from [kinkable polymers](https://arxiv.org/abs/cond-mat/0409003), eq. 25. |
+| Orbit $U(3)/SU(2)$ and its labels | **Exercise.** No earlier source found for the use as a criterion on the circle. |
+| Freezing point of the lattice rotor with the unfitted cube energy | **No earlier source found**, for this Hamiltonian. |
 
 **Provenance.** Claude Opus 5.6 wrote the note and the program. The lattice question and a first count of the labels come from an unpublished AI review of 23 December 2026. Claude Sonnet 5.6 redid the three proofs by hand and corrected the condition for massless bosons. No person has reviewed it.

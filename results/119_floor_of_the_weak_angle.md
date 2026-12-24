@@ -46,6 +46,8 @@ $$
 
 For $Y_D=\frac12$ this is $\sin^2\theta_W\ge\frac14$. The round $S^3$ has $\frac12$. On the Berger five-sphere (2) is the limit of a long fibre in Corollary 47.2. Equality is approached only if the base $\mathbb{CP}^{N-1}$ of the orbits becomes small against the length of the fibre, in the mean with weight $\mu$.
 
+If triplet and doublet together have the metric of the five-dimensional complex space, an equality replaces the bound, $1/g_Y^2=1/g_2^2+\frac23\thinspace1/g_3^2$ ([Proposition 128.5](128_the_tower_of_spaces_in_the_pairing_mechanism.md)).
+
 **Further cases of the theorem.**
 
 * *Products.* On the [circle bundles of lemma 32](../lemmas/32_witten_spaces_hypercharge_quotient.md) over $\mathbb{CP}^2\times S^2$ the functions $z_av_i$ of lowest charge form a $(\mathbf3,\mathbf2)$. A rotation of one factor alone compensates hypercharge, so both bounds (3) hold with the hypercharge of this multiplet.

@@ -3434,6 +3434,60 @@ attempted_by(unbroken_orbit_dimension, claude_opus_5_6).
 checked_by(unbroken_orbit_dimension, claude_sonnet_5_6, by_hand).
 addresses(t18, unbroken_orbit_dimension).
 
+%% The tower of spaces in the pairing mechanism (result 128).
+claim(tower_three_orbits, proposition, proved, "Proposition 128.1", "The generic orbits G/H of the vector of Spin(10) under SU(5), the Standard Model group, U(3) of colour with electric charge and U(1) of charge are S^9, S^5xS^3, S^5xS^1 and S^1, and N(H)/H has dimension 1, 2, 2 and 1. The quotients by its tori are CP^4; M^pqr and CP^2xS^2; CP^2xS^1, S^5/Z_|b| and CP^2.").
+source(tower_three_orbits, 'results/128_the_tower_of_spaces_in_the_pairing_mechanism.md', '1-the-dictionary-and-the-line').
+attempted_by(tower_three_orbits, claude_opus_5_6).
+checked_by(tower_three_orbits, claude_sonnet_5_6, by_hand).
+checked_by(tower_three_orbits, claude_opus_5_6, python("paper/tower_floors.py, orbits and commuting phases")).
+addresses(t18, tower_three_orbits).
+
+claim(pairing_directions_are_real_structures, proposition, proved, "Proposition 128.4", "The unique equivariant symmetric map from two copies of the sixteen to the vector of Spin(10) turns each unit vector n into a real structure J_n on the sixteen with stabilizer Spin(9), and a subgroup fixes a direction of the vector if and only if it commutes with one of the J_n.").
+source(pairing_directions_are_real_structures, 'results/128_the_tower_of_spaces_in_the_pairing_mechanism.md', '4-the-top-floor').
+attempted_by(pairing_directions_are_real_structures, claude_opus_5_6).
+checked_by(pairing_directions_are_real_structures, claude_sonnet_5_6, by_hand).
+checked_by(pairing_directions_are_real_structures, claude_opus_5_6, python("paper/tower_floors.py, stabilizer and Killing forms")).
+addresses(t18, pairing_directions_are_real_structures).
+
+claim(tower_space_is_orbit, claim, numerical, "Table of section 1 of 128", "For each of the eight spaces S^9, S^5xS^3, CP^4, M^pqr, CP^2xS^2, S^5xS^1, CP^2xS^1, S^5 the generic orbit of the vector of Spin(10) under the symmetry group of the space has the dimension of the space plus the number of commuting phases left out, which is 0, 0, 1, 1, 2, 0, 1, 0. A direction of the vector is fixed exactly for the last two, and exactly there no field of the sixteen is chiral.").
+source(tower_space_is_orbit, 'results/128_the_tower_of_spaces_in_the_pairing_mechanism.md', '1-the-dictionary-and-the-line').
+attempted_by(tower_space_is_orbit, claude_opus_5_6).
+checked_by(tower_space_is_orbit, claude_opus_5_6, python("paper/tower_floors.py")).
+addresses(t18, tower_space_is_orbit).
+
+claim(neutral_direction_iff_no_weak_boson, proposition, proved, "Proposition 128.2", "For a connected group between U(3) of colour with electric charge and the Standard Model group times U(1) of B-L, the neutral component of the vector is fixed if and only if the sixteen fields admit a nondegenerate invariant mass matrix, and if and only if the algebra contains neither the W nor a Z.").
+source(neutral_direction_iff_no_weak_boson, 'results/128_the_tower_of_spaces_in_the_pairing_mechanism.md', '1-the-dictionary-and-the-line').
+attempted_by(neutral_direction_iff_no_weak_boson, claude_opus_5_6).
+checked_by(neutral_direction_iff_no_weak_boson, claude_sonnet_5_6, by_hand).
+addresses(t18, neutral_direction_iff_no_weak_boson).
+
+claim(circle_choice_and_neutrino, proposition, proved, "Proposition 128.3", "A gauged circle with charges (a,b) on S^5xS^3 gives the field nu^c the charge -(3a+2b)/2. The sixteen fields are free of anomalies for every circle, and the fifteen others alone only for (a,b) proportional to (-2,3), which is hypercharge.").
+source(circle_choice_and_neutrino, 'results/128_the_tower_of_spaces_in_the_pairing_mechanism.md', '2-the-circle-of-mpqr').
+attempted_by(circle_choice_and_neutrino, claude_opus_5_6).
+checked_by(circle_choice_and_neutrino, claude_sonnet_5_6, by_hand).
+addresses(t18, circle_choice_and_neutrino).
+
+claim(couplings_from_the_orbit, proposition, proved, "Proposition 128.5", "Every quadratic form on so(6)+so(4) invariant under O(6)xO(4) satisfies q(Y) = q(t_2) + (2/3) q(t_3). So gauge couplings that come from the orbit S^5xS^3, by the metric of the five-dimensional complex space or by an even state of rotors, obey 1/alpha_Y = 1/alpha_2 + (2/3)/alpha_3. The measured couplings do so at 5.1e13 GeV at one loop, for any number of complete generations and Higgs doublets.").
+source(couplings_from_the_orbit, 'results/128_the_tower_of_spaces_in_the_pairing_mechanism.md', '5-a-relation-between-the-couplings-that-needs-no-gravity').
+attempted_by(couplings_from_the_orbit, claude_fable_5_2).
+attempted_by(couplings_from_the_orbit, claude_opus_5_6).
+checked_by(couplings_from_the_orbit, claude_sonnet_5_6, by_hand).
+checked_by(couplings_from_the_orbit, claude_opus_5_6, python("paper/tower_floors.py, identity of lengths and scale")).
+prior_work(couplings_from_the_orbit, known, "The relation: intersecting brane models, hep-th/0305146 eq. 2.9, and SU(4)xSU(2)xSU(2) with parity, 0903.4049; its derivation from the symmetry of the orbit was not searched for").
+addresses(t18, couplings_from_the_orbit).
+
+claim(leaning_moving_state, claim, numerical, "Section 3 of 128", "With rotors on S^5xS^3 and gauge couplings in the ratio of 1 TeV the weak part of the pairing vector orders at the bare coupling g2=0.0264 while the field keeps resetting and its colour part stays disordered; the static state takes over between 0.0287 (lowest order) and 0.030 (full formula for the same lattice). The window opens with the ratio of the colour to the weak coupling. Colour gauge energy of the jointly normalized interpolated field drives the order. One generation, no dynamical links.").
+source(leaning_moving_state, 'results/128_the_tower_of_spaces_in_the_pairing_mechanism.md', '3-which-way-down').
+attempted_by(leaning_moving_state, claude_opus_5_6).
+checked_by(leaning_moving_state, claude_opus_5_6, partial("three lattice sizes, two starts; lost overlap, true generators and higher orders recomputed on sampled configurations")).
+addresses(t18, leaning_moving_state).
+
+claim(floor_freezing_couplings, claim, numerical, "Section 3 of 128", "With the gauge energy of each group and resets at 2/a the lattice rotor freezes at the bare couplings 0.023 for SO(10), 0.031 for SU(5), 0.032 for Pati-Salam, 0.043 for the Standard Model and 0.044 for SU(3)xSU(2). From the floor S^5xS^3 down the softest mode is a colour singlet doublet with hypercharge one half.").
+source(floor_freezing_couplings, 'results/128_the_tower_of_spaces_in_the_pairing_mechanism.md', '3-which-way-down').
+attempted_by(floor_freezing_couplings, claude_opus_5_6).
+checked_by(floor_freezing_couplings, claude_opus_5_6, partial("the direction costs and rough freezing couplings agree with an earlier estimate that scaled the SU(5) runs")).
+addresses(t18, floor_freezing_couplings).
+
 %% Lepton families as zero modes of a form-valued field (result 124).
 claim(form_kernels_per_colour_rep, proposition, proved, "Proposition 124.1", "On the projective plane each colour representation is the cohomology of exactly three irreducible homogeneous bundles, one in each degree, and for the singlet these are the forms O, Omega^1, K. A kernel on the weak sphere never holds two states of equal electric charge. If each of the three bundles occurs once, three charged-lepton families share one chirality exactly for the grading by total degree, whose index is the Euler number 3.").
 source(form_kernels_per_colour_rep, 'results/124_lepton_families_as_form_kernels.md', '1-which-kernels-carry-three-lepton-families').
