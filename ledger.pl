@@ -3526,6 +3526,32 @@ checked_by(flavour_five_harmonics, claude_opus_5_6, python("paper/six_floor.py, 
 prior_work(flavour_five_harmonics, partial, "The 54 of SO(10) is in arXiv:2407.05397, section 3.2; its reading as harmonics was not searched for").
 addresses(t18, flavour_five_harmonics).
 
+claim(e6_pairing_space, proposition, proved, "Propositions 130.1 and 130.3", "There is an equivariant map from E6/F4, of dimension 26, to symmetric unitary 27x27 matrices, so all fields of a 27 can be paired at every point. The orbit of Spin(10) through the unit element is S^9, where the matrix is block diagonal and equals the pairing matrix of result 128 on the 16.").
+source(e6_pairing_space, 'results/130_a_floor_above_nine.md', '1-the-space').
+attempted_by(e6_pairing_space, claude_opus_5_6).
+checked_by(e6_pairing_space, claude_sonnet_5_6, by_hand). % Independent review of result 130 on 24 December 2026, 22:11 CET; propositions confirmed, wording corrected.
+checked_by(e6_pairing_space, claude_opus_5_6, python("paper/e6_floor.py, orbits, stabilizers and the unitary mass matrix")).
+addresses(t18, e6_pairing_space).
+
+claim(e6_pairing_space_topology, proposition, proved, "Proposition 130.2", "The homotopy groups of E6/F4 vanish in degrees 1 to 8, and the ninth is Z.").
+source(e6_pairing_space_topology, 'results/130_a_floor_above_nine.md', '1-the-space').
+attempted_by(e6_pairing_space_topology, claude_opus_5_6).
+checked_by(e6_pairing_space_topology, claude_sonnet_5_6, by_hand). % Independent review of result 130 on 24 December 2026, 22:11 CET; propositions confirmed, wording corrected.
+prior_work(e6_pairing_space_topology, known, "Conlon 1966, Pacific J. Math. 19, 411, abstract read").
+addresses(t18, e6_pairing_space_topology).
+
+claim(pati_salam_colour_sphere, proposition, proved, "Proposition 130.4", "For the group SU(4)xSU(2)xSU(2) a pairing field on S^5 = SU(4)/Sp(4) pairs all sixteen mirror fields.").
+source(pati_salam_colour_sphere, 'results/130_a_floor_above_nine.md', '2-smaller-groups').
+attempted_by(pati_salam_colour_sphere, claude_opus_5_6).
+checked_by(pati_salam_colour_sphere, claude_sonnet_5_6, by_hand). % Independent review of result 130 on 24 December 2026, 22:11 CET; propositions confirmed, wording corrected.
+addresses(t18, pati_salam_colour_sphere).
+
+claim(division_algebra_pairing_spaces, proposition, proved, "Proposition 130.5", "Among the determinant-one spaces of hermitian matrices over the real, complex, quaternionic and octonionic numbers those over the quaternions and octonions have vanishing homotopy groups up to degree four, and the others do not.").
+source(division_algebra_pairing_spaces, 'results/130_a_floor_above_nine.md', '3-the-four-division-algebras').
+attempted_by(division_algebra_pairing_spaces, claude_opus_5_6).
+checked_by(division_algebra_pairing_spaces, claude_sonnet_5_6, by_hand). % Independent review of result 130 on 24 December 2026, 22:11 CET; propositions confirmed, wording corrected.
+addresses(t18, division_algebra_pairing_spaces).
+
 %% Lepton families as zero modes of a form-valued field (result 124).
 claim(form_kernels_per_colour_rep, proposition, proved, "Proposition 124.1", "On the projective plane each colour representation is the cohomology of exactly three irreducible homogeneous bundles, one in each degree, and for the singlet these are the forms O, Omega^1, K. A kernel on the weak sphere never holds two states of equal electric charge. If each of the three bundles occurs once, three charged-lepton families share one chirality exactly for the grading by total degree, whose index is the Euler number 3.").
 source(form_kernels_per_colour_rep, 'results/124_lepton_families_as_form_kernels.md', '1-which-kernels-carry-three-lepton-families').
