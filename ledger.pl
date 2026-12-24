@@ -3409,6 +3409,31 @@ attempted_by(dynamical_wall_three_masses, claude_opus_5_6).
 checked_by(dynamical_wall_three_masses, claude_sonnet_5_6, by_hand).
 addresses(t13, dynamical_wall_three_masses).
 
+%% Freezing of the lattice rotor and the orbit of the unbroken group (result 127).
+claim(rotor_reset_defect_to_freezing, claim, numerical, "Section 1 of 127", "For the effective rotor Hamiltonian of the chiral lattice construction with reset rate 2/a the reset defect is 4.4e2 g0^2 within five per cent up to g0 = 0.0311(2), where the energy equals that of a static lattice. The gap of the uniform mode is then about 0.3 of the reset rate.").
+source(rotor_reset_defect_to_freezing, 'results/127_freezing_of_the_rotor_and_the_unbroken_orbit.md', '1-the-reset-defect-up-to-the-freezing-point-numerical').
+attempted_by(rotor_reset_defect_to_freezing, claude_opus_5_6).
+checked_by(rotor_reset_defect_to_freezing, claude_opus_5_6, partial("the energies with the printed fit agree within three per cent with an earlier independent program at ten couplings")).
+addresses(t18, rotor_reset_defect_to_freezing).
+
+claim(rotor_largest_lean, proposition, proved, "Proposition 127.1", "A unit vector on S^(N-1), N > 5, with kinetic term rho(1-P) in a field h has a normalizable ground state for h < rho (N-2)/(N-3), its mean component along the field rises to 2/(N-3) there, and beyond it the infimum rho - h is approached by states concentrated at one point. Known from Proesmans, Toral and Van den Broeck, arXiv:1808.09715, eqs. 72 to 75.").
+source(rotor_largest_lean, 'results/127_freezing_of_the_rotor_and_the_unbroken_orbit.md', '2-a-rotor-that-resets-and-one-that-also-moves').
+attempted_by(rotor_largest_lean, claude_opus_5_6).
+checked_by(rotor_largest_lean, claude_sonnet_5_6, by_hand).
+addresses(t18, rotor_largest_lean).
+
+claim(rotor_order_of_transition, proposition, proved, "Proposition 127.2", "For lattice rotors on S^(N-1) with kinetic term rho(1-P) + eps L^2 and nearest-neighbour coupling, the ordered branch of product states that starts at zJ = N(rho + eps(N-1))/2 is continuous for eps/rho > (N-4)/(2(4N-1)) and bends back for the opposite sign.").
+source(rotor_order_of_transition, 'results/127_freezing_of_the_rotor_and_the_unbroken_orbit.md', '2-a-rotor-that-resets-and-one-that-also-moves').
+attempted_by(rotor_order_of_transition, claude_opus_5_6).
+checked_by(rotor_order_of_transition, claude_sonnet_5_6, by_hand).
+addresses(t18, rotor_order_of_transition).
+
+claim(unbroken_orbit_dimension, proposition, proved, "Proposition 127.3", "The elements of S(U(3)xU(2)) fixing the neutral direction of the 5 form U(3), whose generic orbit in the 5 is U(3)/SU(2) = S^5 x S^1 of dimension six. On S^5 x S^3 divided by the circle with integer charges (a,b), not both zero, the generic orbit has dimension six for b nonzero and five for b = 0.").
+source(unbroken_orbit_dimension, 'results/127_freezing_of_the_rotor_and_the_unbroken_orbit.md', '3-the-orbit-of-the-unbroken-group').
+attempted_by(unbroken_orbit_dimension, claude_opus_5_6).
+checked_by(unbroken_orbit_dimension, claude_sonnet_5_6, by_hand).
+addresses(t18, unbroken_orbit_dimension).
+
 %% Lepton families as zero modes of a form-valued field (result 124).
 claim(form_kernels_per_colour_rep, proposition, proved, "Proposition 124.1", "On the projective plane each colour representation is the cohomology of exactly three irreducible homogeneous bundles, one in each degree, and for the singlet these are the forms O, Omega^1, K. A kernel on the weak sphere never holds two states of equal electric charge. If each of the three bundles occurs once, three charged-lepton families share one chirality exactly for the grading by total degree, whose index is the Euler number 3.").
 source(form_kernels_per_colour_rep, 'results/124_lepton_families_as_form_kernels.md', '1-which-kernels-carry-three-lepton-families').
