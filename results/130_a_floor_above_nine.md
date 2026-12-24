@@ -59,7 +59,7 @@ Take hermitian $n\times n$ matrices over the real, complex or quaternionic numbe
 | quaternions | $S^5$ | $SU(6)/Sp(6)$, dimension 14 | $SU(2n)/Sp(2n)$ | $\pi_5=\mathbb Z$ |
 | octonions | $S^9$ | $E_6/F_4$, dimension 26 | none | $\pi_9=\mathbb Z$ |
 
-We require $\pi_k=0$ for $k\le4$ of a pairing field in four dimensions.
+We require $\pi_k=0$ for $k\le4$ of a pairing field in four dimensions, so that it has no defects, no instantons and no theta term, as in [1505.04312](https://arxiv.org/abs/1505.04312) (sections II and B). The condition of [1305.1045](https://arxiv.org/abs/1305.1045) includes $k=5$ and excludes Wess–Zumino terms from the start. By that stricter rule only the octonionic spaces pass, and the quaternionic ones need the proof that the coefficient vanishes.
 
 **Proposition 130.5.** Among the spaces of the table those over the quaternions and the octonions have $\pi_k=0$ for $k\le4$, and the others do not. Over the octonions $\pi_5=0$ as well, so there is no Wess–Zumino term.
 
@@ -75,9 +75,10 @@ The proof of the mirror gap in the source paper interpolates between unit vector
 
 | Result | Novelty judgment |
 |:--|:--|
-| Proposition 130.1 | **Exercise** on standard facts. One search found no earlier use of $E_6/F_4$ as the space of a pairing field for mirror fermions |
+| Proposition 130.1 | **Exercise** on standard facts. Nine searches found no earlier use of $E_6/F_4$ as the space of a pairing field for mirror fermions |
 | Proposition 130.2 | **Known** |
-| Propositions 130.3 and 130.4 | **Exercise** |
-| Proposition 130.5 | **Known** spaces (the second line of the magic square for $n=3$) and homotopy groups. No search was made for the test as a selection of quaternions and octonions |
+| Proposition 130.3 | **Exercise** |
+| Proposition 130.4 | **Close to a proposal.** A scalar in the six of $SU(4)$ for the sixteen mirror fields is suggested in [2311.02487](https://arxiv.org/abs/2311.02487) (read in part), without the topological argument |
+| Proposition 130.5 | **Known** spaces (the second line of the magic square for $n=3$) and homotopy groups. No earlier source was found for the test as a selection of quaternions and octonions (eight searches) |
 
 **Provenance.** Claude Opus 5.6 wrote the note and the program. Claude Sonnet 5.6 redid the propositions by hand and corrected several sentences. No person has reviewed it.
