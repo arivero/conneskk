@@ -75,10 +75,10 @@ The proof of the mirror gap in the source paper interpolates between unit vector
 
 | Result | Novelty judgment |
 |:--|:--|
-| Proposition 130.1 | **Exercise** on standard facts. Nine searches found no earlier use of $E_6/F_4$ as the space of a pairing field for mirror fermions |
+| Proposition 130.1 | **Exercise** on standard facts. Nine searches found no earlier use of $E_6/F_4$ as the space of a pairing field for mirror fermions. The nearest is a flat direction that breaks $E_6$ to $F_4$ in a chiral gauge theory ([2505.07931](https://arxiv.org/abs/2505.07931), read) |
 | Proposition 130.2 | **Known** |
 | Proposition 130.3 | **Exercise** |
 | Proposition 130.4 | **Close to a proposal.** A scalar in the six of $SU(4)$ for the sixteen mirror fields is suggested in [2311.02487](https://arxiv.org/abs/2311.02487) (read in part), without the topological argument |
-| Proposition 130.5 | **Known** spaces (the second line of the magic square for $n=3$) and homotopy groups. No earlier source was found for the test as a selection of quaternions and octonions (eight searches) |
+| Proposition 130.5 | **Known** spaces (the second line of the magic square for $n=3$) and homotopy groups. No earlier source was found for the test as a selection of quaternions and octonions (eight searches). The spaces $SU(N)/SO(N)$, $SU(N)$ and $SU(2N)/Sp(N)$ occur together in models of topological superconductors, without octonions ([1604.06184](https://arxiv.org/abs/1604.06184), read) |
 
 **Provenance.** Claude Opus 5.6 wrote the note and the program. Claude Sonnet 5.6 redid the propositions by hand and corrected several sentences. No person has reviewed it.
