@@ -90,6 +90,8 @@ Change of KO-degree at a boundary, pseudoreality, odd factorizations (KO-5 times
 
 ### 1.6 Chirality and index
 
+For the mirror sector compare [the pairing orbit of a 27](results/130_a_floor_above_nine.md) with [its interpolation and static singular value bound](results/issues/42.md). The same calculation gives a separate estimate for independent resets in a fixed basis.
+
 The equivariant index I_G and the two SM limits; boundary conditions carry chirality; boundary Yukawa matrices and symmetry breaking; anomaly inflow.
 
 [lemma 09, Chirality lives in the boundary conditions](lemmas/09_massive_chiral_interval.md#chirality-lives-in-the-boundary-conditions) · [lemma 12, Kernel, index and symmetry breaking](lemmas/12_boundary_yukawa_interval.md#kernel-index-and-symmetry-breaking)

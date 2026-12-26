@@ -3552,6 +3552,54 @@ attempted_by(division_algebra_pairing_spaces, claude_opus_5_6).
 checked_by(division_algebra_pairing_spaces, claude_sonnet_5_6, by_hand). % Independent review of result 130 on 24 December 2026, 22:11 CET; propositions confirmed, wording corrected.
 addresses(t18, division_algebra_pairing_spaces).
 
+%% Interpolation of the exceptional pairing field and the reset comparison (issue 42).
+claim(gh42_projection, proposition, proved, "Proposition 42.1", "In the Hermitian trace metric with norm squared three at I, the compact orbit E6/F4 has reach sqrt(2). At weighted variance V <= Vstar < 2 the mean has a unique equivariant nearest point, Lipschitz in the mean with constant (1-Vstar/2)^(-1/2).").
+source(gh42_projection, 'results/issues/42.md', 'the-projection-bound').
+depends(gh42_projection, e6_pairing_space).
+attempted_by(gh42_projection, codex_gpt_6).
+checked_by(gh42_projection, codex_gpt_6, python("paper/e6_interpolation.py, normal components and numerical nearest points on a crossed face")).
+checked_by(gh42_projection, gpt_6_2_sol, partial("Heron identity, normal component, sharp reach and variance root.")).
+addresses(t18, gh42_projection).
+
+claim(gh42_hemisphere, counterexample, proved, "Counterexample 42.2", "At the equal pair diag(i,-i,1), diag(-i,i,1) of variance two, common positive trace with I allows no symmetric E6-equivariant orbit value. Extra midpoint data permit a covariant interpolation.").
+source(gh42_hemisphere, 'results/issues/42.md', 'the-hemisphere-test').
+depends(gh42_hemisphere, gh42_projection).
+attempted_by(gh42_hemisphere, codex_gpt_6).
+checked_by(gh42_hemisphere, codex_gpt_6, python("paper/e6_interpolation.py, fixed subspaces and cubic symmetries")).
+checked_by(gh42_hemisphere, gpt_6_2_sol, partial("Stabilizer and hemisphere obstruction.")).
+addresses(t18, gh42_hemisphere).
+
+claim(gh42_pairing, proposition, proved, "Proposition 42.3", "The symmetric unitary pairing with opposite phases on the scalar and trace-free parts is globally Lipschitz from ambient trace chords to operator norm with sharp constant sqrt(2/3).").
+source(gh42_pairing, 'results/issues/42.md', 'change-of-the-pairing').
+depends(gh42_pairing, e6_pairing_space).
+attempted_by(gh42_pairing, codex_gpt_6).
+checked_by(gh42_pairing, codex_gpt_6, python("paper/e6_interpolation.py, rotated cubic pairing, characteristic polynomial and sharp limit")).
+checked_by(gh42_pairing, gpt_6_2_sol, partial("Selected phases and diagonal determinant polynomial for the sharp bound.")).
+addresses(t18, gh42_pairing).
+
+hypothesis(gh42_flat_block, "Use Craig (2612.33953v1) S144-S145 at flat links with 27 flavours, all right and only r >= 4 left inputs, and the skew unitary right pairing of S151.").
+hypothesis(gh42_data, "Trilinear means on side-four cubes in a common flat frame. Each crossed cube has transported diameter D and variance <= Vstar < 2, with D/(4 sqrt(1-Vstar/2)) < 0.993.").
+claim(gh42_static, proposition, conditional, "Proposition 42.4", "The pairing-sensitive block has singular values >= 0.05, above the 0.04 smoothing scale. Lists of at most ten entries of diameter <= 1.85 suffice, including two simultaneous moves.").
+source(gh42_static, 'results/issues/42.md', 'the-static-mirror-estimate').
+depends(gh42_static, gh42_projection).
+depends(gh42_static, gh42_pairing).
+depends(gh42_static, hyp(gh42_flat_block)).
+depends(gh42_static, hyp(gh42_data)).
+attempted_by(gh42_static, codex_gpt_6).
+checked_by(gh42_static, codex_gpt_6, python("paper/e6_interpolation.py, twelve absolute spin hops and rational margin")).
+checked_by(gh42_static, gpt_6_2_sol, partial("Flat spin hops and source normalization in S144-S151.")).
+addresses(t18, gh42_static).
+
+hypothesis(gh42_fixed_resets, "Finite lattice with independent invariant rotors reset at rate rho > 0 in a fixed spinor basis, any measurable centre-covariant unitary pairing, and excitation energy Lambda s_0.04(|K+T|) with Lambda > 0.").
+claim(gh42_reset, proposition, conditional, "Proposition 42.5", "For the fixed-basis single-excitation comparison, centre averaging gives a lower bound rho L (3/166)^2/(rho+L), L=Lambda/2, without a cell variance bound. The cost of the transported vacuum remains open.").
+source(gh42_reset, 'results/issues/42.md', 'a-dynamical-comparison-even-outside-the-interpolation-domain').
+depends(gh42_reset, e6_pairing_space).
+depends(gh42_reset, hyp(gh42_flat_block)).
+depends(gh42_reset, hyp(gh42_fixed_resets)).
+attempted_by(gh42_reset, codex_gpt_6).
+checked_by(gh42_reset, gpt_6_2_sol, partial("Centre phases, reset comparison and free block estimates.")).
+addresses(t18, gh42_reset).
+
 %% Lepton families as zero modes of a form-valued field (result 124).
 claim(form_kernels_per_colour_rep, proposition, proved, "Proposition 124.1", "On the projective plane each colour representation is the cohomology of exactly three irreducible homogeneous bundles, one in each degree, and for the singlet these are the forms O, Omega^1, K. A kernel on the weak sphere never holds two states of equal electric charge. If each of the three bundles occurs once, three charged-lepton families share one chirality exactly for the grading by total degree, whose index is the Euler number 3.").
 source(form_kernels_per_colour_rep, 'results/124_lepton_families_as_form_kernels.md', '1-which-kernels-carry-three-lepton-families').

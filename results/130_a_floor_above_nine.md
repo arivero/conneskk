@@ -71,6 +71,8 @@ The two ends of result 129 are the second and the third row for $n=2$. The weak 
 
 The proof of the mirror gap in the source paper interpolates between unit vectors. It uses that the mean of vectors in a half space can be normalized. $E_6/F_4$ has rank two and is no sphere, so the interpolation has to be rebuilt, for example with the nearest point of the orbit in the $\mathbf{27}$. The gauge energy of such a field was not estimated.
 
+**Follow-up, 26 December 2026.** [Issue 42](issues/42.md) gives the sharp reach in the trace metric, an equivariant interpolation at weighted variance below two and a sufficient condition for the static flat-link bound. The dynamical comparison uses fixed-basis resets. Control of transport through unrestricted moves remains open.
+
 ## 5. Status
 
 | Result | Novelty judgment |
