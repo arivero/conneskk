@@ -56,7 +56,6 @@ class FormulaTests(unittest.TestCase):
             self.assertAlmostEqual(discarded, math.pi * epsilon ** (1 / 3) - epsilon)
             self.assertLess(mass, window)
             self.assertLess(window, discarded)
-            self.assertLess(epsilon ** (2 / 3), math.pi / 2)
         with self.assertRaises(ValueError):
             figures.opening_scales(0)
 

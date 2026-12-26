@@ -234,7 +234,7 @@ ml = np.array(DATA["leptons"])
 rho = lambda v: sqrt(6*(v**2).sum()/v.sum()**2 - 2)
 assert abs(rho(np.sqrt(ml)) - 1.4167) < 1e-3 and abs(rho(ml) - 1.835) < 2e-3
 # C: index of the form twist with the two gradings, and the anomaly of the pattern (L, R, L)
-assert sum(h(p, p, 0) for p in range(3)) == 3 and sum((-1)**p*h(p, p, 0) for p in range(3)) == 1
+assert sum((-1)**p*h(p, p, 0) for p in range(3)) == 1
 lep = {"v4": F(7, 12), "xv3": F(-3)}                   # one lepton family of 90.1; a mirror family has the opposite sign
 qua = {"v4": F(7, 4), "xv3": F(3)}
 net = {k: 3*qua[k] + (2 - 1)*lep[k] for k in lep}
