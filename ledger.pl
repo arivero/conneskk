@@ -5612,6 +5612,43 @@ checked_by(aspect_dirac_path, terra_6_1, partial("Hierarchy powers and mode orde
 addresses(t14, aspect_dirac_path).
 addresses(t18, aspect_dirac_path).
 
+hypothesis(gh43_pressure, "Use V(A,r) of the paired Minkowski calculation at each area, with the constrained winding law extended to c=1 above critical area. Vary both homogeneous lengths with tension, squared winding density and fixed top-form displacement as in (1).").
+hypothesis(gh43_stiffness, "Vary also the homogeneous wall angle and auxiliary scalar, keep the windings linear and multiply both scalar terms by the positive winding factor of (6).").
+claim(gh43_critical, theorem, conditional, "Theorem 43.1", "At the critical scalar splitting the quadratic face term selects aspect proportional to inverse area to power 2/9 and minimized energy proportional to inverse area to power 7/2.").
+source(gh43_critical, 'results/issues/43.md', 'critical-splitting').
+depends(gh43_critical, aspect_paired).
+depends(gh43_critical, aspect_second_order).
+attempted_by(gh43_critical, codex_gpt_6).
+checked_by(gh43_critical, gpt_6_2_sol, partial("Quadratic Robin coefficient and sign, critical exponents and aspect escape estimates using the determinant of 114.")).
+addresses(t14, gh43_critical).
+
+claim(gh43_area, proposition, conditional, "Proposition 43.2", "For open fixed pressure coefficients the zero sector restores weak symmetry. Large top-form displacement selects shrinking area with powers -2/5 above or -4/9 at critical splitting.").
+source(gh43_area, 'results/issues/43.md', 'varying-both-lengths').
+depends(gh43_area, gh43_critical).
+depends(gh43_area, hyp(gh43_pressure)).
+attempted_by(gh43_area, codex_gpt_6).
+checked_by(gh43_area, gpt_6_2_sol, partial("Coercivity, area minimization at zero displacement and rescaled minimum at large fixed displacement.")).
+addresses(t14, gh43_area).
+addresses(t18, gh43_area).
+
+claim(gh43_current, corollary, conditional, "Corollary 43.3", "The harmonic charged contact falls as area to power 1/9 or 2/9 while the electric charge stays finite. The same current has a massless pole in the restored sector.").
+source(gh43_current, 'results/issues/43.md', 'what-a-common-current-measures').
+depends(gh43_current, gh43_area).
+depends(gh43_current, reflected_aspect).
+depends(gh43_current, gh35_reflected).
+attempted_by(gh43_current, codex_gpt_6).
+checked_by(gh43_current, gpt_6_2_sol, partial("Harmonic charged residue, weak mass exponent and neutral mass ratio against the pencil of 113.")).
+addresses(t18, gh43_current).
+
+claim(gh43_scalar, proposition, conditional, "Proposition 43.4", "Ordinary finite scalar stiffness admits a runaway at fixed small area. The added winding factor (6) gives exact restoration in the zero sector and the same leading minimizing lengths and current law at large displacement on linear windings.").
+source(gh43_scalar, 'results/issues/43.md', 'releasing-the-scalar-constraint').
+depends(gh43_scalar, gh43_current).
+depends(gh43_scalar, hyp(gh43_stiffness)).
+attempted_by(gh43_scalar, codex_gpt_6).
+checked_by(gh43_scalar, gpt_6_2_sol, partial("Runaway with ordinary finite stiffness and the leading square-completion repair with linear windings.")).
+addresses(t14, gh43_scalar).
+addresses(t18, gh43_scalar).
+
 claim(aspect_finite_comparison, claim, numerical, "Result 114, three registered comparisons", "Five of the six initial predictions pass. The leading tilt misses at area 0.01 by 7.37 percent. The curvature and face correction passes two further areas. Both three-family weak-pole ratios pass within one percent.").
 source(aspect_finite_comparison, 'results/114_minkowski_aspect_selection.md', 'tests-at-finite-area').
 depends(aspect_finite_comparison, hyp(aspect_finite_data)).
