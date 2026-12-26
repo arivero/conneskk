@@ -90,7 +90,7 @@ Change of KO-degree at a boundary, pseudoreality, odd factorizations (KO-5 times
 
 ### 1.6 Chirality and index
 
-For the mirror sector compare [the pairing orbit of a 27](results/130_a_floor_above_nine.md) with [its interpolation and static singular value bound](results/issues/42.md). The same calculation gives a separate estimate for independent resets in a fixed basis.
+For the mirror sector compare [the pairing orbit of a 27](results/130_a_floor_above_nine.md) with [its interpolation and static singular value bound](results/issues/42.md). The same calculation gives a separate estimate for independent resets in a fixed basis. [Vacuum transport](results/issues/42_transport.md) gives a positive kinetic cost for a rotor at each site and weak hopping.
 
 The equivariant index I_G and the two SM limits; boundary conditions carry chirality; boundary Yukawa matrices and symmetry breaking; anomaly inflow.
 

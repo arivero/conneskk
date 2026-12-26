@@ -3600,6 +3600,33 @@ attempted_by(gh42_reset, codex_gpt_6).
 checked_by(gh42_reset, gpt_6_2_sol, partial("Centre phases, reset comparison and free block estimates.")).
 addresses(t18, gh42_reset).
 
+hypothesis(gh42_site_transport, "Independent invariant E6/F4 rotors, one per paired site, shortest geodesic moves, the vacuum-phase correction of Craig S148-S150 and unit on-site pairing strength. The kinetic energy is measured on one quasiparticle above the transported vacuum.").
+claim(gh42_geodesic, proposition, conditional, "Proposition 42.6", "With opposite phases on the scalar and trace-free parts the one-site Kato reset has spectral supremum at most 1/sqrt(2) on the doubled space.").
+source(gh42_geodesic, 'results/issues/42_transport.md', 'the-reset-at-one-site').
+depends(gh42_geodesic, e6_pairing_space).
+depends(gh42_geodesic, hyp(gh42_site_transport)).
+attempted_by(gh42_geodesic, codex_gpt_6).
+checked_by(gh42_geodesic, gpt_6_2_sol, partial("Graph equation, real structure, scalar overlap, Jensen estimate, multiplicities and Hilbert-Schmidt bound with the stated vacuum phase law.")).
+addresses(t18, gh42_geodesic).
+
+claim(gh42_equal_phases, counterexample, proved, "Counterexample 42.7", "For equal pairing phases the invariant graph section at one site is parallel under the same geodesic transport but has zero centre average in the fixed ambient frame.").
+source(gh42_equal_phases, 'results/issues/42_transport.md', 'the-reset-at-one-site').
+depends(gh42_equal_phases, e6_pairing_space).
+depends(gh42_equal_phases, hyp(gh42_site_transport)).
+attempted_by(gh42_equal_phases, codex_gpt_6).
+checked_by(gh42_equal_phases, gpt_6_2_sol, partial("Constant vector in the rotating frame and the two opposite centre characters.")).
+addresses(t18, gh42_equal_phases).
+
+hypothesis(gh42_weak_hopping, "Rotor-independent Hermitian Bogoliubov hopping with row and column sums of site-block operator norms at most 0.01 in on-site pairing units.").
+claim(gh42_kinetic, proposition, conditional, "Proposition 42.8", "The kinetic cost of a single transported excitation is at least 0.15 times the reset rate on every finite lattice with the specified weak hopping and opposite pairing phases.").
+source(gh42_kinetic, 'results/issues/42_transport.md', 'a-volume-independent-hopping-interval').
+depends(gh42_kinetic, gh42_geodesic).
+depends(gh42_kinetic, gh42_pairing).
+depends(gh42_kinetic, hyp(gh42_weak_hopping)).
+attempted_by(gh42_kinetic, codex_gpt_6).
+checked_by(gh42_kinetic, gpt_6_2_sol, partial("Binomial derivative majorant, generator difference, summed Dyson series, probability contraction and numerical margin.")).
+addresses(t18, gh42_kinetic).
+
 %% Lepton families as zero modes of a form-valued field (result 124).
 claim(form_kernels_per_colour_rep, proposition, proved, "Proposition 124.1", "On the projective plane each colour representation is the cohomology of exactly three irreducible homogeneous bundles, one in each degree, and for the singlet these are the forms O, Omega^1, K. A kernel on the weak sphere never holds two states of equal electric charge. If each of the three bundles occurs once, three charged-lepton families share one chirality exactly for the grading by total degree, whose index is the Euler number 3.").
 source(form_kernels_per_colour_rep, 'results/124_lepton_families_as_form_kernels.md', '1-which-kernels-carry-three-lepton-families').
