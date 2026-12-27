@@ -3730,6 +3730,32 @@ checked_by(wall_field_with_tower_loop, claude_fable_5_2, python("paper/lepton_to
 checked_by(wall_field_with_tower_loop, claude_sonnet_5_6, by_hand).
 addresses(t13, wall_field_with_tower_loop).
 
+%% Issue 37. The sphere is an extension of the scout in 124.6.
+%% Analytical derivations in the linked paper, pending independent review.
+hypothesis(gh37_sphere_action, "Round family sphere of radius R with the specified three-component first-order mass map, metric-normalized complex derivatives, canonical external kinetic terms and diagonal universal Yukawa. The vertex is taken at zero Higgs expectation.").
+hypothesis(gh37_real_exchange, "In the calibrated Cartesian triplet the positive vertex is proportional to B squared, with B real positive and tr(B squared)/(tr B)^2 = 2/3. The common profile is nonnegative.").
+
+claim(gh37_sphere_modes, proposition, reported, "Chiral modes and extra fermions", "Each sector has three chiral zero modes. The extra masses in angular momenta zero and one determine the derivative weight in its diagonal current. Only angular momenta zero and two compete for the first extra mass.").
+source(gh37_sphere_modes, 'results/issues/37.md', '').
+depends(gh37_sphere_modes, hyp(gh37_sphere_action)).
+attempted_by(gh37_sphere_modes, codex_gpt_6).
+addresses(t18, gh37_sphere_modes).
+
+claim(gh37_sphere_gap, proposition, reported, "Same-sign gap bound", "For vectorlike masses of the same sign, with independent magnitudes and positive mixings, the ratio c/d of value to derivative coefficients is at least z(7-z+z^2)/(3(2-z)) with z the squared gap in radius units. This bound is sharp. The positive exchange target then requires a gap below 0.159/R.").
+source(gh37_sphere_gap, 'results/issues/37.md', '').
+depends(gh37_sphere_gap, gh37_sphere_modes).
+depends(gh37_sphere_gap, hyp(gh37_real_exchange)).
+attempted_by(gh37_sphere_gap, codex_gpt_6).
+addresses(t13, gh37_sphere_gap).
+addresses(t18, gh37_sphere_gap).
+
+claim(gh37_sphere_sign, example, reported, "Opposite vectorlike masses", "At vectorlike masses +1/R and -1/R and mixings 2/R, the value channel cancels and the gap is sqrt(5-sqrt(17))/R. At equal mass magnitudes the spectra and diagonal currents alone miss the sign. The normalized transition quadrupole changes from zero for equal signs to 2/5 for opposite signs at these parameters.").
+source(gh37_sphere_sign, 'results/issues/37.md', '').
+depends(gh37_sphere_sign, gh37_sphere_modes).
+attempted_by(gh37_sphere_sign, codex_gpt_6).
+addresses(t13, gh37_sphere_sign).
+addresses(t18, gh37_sphere_sign).
+
 claim(compensated_hypercharge, theorem, proved, "Theorem 119.1", "If at almost every point of the internal space the Killing field of hypercharge is the field of generators T_f of the non-abelian factors, then 1/g_Y <= sum_f sqrt(2 d_f tau_f)/g_f with tau_f the supremum of tr T_f^2, for every invariant metric and weight. If it is independent of them on an open set there is no such bound.").
 source(compensated_hypercharge, 'results/119_floor_of_the_weak_angle.md', 'the-bound').
 attempted_by(compensated_hypercharge, claude_fable_5_2).

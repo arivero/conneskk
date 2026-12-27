@@ -16,6 +16,8 @@ The unit Einstein–Hilbert coefficient occurs at ten for the curvature coupling
 
 The interval calculation follows three generations, their weak currents and candidate scalar partners. [Two limits of the finite KO-six window](paper/two_endpoint_limits.tex)
 
+The three colour-singlet [form kernels](results/124_lepton_families_as_form_kernels.md) are parallel. A [separate family sphere](results/issues/37.md) gives a derivative coupling through vectorlike mixing. Its extra fermion masses and a transition vertex test the relative sign of the mixings. [Three chiral modes on a sphere and a bound on the extra fermions](paper/family-sphere.tex) · [PDF](docs/family-sphere.pdf)
+
 Two Freund–Rubin geometries and a heterotic gauge wall test three origins of the seven-dimensional weak sector. [The seven-dimensional weak endpoint in M-theory](paper/seven_m_theory.tex)
 
 The shared ninth direction has an exact charged scalar window and a five-to-six density at fixed absolute kinetic norms. Spinorial probes distinguish a massive circle-vector harmonic from a weak rotation, and a fixed-action vortex product supplies a control on support. The strong chiral vacuum can change the nominally restored weak pole. [Geometry](results/59_shared_circle_and_two_scales.md) · [Magnetic and geometric current tests](results/60_helical_fermion_currents.md) · [Hadronic matching](results/61_colour_thresholds_and_weak_current.md) · [Supported vortex and separated caps](results/62_supported_vortex_and_charged_caps.md)
