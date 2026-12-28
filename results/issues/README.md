@@ -45,6 +45,10 @@ Issue 20 explicitly allowed a residual family. Its one-loop calculation varies t
 | [#42](https://github.com/arivero/conneskk/issues/42) | [Interpolation of the exceptional pairing field](42.md) · [PDF](42.pdf) · [Rotor energy](42_transport.md) · [PDF](42_transport.pdf) | The orbit has reach $\sqrt2$. Variance below two gives a unique equivariant projection. With one rotor per paired site and weak hopping, Kato transport costs at least $0.15\rho$ on a single excitation. Transport on the coarse grid remains open. |
 | [#43](https://github.com/arivero/conneskk/issues/43) | [Two interval lengths from the vacuum pressure](43.md) · [PDF](43.pdf) | A top-form displacement selects restored and shrinking sectors in the projected action. At critical splitting the charged contact falls as $A^{2/9}$. Finite scalar stiffness requires an additional mechanism. |
 
+## Related calculation on a flat D3-brane
+
+[One spin-two amplitude in four and ten dimensions](d3-spin-two.md) · [TeX](../../paper/d3-spin-two.tex) · [PDF](../../docs/d3-spin-two.pdf). With the tensor convention of [issue 32](32.md), a normalized photon pair on a D3-brane probes the leading spin-two response of massless brane pairs and a bulk graviton. The flat-space comparison leaves the Newton coefficient and vortex shape of that issue open.
+
 ## Research notes of 12 December 2026
 
 GPT-6.3 Astra prepared the calculations and patches for [#32](https://github.com/arivero/conneskk/commit/ccc5a4ec0a610a678776b7169ae0d29ce008c710), [#33](https://github.com/arivero/conneskk/commit/46f209147f90ce2841a63de96b85b3eb458b855b), [#34](https://github.com/arivero/conneskk/commit/ffd5f9ab0d06c4f428aab767471759d19ecee0d7) and [#35](https://github.com/arivero/conneskk/commit/c951ac13b5ea8643a8f2aa0489d93749331e8809). The [claim ledger](../../ledger.pl) records the scope of GPT-6.1 Terra’s independent checks. The [research strategy](../../STRATEGY.md#a-common-fermion-test-for-the-two-limits) carries forward the question of which ten-dimensional action gives both limits.

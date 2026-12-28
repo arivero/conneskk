@@ -12,6 +12,8 @@ On a fixed Minkowski base, [minimization at fixed area](results/114_minkowski_as
 
 ## Results and review status
 
+[One spin-two amplitude in four and ten dimensions](results/issues/d3-spin-two.md) compares two final states available to an opposite-helicity photon pair on one D3-brane. At leading order the summed rate into massless brane pairs equals the rate into a bulk graviton in flat ten-dimensional space. The transverse stress response leaves the trace channel and any four-dimensional Newton pole undetermined. [TeX](paper/d3-spin-two.tex) · [PDF](docs/d3-spin-two.pdf)
+
 The [family sphere](results/issues/37.md) extends the separate sphere of result 124.6. A local first-order operator gives three chiral modes. With equal Yukawa coefficients and vectorlike masses of the same sign, the proposed positive exchange spectrum requires an extra fermion below $0.159/R$. Opposite signs allow cancellation in the transition vertex. The Higgs profile remains an input. [Three chiral modes on a sphere and a bound on the extra fermions](paper/family-sphere.tex) · [PDF](docs/family-sphere.pdf)
 
 The supersymmetric extension of the 2004 critical-dimension proposal compares two geometric measurements of scalar curvature. On every closed Riemannian manifold of dimension $d>2$, the ordinary Hodge residue gives $-(d-2)/24$ and the residue relative to the scalar sector gives $-(d-2)/8$. In dimensions 26 and ten, respectively, their negatives equal the curvature measured by small geodesic balls. The paper identifies which other operators share the coefficients and why scalar-flat metrics cannot distinguish them. [Paper](docs/susy_curvature_residue.html) · [PDF](docs/susy_curvature_residue.pdf) · [2004 original](https://a.rivero.nom.es/research/0409022.pdf)

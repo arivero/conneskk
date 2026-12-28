@@ -3756,6 +3756,22 @@ attempted_by(gh37_sphere_sign, codex_gpt_6).
 addresses(t13, gh37_sphere_sign).
 addresses(t18, gh37_sphere_sign).
 
+%% The spin-two comparison uses the Einstein normalization of issue 32.
+%% Separate flat D3 model, analytical derivation pending independent review.
+hypothesis(d3_photon_source, "One flat D3 with canonical abelian massless N=4 fields, the leading Born-Infeld interaction, linearly realized unbroken supersymmetry and a specified incident photon pair of opposite helicities.").
+hypothesis(d3_bulk_normalization, "Tree Einstein action in ten flat dimensions, a continuum of six transverse momenta and kappa_10 squared times T_3 squared equal to pi.").
+claim(d3_photon_vertex, proposition, reported, "Opposite-helicity photon source", "The leading on-shell amplitude of the photon pair into the massless brane multiplet is the stress contraction with coefficient 1/(2 T_3). The scalar trace improvement drops out.").
+source(d3_photon_vertex, 'results/issues/d3-spin-two.md', '').
+depends(d3_photon_vertex, hyp(d3_photon_source)).
+attempted_by(d3_photon_vertex, codex_gpt_6).
+addresses(t18, d3_photon_vertex).
+claim(d3_spin_two_cuts, proposition, reported, "The brane and bulk spin-two cuts", "For the same incident photons the two leading s-channel contributions to twice the forward imaginary part agree at s^4/(64 pi T_3^2), from all massless brane pairs and from a single bulk graviton respectively. This equality concerns a traceless source.").
+source(d3_spin_two_cuts, 'results/issues/d3-spin-two.md', '').
+depends(d3_spin_two_cuts, d3_photon_vertex).
+depends(d3_spin_two_cuts, hyp(d3_bulk_normalization)).
+attempted_by(d3_spin_two_cuts, codex_gpt_6).
+addresses(t18, d3_spin_two_cuts).
+
 claim(compensated_hypercharge, theorem, proved, "Theorem 119.1", "If at almost every point of the internal space the Killing field of hypercharge is the field of generators T_f of the non-abelian factors, then 1/g_Y <= sum_f sqrt(2 d_f tau_f)/g_f with tau_f the supremum of tr T_f^2, for every invariant metric and weight. If it is independent of them on an open set there is no such bound.").
 source(compensated_hypercharge, 'results/119_floor_of_the_weak_angle.md', 'the-bound').
 attempted_by(compensated_hypercharge, claude_fable_5_2).
