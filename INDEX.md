@@ -8,6 +8,8 @@ The paper states results with their labels; the appendices hold the derivations 
 
 ### 1.1 The counts 9, 10 and 11
 
+The [cycle and tail calculation](results/issues/gauge-circle.md) compares mass products before and after the continuum limit. Two differential thresholds retain a finite contribution matching a level-five Chern–Simons term for the specified oriented ring. [A gauge circle with one tail, two winding terms and a measurable subdivision](paper/gauge-circle.tex) · [PDF](docs/gauge-circle.pdf)
+
 The [spin-two comparison on a D3-brane](results/issues/d3-spin-two.md) gives a four-dimensional pair continuum and six transverse bulk momenta with the same leading shear response. Finite compactification and the trace of the source distinguish the two mechanisms. [One spin-two amplitude in four and ten dimensions](paper/d3-spin-two.tex) · [PDF](docs/d3-spin-two.pdf)
 
 The [wrapped two-torus](results/issues/d5-thresholds.md) relates the open and closed thresholds by an integral rotation and a single scale. Dualizing the shorter circle gives a D4 description of both ladders. The periodic scalar metric supplies a separate measurement of the torus. [Two photon rates on a wrapped D5-brane](paper/d5-thresholds.tex) · [PDF](docs/d5-thresholds.pdf)

@@ -3832,6 +3832,27 @@ depends(disk_poisson_bias, hyp(disk_tree_inputs)).
 attempted_by(disk_poisson_bias, codex_gpt_6).
 addresses(t18, disk_poisson_bias).
 
+%% Gauge circle with one tail. Effective-action calculations pending independent review.
+hypothesis(gauge_circle_windings, "Determinant-one oriented SU(5) links with canonical metric and superpotential proportional to tr(U + eta U inverse), eta positive, on the three-plus-two branch with D-flat links and a scalar tail.").
+hypothesis(gauge_circle_thresholds, "Generator-independent site kinetic terms, supersymmetric leading logarithms and independent subtraction of all other differential thresholds. The continuum comparison uses the stated relative spectral normalization.").
+hypothesis(gauge_circle_probes, "Calibrated boundary currents, positive diagonal point kinetic terms and tree vector action with no extra contact or kinetic mixing. Each tested edge is uniformly subdivided.").
+claim(gauge_circle_masses, proposition, reported, "Two windings and the charged masses", "The three-plus-two solution has eigenvalues eta^(-2) and -eta^3. The ratio of weak and colour positive vector mass products times the square root of the octet to triplet chiral mass ratio is eta^5 even for nonuniform cycle links.").
+source(gauge_circle_masses, 'results/issues/gauge-circle.md', '').
+depends(gauge_circle_masses, hyp(gauge_circle_windings)).
+attempted_by(gauge_circle_masses, codex_gpt_6).
+addresses(t18, gauge_circle_masses).
+claim(gauge_circle_level, proposition, reported, "Continuum spectrum and the finite local contribution", "For uniform canonical subdivision at fixed log modulus difference zeta, the complete finite vector products retain shifts (3 zeta, -2 zeta) in the two differential logs relative to the limiting spectral products. This agrees with a local level-five term in the chosen orientation.").
+source(gauge_circle_level, 'results/issues/gauge-circle.md', '').
+depends(gauge_circle_level, gauge_circle_masses).
+depends(gauge_circle_level, hyp(gauge_circle_thresholds)).
+attempted_by(gauge_circle_level, codex_gpt_6).
+addresses(t18, gauge_circle_level).
+claim(gauge_circle_subdivision, proposition, reported, "Boundary inverse response", "For an edge of n equal segments with n greater than one the ratio Gamma(0) Gamma double prime(0) over Gamma prime(0) squared of its off-diagonal inverse response is (7 n^2 + 2)/(5(n^2 - 1)), tending to 7/5 for a uniform interval. Derivatives use Euclidean squared momentum.").
+source(gauge_circle_subdivision, 'results/issues/gauge-circle.md', '').
+depends(gauge_circle_subdivision, hyp(gauge_circle_probes)).
+attempted_by(gauge_circle_subdivision, codex_gpt_6).
+addresses(t1, gauge_circle_subdivision).
+
 claim(compensated_hypercharge, theorem, proved, "Theorem 119.1", "If at almost every point of the internal space the Killing field of hypercharge is the field of generators T_f of the non-abelian factors, then 1/g_Y <= sum_f sqrt(2 d_f tau_f)/g_f with tau_f the supremum of tr T_f^2, for every invariant metric and weight. If it is independent of them on an open set there is no such bound.").
 source(compensated_hypercharge, 'results/119_floor_of_the_weak_angle.md', 'the-bound').
 attempted_by(compensated_hypercharge, claude_fable_5_2).

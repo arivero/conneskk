@@ -12,6 +12,8 @@ On a fixed Minkowski base, [minimization at fixed area](results/114_minkowski_as
 
 ## Results and review status
 
+[A gauge circle with one tail, two winding terms and a measurable subdivision](results/issues/gauge-circle.md) compares a finite gauge cycle with its continuum limit. Two winding terms fix the relative Wilson sign on the three-plus-two branch. Unequal link strengths cancel from a combination of vector and chiral masses. The momentum dependence of boundary currents can resolve subdivisions invisible to the static contact. [TeX](paper/gauge-circle.tex) · [PDF](docs/gauge-circle.pdf)
+
 [One spin-two amplitude in four and ten dimensions](results/issues/d3-spin-two.md) compares two final states available to an opposite-helicity photon pair on one D3-brane. At leading order the summed rate into massless brane pairs equals the rate into a bulk graviton in flat ten-dimensional space. The transverse stress response leaves the trace channel and any four-dimensional Newton pole undetermined. [TeX](paper/d3-spin-two.tex) · [PDF](docs/d3-spin-two.pdf)
 
 [Two photon rates on a wrapped D5-brane](results/issues/d5-thresholds.md) follows the same incident photons through the first momentum and winding thresholds on a flat two-torus. At leading order a positive average of the reduced open-pair rate predicts the reduced closed rate at a rescaled energy. When both towers are visible below the string scale, the two rates leave a torus shear undetermined. The Wilson-line kinetic metric measures it. [TeX](paper/d5-thresholds.tex) · [PDF](docs/d5-thresholds.pdf)

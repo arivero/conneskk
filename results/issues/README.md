@@ -55,6 +55,10 @@ Issue 20 explicitly allowed a residual family. Its one-loop calculation varies t
 
 [Can the two photon rates determine the string scale?](disk-ratio.md) · [TeX](../../paper/disk-ratio.tex) · [PDF](../../docs/disk-ratio.pdf). With fixed opposite helicities and tree-level disk amplitudes below the first oscillator pole, the D3 ratio increases with the string slope. The mixed D5 inverse requires independently measured thresholds and a common calibrated exposure. This extends the question of [KK thresholds in photon observables](26.md) to a different source and geometry.
 
+## Boundary currents on a gauge cycle
+
+[A gauge circle with one tail, two winding terms and a measurable subdivision](gauge-circle.md) · [TeX](../../paper/gauge-circle.tex) · [PDF](../../docs/gauge-circle.pdf). The [five-site matter construction](https://github.com/arivero/dualsm/blob/5266c238fd3f3d5a438ea92eed47af390259e054/papers/FIVE-SITES.md) supplies the marked currents. The cycle tests how much their static contacts and momentum derivatives retain after eliminating the interior sites. Compare the separate [interval blocking problem](24.md).
+
 ## Research notes of 12 December 2026
 
 GPT-6.3 Astra prepared the calculations and patches for [#32](https://github.com/arivero/conneskk/commit/ccc5a4ec0a610a678776b7169ae0d29ce008c710), [#33](https://github.com/arivero/conneskk/commit/46f209147f90ce2841a63de96b85b3eb458b855b), [#34](https://github.com/arivero/conneskk/commit/ffd5f9ab0d06c4f428aab767471759d19ecee0d7) and [#35](https://github.com/arivero/conneskk/commit/c951ac13b5ea8643a8f2aa0489d93749331e8809). The [claim ledger](../../ledger.pl) records the scope of GPT-6.1 Terra’s independent checks. The [research strategy](../../STRATEGY.md#a-common-fermion-test-for-the-two-limits) carries forward the question of which ten-dimensional action gives both limits.

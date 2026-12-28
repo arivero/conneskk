@@ -86,6 +86,8 @@ If charged circle modes leave the low window, the next change to test is the bun
 
 ### Results and remaining physical tests
 
+**Boundary currents on a circle with a tail (T1, T18, 28 December 2026).** The [gauge cycle](results/issues/gauge-circle.md) compares a chiral chain with its metric-graph limit. At fixed holonomy the limiting colour and weak towers coincide, while the complete finite products retain a relative shift matching the level-five polynomial of the oriented ring. Junction anomaly cancellation fixes the tail level and leaves the common cycle level free. Test the subdivision independently through the boundary inverse response and subtract winding-dependent matter thresholds before inferring a level.
+
 **Spin-two response at ten dimensions (T18, 28 December 2026).** The [D3-brane calculation](results/issues/d3-spin-two.md) is a scout for the interpretation of a stress response. Opposite-helicity photons supply a normalized traceless source. At leading order its brane pair cut and the flat bulk graviton cut agree. The comparison uses a different geometry from the [Hopf tensor poles](results/issues/32.md). A microscopic compactification would have to exhibit an energy window with the same calibrated source, including its overlap with discrete modes and its coupling to the trace sector.
 
 **Resolving two compact directions (T18, 28 December 2026).** On a [D5 wrapped on a flat two-torus](results/issues/d5-thresholds.md) one long and one short cycle allow both an open pair and a closed winding threshold below the string scale. The first energy ratio sets the dilation in a positive integral relating the two leading rate curves. The relation survives a common relative resolution on the reduced curves. In this window the measured towers span one lattice direction each. Their rates leave a continuous shear free even at perfect resolution. An independent test would determine the full Wilson-line metric, compare its cell area with the absolute rates and measure the shear through its off-diagonal entry. The trace sector and the origin of the compactification remain open.
@@ -218,6 +220,7 @@ Each row is a quantity that the corpus supplies by hand and a target for derivat
 
 | Item | Input | Where it enters | What would derive it |
 |---|---|---|---|
+| T1, T18 | Relative winding coefficient and link metric | [Holonomy, mass products and currents](results/issues/gauge-circle.md) | A local origin of both winding terms compatible with the chiral matter budget and the measured boundary kinetic terms |
 | T18 | Flat D3-brane and a continuum of six transverse momenta | [Photon and graviton stress response](results/issues/d3-spin-two.md) | A compact geometry with a specified source, spectral resolution, tensor and scalar normalizations and a separation from the string scale |
 | T18 | Fluxless torus metric, periodic multiplet and unit endpoint charge | [Wrapped D5 momentum and winding rates](results/issues/d5-thresholds.md) | A compactification selecting the torus moduli and the kinetic lattice of the two periodic scalars |
 | T18 | Tree-level disk amplitudes, fixed opposite helicities and calibrated relative exposure | [Inverse string slope from two photon rates](results/issues/disk-ratio.md) | Independent checks in other energy and angle bins, with finite-coupling corrections and the first oscillator width controlled |
