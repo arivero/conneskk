@@ -49,6 +49,12 @@ Issue 20 explicitly allowed a residual family. Its one-loop calculation varies t
 
 [One spin-two amplitude in four and ten dimensions](d3-spin-two.md) · [TeX](../../paper/d3-spin-two.tex) · [PDF](../../docs/d3-spin-two.pdf). With the tensor convention of [issue 32](32.md), a normalized photon pair on a D3-brane probes the leading spin-two response of massless brane pairs and a bulk graviton. The flat-space comparison leaves the Newton coefficient and vortex shape of that issue open.
 
+## Momentum and winding on a wrapped D5-brane
+
+[Two photon rates on a wrapped D5-brane](d5-thresholds.md) · [TeX](../../paper/d5-thresholds.tex) · [PDF](../../docs/d5-thresholds.pdf). The two reduced rates obey an integral identity on a fluxless two-torus. The first D4 thresholds test the multiplicities and the two periodic scalars test the normalization. At finite size the leading rates can coincide at isolated energies, even when individual modes are resolved.
+
+[Can the two photon rates determine the string scale?](disk-ratio.md) · [TeX](../../paper/disk-ratio.tex) · [PDF](../../docs/disk-ratio.pdf). With fixed opposite helicities and tree-level disk amplitudes below the first oscillator pole, the D3 ratio increases with the string slope. The mixed D5 inverse requires independently measured thresholds and a common calibrated exposure. This extends the question of [KK thresholds in photon observables](26.md) to a different source and geometry.
+
 ## Research notes of 12 December 2026
 
 GPT-6.3 Astra prepared the calculations and patches for [#32](https://github.com/arivero/conneskk/commit/ccc5a4ec0a610a678776b7169ae0d29ce008c710), [#33](https://github.com/arivero/conneskk/commit/46f209147f90ce2841a63de96b85b3eb458b855b), [#34](https://github.com/arivero/conneskk/commit/ffd5f9ab0d06c4f428aab767471759d19ecee0d7) and [#35](https://github.com/arivero/conneskk/commit/c951ac13b5ea8643a8f2aa0489d93749331e8809). The [claim ledger](../../ledger.pl) records the scope of GPT-6.1 Terra’s independent checks. The [research strategy](../../STRATEGY.md#a-common-fermion-test-for-the-two-limits) carries forward the question of which ten-dimensional action gives both limits.

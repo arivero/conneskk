@@ -3772,6 +3772,66 @@ depends(d3_spin_two_cuts, hyp(d3_bulk_normalization)).
 attempted_by(d3_spin_two_cuts, codex_gpt_6).
 addresses(t18, d3_spin_two_cuts).
 
+%% Two photon rates on a wrapped D5-brane. Analytical derivations pending independent review.
+hypothesis(d5_wrapped_action, "One flat D5 on a two-torus of volume V, periodic abelian multiplet, zero flux and two-form, incident opposite-helicity photon zero modes, leading supersymmetric Born-Infeld and Einstein vertices, flat type-II T-duality and perturbative control below the string scale.").
+hypothesis(d5_wilson_periods, "Unit endpoint charge and canonical zero-mode kinetic metric on the complete lattice of Wilson-line periods.").
+claim(d5_threshold_rates, proposition, reported, "Polarizations and the two photon rates", "The complete symmetrized pair strength divided by lambda squared times s to the fourth is 1/2 at each open momentum and angle. The open rate is s^3 O/(128 pi (V T5)^2) and the closed rate including the winding states dual to D3 gravitons is kappa^2 s^2 G/(16 pi V).").
+source(d5_threshold_rates, 'results/issues/d5-thresholds.md', '4-rates-and-the-closed-winding-tower').
+depends(d5_threshold_rates, hyp(d5_wrapped_action)).
+depends(d5_threshold_rates, d3_photon_vertex).
+attempted_by(d5_threshold_rates, codex_gpt_6).
+addresses(t18, d5_threshold_rates).
+claim(d5_threshold_average, proposition, reported, "The integral prediction for the closed curve", "A rotation of the integral lattice relates the squared thresholds by a common dilation rho^2. The reduced closed curve at rho^2 s is the average of the open curve at us with weight (2/pi) sqrt(u/(1-u)) on the unit interval. Common multiplicative resolution of the reduced curves preserves this relation.").
+source(d5_threshold_average, 'results/issues/d5-thresholds.md', '5-the-two-spectra-are-related-by-a-rotation-and-a-dilation').
+depends(d5_threshold_average, d5_threshold_rates).
+attempted_by(d5_threshold_average, codex_gpt_6).
+addresses(t18, d5_threshold_average).
+claim(d5_visible_shear, proposition, reported, "Accessible lattice ranks and the undetermined shear", "If positive open and closed thresholds are both resolved with the product of the upper energies below 2/alpha prime, their lattice spans are mutually orthogonal in the integral pairing and have rank one each. In a common low-energy window a continuous torus shear leaves both leading rates invariant.").
+source(d5_visible_shear, 'results/issues/d5-thresholds.md', '7-what-geometry-can-be-inferred-below-the-string-scale').
+depends(d5_visible_shear, d5_threshold_rates).
+attempted_by(d5_visible_shear, codex_gpt_6).
+addresses(t18, d5_visible_shear).
+claim(d5_wilson_area, proposition, reported, "Independent scalar-period normalization", "With the threshold functions divided out of the rates, the closed rate squared divided by s times the open rate equals pi over twice the squared kinetic cell area of the two Wilson-line scalars. The full metric measures the undetermined shear.").
+source(d5_wilson_area, 'results/issues/d5-thresholds.md', '8-an-independent-measurement-using-two-periodic-scalars').
+depends(d5_wilson_area, d5_visible_shear).
+depends(d5_wilson_area, hyp(d5_wilson_periods)).
+attempted_by(d5_wilson_area, codex_gpt_6).
+addresses(t18, d5_wilson_area).
+claim(d5_recurrent_crossings, proposition, reported, "Equality at finite size", "For fixed shape, open zero modes only and a growing closed lattice radius y, the leading rate ratio has recurrent crossings of unity with an oscillatory relative correction of order y^(-5/2). Physical resolution and subleading corrections limit the observation of these crossings.").
+source(d5_recurrent_crossings, 'results/issues/d5-thresholds.md', '10-equality-at-finite-size-and-approach-to-the-continuum').
+depends(d5_recurrent_crossings, d5_threshold_rates).
+attempted_by(d5_recurrent_crossings, codex_gpt_6).
+addresses(t18, d5_recurrent_crossings).
+
+%% Disk form factors beyond the leading energy expansion. Pending independent review.
+hypothesis(disk_tree_inputs, "Single flat abelian brane with no background flux, opposite fixed incident photon helicities, full tree-level open and mixed disk form factors, complete open multiplet and the specified closed graviton sector at 0 < alpha prime times s < 1. No finite-width or loop effects.").
+hypothesis(disk_mixed_calibration, "On the wrapped D5 both first positive thresholds are measured independently and held fixed. The two rank-one ladders are complete. Relative efficiencies are calibrated and the common positive exposure measure has fixed compact support below the first oscillator pole throughout the fitted interval.").
+claim(disk_d3_ratio, proposition, reported, "Strict D3 disk ratio", "For the noncompact D3 the open-pair to graviton rate ratio increases strictly from one to the limiting 16/pi^2 as x = alpha prime times s runs from zero to one. The expansion begins at 1 + pi^2 x^2/18.").
+source(disk_d3_ratio, 'results/issues/disk-ratio.md', '3-what-an-inclusive-experiment-measures').
+depends(disk_d3_ratio, d3_spin_two_cuts).
+depends(disk_d3_ratio, hyp(disk_tree_inputs)).
+attempted_by(disk_d3_ratio, codex_gpt_6).
+addresses(t18, disk_d3_ratio).
+claim(disk_d5_bin_inverse, proposition, reported, "Mixed D5 disk inverse in a finite bin", "The logarithmic derivative of the ratio of integrated open and closed rates with respect to the string slope exceeds 1/4 at fixed independently measured thresholds and common positive exposure. This yields a unique inverse for an admissible ratio even across the first closed threshold dip.").
+source(disk_d5_bin_inverse, 'results/issues/disk-ratio.md', 'any-common-positive-bin-gives-a-unique-inverse').
+depends(disk_d5_bin_inverse, d5_visible_shear).
+depends(disk_d5_bin_inverse, hyp(disk_tree_inputs)).
+depends(disk_d5_bin_inverse, hyp(disk_mixed_calibration)).
+attempted_by(disk_d5_bin_inverse, codex_gpt_6).
+addresses(t18, disk_d5_bin_inverse).
+claim(disk_central_angle, proposition, reported, "Angular recovery of the geometric sum", "At right angles the open disk factor is independent of the speed of the produced level. A symmetric angular bin bounds the reduced open curve and gives a positive integral bracket on the reduced closed curve in the common domain.").
+source(disk_central_angle, 'results/issues/disk-ratio.md', '5-separating-the-disk-form-factor-from-geometry-without-resolving-the-levels').
+depends(disk_central_angle, d5_threshold_average).
+depends(disk_central_angle, hyp(disk_tree_inputs)).
+attempted_by(disk_central_angle, codex_gpt_6).
+addresses(t18, disk_central_angle).
+claim(disk_poisson_bias, proposition, reported, "Disk bias and finite resolution", "With only open zero modes and fixed lattice shape the small-x disk bias of order x^2 competes with the relative geometric oscillation of order y^(-5/2). No compactly supported additive probability in y annihilates all leading two-dimensional lattice frequencies.").
+source(disk_poisson_bias, 'results/issues/disk-ratio.md', '6-poisson-crossings-finite-resolution-and-disk-bias').
+depends(disk_poisson_bias, d5_recurrent_crossings).
+depends(disk_poisson_bias, hyp(disk_tree_inputs)).
+attempted_by(disk_poisson_bias, codex_gpt_6).
+addresses(t18, disk_poisson_bias).
+
 claim(compensated_hypercharge, theorem, proved, "Theorem 119.1", "If at almost every point of the internal space the Killing field of hypercharge is the field of generators T_f of the non-abelian factors, then 1/g_Y <= sum_f sqrt(2 d_f tau_f)/g_f with tau_f the supremum of tr T_f^2, for every invariant metric and weight. If it is independent of them on an open set there is no such bound.").
 source(compensated_hypercharge, 'results/119_floor_of_the_weak_angle.md', 'the-bound').
 attempted_by(compensated_hypercharge, claude_fable_5_2).
