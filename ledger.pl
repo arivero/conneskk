@@ -3902,6 +3902,64 @@ depends(weak_divisor_radial, hyp(weak_divisor_probe)).
 attempted_by(weak_divisor_radial, codex_gpt_6).
 addresses(t18, weak_divisor_radial).
 
+%% Result 132. Scoped coefficient and boundary check. Full review is pending.
+hypothesis(m2_transverse_action, "Undeformed classical localized M2 solution of 131.1, spacelike transverse sources, M5 electric boundary data, no additional boundary kinetic terms, ordinary untwisted fields in the orbifold charts.").
+hypothesis(m2_transverse_current, "Neutral colour and torus invariant sector with the matched isometry and Betti charge units of 131.2 and the inner regular energy domain.").
+hypothesis(m2_transverse_charged, "Weak rotation moving the south point, normalized weak generator, regular inner condition and the radial metric boundary prescription in section 10.").
+
+claim(m2_transverse_action, proposition, reported, "Proposition 132.1 (Mixed transverse quadratic action)", "At nonzero momentum the longitudinal constraints leave a positive quadratic form for the metric and magnetic shifts. Its bulk system reduces to the two-form equation (Delta_2 + p^2 H)Z=0 with reconstructed one- and five-form boundary data.").
+source(m2_transverse_action, 'results/132_transverse_currents_on_the_localized_membrane_resolution.md', '').
+depends(m2_transverse_action, weak_divisor_green).
+depends(m2_transverse_action, hyp(m2_transverse_action)).
+attempted_by(m2_transverse_action, codex_gpt_6).
+checked_by(m2_transverse_action, gpt_6_2_sol, partial("Radial gravitational boundary clarification for shifts with a normal component.")).
+addresses(t14, m2_transverse_action).
+
+claim(m2_transverse_kernel, proposition, reported, "Proposition 132.2 (Neutral static kernel)", "Among three calibrated neutral sources the zero-stiffness subspace consists of two independent matched lifts. An unmatched Betti source has strictly positive stiffness.").
+source(m2_transverse_kernel, 'results/132_transverse_currents_on_the_localized_membrane_resolution.md', '').
+depends(m2_transverse_kernel, weak_divisor_moment).
+depends(m2_transverse_kernel, m2_transverse_action).
+depends(m2_transverse_kernel, hyp(m2_transverse_current)).
+attempted_by(m2_transverse_kernel, codex_gpt_6).
+addresses(t18, m2_transverse_kernel).
+
+claim(m2_transverse_cone, proposition, reported, "Proposition 132.3 (Inner cone transfer)", "For either matched lift the minimized energy has leading coefficient 4 L_IR^9 times the unit-link squared Killing norm multiplying absolute momentum.").
+source(m2_transverse_cone, 'results/132_transverse_currents_on_the_localized_membrane_resolution.md', '').
+depends(m2_transverse_cone, m2_transverse_kernel).
+attempted_by(m2_transverse_cone, codex_gpt_6).
+checked_by(m2_transverse_cone, gpt_6_2_sol, partial("Checked the cone normalization.")).
+addresses(t14, m2_transverse_cone).
+
+claim(m2_transverse_stiffness, proposition, reported, "Proposition 132.4 (The Betti stiffness)", "At resolution t_b and Page magnitude N the localized stack gives a static kernel 27 T_2 t_b/(4N) times the squared Betti mismatch.").
+source(m2_transverse_stiffness, 'results/132_transverse_currents_on_the_localized_membrane_resolution.md', '').
+depends(m2_transverse_stiffness, m2_transverse_kernel).
+attempted_by(m2_transverse_stiffness, codex_gpt_6).
+checked_by(m2_transverse_stiffness, gpt_6_2_sol, partial("Recomputed the weighted integral I and the resulting normalization.")).
+addresses(t18, m2_transverse_stiffness).
+
+claim(m2_transverse_neutral, proposition, reported, "Proposition 132.5 (Three sources and two infrared currents)", "The neutral kernel has a rank-one constant term and a rank-two absolute-momentum term. The latter vanishes on T_3 + N B/18 and is positive on the static kernel.").
+source(m2_transverse_neutral, 'results/132_transverse_currents_on_the_localized_membrane_resolution.md', '').
+depends(m2_transverse_neutral, m2_transverse_cone).
+depends(m2_transverse_neutral, m2_transverse_stiffness).
+attempted_by(m2_transverse_neutral, codex_gpt_6).
+checked_by(m2_transverse_neutral, gpt_6_2_sol, partial("Checked the infrared coefficient matrix and its units.")).
+addresses(t18, m2_transverse_neutral).
+
+claim(m2_transverse_uv, proposition, reported, "Proposition 132.6 (Ultraviolet current normalization)", "With the same Q source and the second source held fixed, the infrared to ultraviolet ratio of the absolute-momentum coefficients is 144/(145 sqrt(2)).").
+source(m2_transverse_uv, 'results/132_transverse_currents_on_the_localized_membrane_resolution.md', '').
+depends(m2_transverse_uv, m2_transverse_neutral).
+attempted_by(m2_transverse_uv, codex_gpt_6).
+checked_by(m2_transverse_uv, gpt_6_2_sol, partial("Checked the normalized cone matrices.")).
+addresses(t18, m2_transverse_uv).
+
+claim(m2_transverse_charged, proposition, reported, "Proposition 132.7 (Charged weak rotations move the membrane source)", "The normalized charged weak stiffness is N T_2 t_b/8. The relative small-momentum response has a positive logarithmic correction with coefficient 5/18 in the stated throat units.").
+source(m2_transverse_charged, 'results/132_transverse_currents_on_the_localized_membrane_resolution.md', '10-charged-weak-rotations-move-the-membrane-source').
+depends(m2_transverse_charged, m2_transverse_action).
+depends(m2_transverse_charged, hyp(m2_transverse_charged)).
+attempted_by(m2_transverse_charged, codex_gpt_6).
+checked_by(m2_transverse_charged, gpt_6_2_sol, partial("Recomputed the charged stiffness and logarithm coefficient.")).
+addresses(t18, m2_transverse_charged).
+
 claim(compensated_hypercharge, theorem, proved, "Theorem 119.1", "If at almost every point of the internal space the Killing field of hypercharge is the field of generators T_f of the non-abelian factors, then 1/g_Y <= sum_f sqrt(2 d_f tau_f)/g_f with tau_f the supremum of tr T_f^2, for every invariant metric and weight. If it is independent of them on an open set there is no such bound.").
 source(compensated_hypercharge, 'results/119_floor_of_the_weak_angle.md', 'the-bound').
 attempted_by(compensated_hypercharge, claude_fable_5_2).

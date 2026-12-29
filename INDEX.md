@@ -8,6 +8,8 @@ The paper states results with their labels; the appendices hold the derivations 
 
 ### 1.1 The counts 9, 10 and 11
 
+The [transverse current calculation](results/132_transverse_currents_on_the_localized_membrane_resolution.md) tests which electric lifts on the [localized membrane resolution](results/131_weak_divisors_and_localized_membrane_flux.md) carry a long-distance response. Both matched neutral directions survive in the undeformed throat. Moving the source by a charged weak rotation gives a different response with a logarithmic correction.
+
 The [weak divisor and localized membrane calculation](results/131_weak_divisors_and_localized_membrane_flux.md) follows an electric generator from the large seven-dimensional link to a local orbifold throat. The two fixed weak five-cycles carry different periods. A neutral linearized quadrupole tests the ultraviolet boundary condition of a possible further deformation.
 
 The [cycle and tail calculation](results/issues/gauge-circle.md) compares mass products before and after the continuum limit. Two differential thresholds retain a finite contribution matching a level-five Chern–Simons term for the specified oriented ring. [A gauge circle with one tail, two winding terms and a measurable subdivision](paper/gauge-circle.tex) · [PDF](docs/gauge-circle.pdf)
