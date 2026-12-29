@@ -8,6 +8,8 @@ The paper states results with their labels; the appendices hold the derivations 
 
 ### 1.1 The counts 9, 10 and 11
 
+The [weak divisor and localized membrane calculation](results/131_weak_divisors_and_localized_membrane_flux.md) follows an electric generator from the large seven-dimensional link to a local orbifold throat. The two fixed weak five-cycles carry different periods. A neutral linearized quadrupole tests the ultraviolet boundary condition of a possible further deformation.
+
 The [cycle and tail calculation](results/issues/gauge-circle.md) compares mass products before and after the continuum limit. Two differential thresholds retain a finite contribution matching a level-five Chern–Simons term for the specified oriented ring. [A gauge circle with one tail, two winding terms and a measurable subdivision](paper/gauge-circle.tex) · [PDF](docs/gauge-circle.pdf)
 
 The [spin-two comparison on a D3-brane](results/issues/d3-spin-two.md) gives a four-dimensional pair continuum and six transverse bulk momenta with the same leading shear response. Finite compactification and the trace of the source distinguish the two mechanisms. [One spin-two amplitude in four and ten dimensions](paper/d3-spin-two.tex) · [PDF](docs/d3-spin-two.pdf)

@@ -3853,6 +3853,55 @@ depends(gauge_circle_subdivision, hyp(gauge_circle_probes)).
 attempted_by(gauge_circle_subdivision, codex_gpt_6).
 addresses(t1, gauge_circle_subdivision).
 
+%% Result 131. Source and linear-response assumptions. Scoped independent check recorded in the working result.
+hypothesis(weak_divisor_stack, "Classical M2 ansatz on the negative-FI partial resolution with one localized positive charge over the weak south point, decaying Green function, untwisted orbifold fields and no internal four-flux or torsion shifts.").
+hypothesis(weak_divisor_frame, "Primitive geometric generator T3 + twice the fibre generator, coexact outer compensators, M5 electric Betti frame with charge -3 on the weak five-cycle and positive wrapped Reeb charge.").
+hypothesis(weak_divisor_linear, "First-order purely transverse four-form, the specified electric orientation and prescribed homogeneous end fields with square-integrable corrections on the complete unwarped orbifold.").
+hypothesis(weak_divisor_shell, "A prescribed polarization layer with invariant profile constant inside and vanishing outside, independent of any proposed material origin.").
+hypothesis(weak_divisor_probe, "Unwarped induced divisor and intrinsic radial Maxwell probe with regular inner endpoint, no independent boundary kinetic term and the specified outer squashing.").
+
+claim(weak_divisor_green, proposition, reported, "Proposition 131.1", "The decaying separated M2 Green function has unit radial flux per normalized Legendre mode. The ultraviolet and local orbifold throat radii obey L_IR^6/L_UV^6 = 81/128.").
+source(weak_divisor_green, 'results/131_weak_divisors_and_localized_membrane_flux.md', 'the-exact-localized-green-function').
+depends(weak_divisor_green, d11_quotient).
+depends(weak_divisor_green, hyp(weak_divisor_stack)).
+attempted_by(weak_divisor_green, codex_gpt_6).
+addresses(t14, weak_divisor_green).
+
+claim(weak_divisor_moment, proposition, reported, "Proposition 131.2", "The regular five-form has moments N on the south and zero on the north weak five-cycle, and fixes the outer Betti coefficient to -N/18 for the specified geometric projection. A second Abelian lift also exists.").
+source(weak_divisor_moment, 'results/131_weak_divisors_and_localized_membrane_flux.md', 'a-global-electric-compensator-on-the-punctured-resolution').
+depends(weak_divisor_moment, weak_divisor_green).
+depends(weak_divisor_moment, d11_topology).
+depends(weak_divisor_moment, hyp(weak_divisor_frame)).
+attempted_by(weak_divisor_moment, codex_gpt_6).
+addresses(t18, weak_divisor_moment).
+
+claim(weak_divisor_quadrupole, proposition, reported, "Proposition 131.3", "The regular weak quadrupole has two fixed hypergeometric connection coefficients. Its Hessian gives a neutral primitive anti-selfdual seed of known outer Kaluza-Klein weight. The fibre-normalized indicial slopes are (-3 plus or minus sqrt(57))/8.").
+source(weak_divisor_quadrupole, 'results/131_weak_divisors_and_localized_membrane_flux.md', 'a-linearized-charge-selective-four-form-on-the-localized-solution').
+depends(weak_divisor_quadrupole, hyp(weak_divisor_stack)).
+attempted_by(weak_divisor_quadrupole, codex_gpt_6).
+addresses(t18, weak_divisor_quadrupole).
+
+claim(weak_divisor_linear_flux, proposition, reported, "Proposition 131.4", "A closed linearized flux exists with the prescribed primitive anti-selfdual part and square-integrable differences from the two end fields. Its outer source grows in the physical metric. The full completion need not be primitive.").
+source(weak_divisor_linear_flux, 'results/131_weak_divisors_and_localized_membrane_flux.md', 'a-linearized-charge-selective-four-form-on-the-localized-solution').
+depends(weak_divisor_linear_flux, weak_divisor_green).
+depends(weak_divisor_linear_flux, weak_divisor_quadrupole).
+depends(weak_divisor_linear_flux, hyp(weak_divisor_linear)).
+attempted_by(weak_divisor_linear_flux, codex_gpt_6).
+addresses(t14, weak_divisor_linear_flux).
+
+claim(weak_divisor_dipole, proposition, reported, "Proposition 131.5", "A prescribed exact polarization source gives a selfdual exterior with unwarped tail energy O(r^(-8)) and finite warped kinetic integral. This does not establish a nonlinear wall solution.").
+source(weak_divisor_dipole, 'results/131_weak_divisors_and_localized_membrane_flux.md', 'a-localized-dipole-and-an-exterior-estimate').
+depends(weak_divisor_dipole, weak_divisor_linear_flux).
+depends(weak_divisor_dipole, hyp(weak_divisor_shell)).
+attempted_by(weak_divisor_dipole, codex_gpt_6).
+addresses(t14, weak_divisor_dipole).
+
+claim(weak_divisor_radial, proposition, reported, "Proposition 131.6", "At finite positive resolution the induced divisor is generally not Ricci-flat. At matched boundary squashing its first normalized radial moment decreases strictly with the ratio of the two indicated squared radii.").
+source(weak_divisor_radial, 'results/131_weak_divisors_and_localized_membrane_flux.md', 'what-the-actual-fixed-point-divisor-gives-at-finite-resolution').
+depends(weak_divisor_radial, hyp(weak_divisor_probe)).
+attempted_by(weak_divisor_radial, codex_gpt_6).
+addresses(t18, weak_divisor_radial).
+
 claim(compensated_hypercharge, theorem, proved, "Theorem 119.1", "If at almost every point of the internal space the Killing field of hypercharge is the field of generators T_f of the non-abelian factors, then 1/g_Y <= sum_f sqrt(2 d_f tau_f)/g_f with tau_f the supremum of tr T_f^2, for every invariant metric and weight. If it is independent of them on an open set there is no such bound.").
 source(compensated_hypercharge, 'results/119_floor_of_the_weak_angle.md', 'the-bound').
 attempted_by(compensated_hypercharge, claude_fable_5_2).
