@@ -70,11 +70,7 @@ So the contact link of 121 and the string harmonic are both linear in $\det D_H$
 
 ## 5. Why the route fails
 
-A relation without $S$ needs one object that carries vortex charge two and $F=\pm2$ together. In this parent the two charges sit on different objects. The string carries charge two with $F=0$. The couplings of the parent fields that carry $F$ are $\Phi\thinspace\bar s^cs^k$, which rotates the right-handed fields, and a doublet term with two factors of $\Phi$. They leave $\lvert V_{cb}\rvert$ below $10^{-4}$ for unit couplings. With the listed couplings the single family does not mix. With the $\Phi$ coupling of 121 it reaches $\lvert V_{cb}\rvert\simeq4\times10^{-5}$ per unit coupling, a thousandth of the measured value. A larger value needs an added coupling that breaks $F$. The mixing of the other two families, $V_{us}$, stays free. Here the single family is the third one.
-
-**Escapes.** A contact coupling of the doublet sector that breaks $F$, which is an addition to the parent. Couplings through the vortex-neutral spectators, which have partners in both lifts, for example a Dirac mass between them. A string whose sheet has fermions with a four-dimensional spinor index or with quark number, which is a different object from the one of 86. A completion in which the quarks are states of the wrapped object; [91.1](91_full_k3_charge_of_a_wrapped_surface.md) shows that even the root determinant then needs an extra neutral charge class. The result points to the common pattern, which 121 already singles out through the coefficient $7$ of 92.1.
-
-**What would refute it.** A vertex with $F\ne0$ in the action of 94 extended by the conjugate species, or on the sheet of 86.1 and 90.2. A zero mode of the unit wrap beyond the four of Proposition 123.1. A mixed anomaly of $F$ with a field that the wrapped string sources.
+A relation needs one object with vortex charge two and F=±2; the string has charge two and F=0, so it generates no mixed link (closed route). With the Φ coupling of 121 the single family reaches |V_cb|≃4×10⁻⁵ per unit coupling; a larger value needs an added coupling that breaks F in the doublet sector.
 
 ## Novelty
 

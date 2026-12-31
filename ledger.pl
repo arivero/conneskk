@@ -2283,14 +2283,14 @@ checked_by(gh15_charged_compression, terra_6_1, by_hand).
 addresses(t12, gh15_charged_compression).
 addresses(t2, gh15_charged_compression).
 
-claim(gh14_symmetric_mirror_vacua, proposition, conditional, "Issue 14, protected vacua", "In five-flavour supersymmetric SU(3) the zero-mass fibre and every positive mass rank differ in protected vacuum data. The local common-spurion model gives a three-branched vacuum family and a charged holomorphic Hessian of order z^(1/3).").
+claim(gh14_symmetric_mirror_vacua, proposition, conditional, "Issue 14, protected vacua", "In five-flavour supersymmetric SU(3) the zero-mass fibre and every positive mass rank differ in protected vacuum data. The local common-spurion model gives a three-branched vacuum family and a charged holomorphic Hessian of order z^(1/3). So the symmetric and mirror points are not one infrared theory joined by the mass. Escape: duality at fixed mass. Calculation: results/issues/14.md:16-35 at 13a635ee.").
 source(gh14_symmetric_mirror_vacua, 'results/issues/14.md', '').
 attempted_by(gh14_symmetric_mirror_vacua, gpt_6_2_astra_max).
 checked_by(gh14_symmetric_mirror_vacua, terra_6_1, by_hand).
 addresses(t12, gh14_symmetric_mirror_vacua).
 addresses(t13, gh14_symmetric_mirror_vacua).
 
-claim(gh14_sqcd_hessian, proposition, proved, "Issue 14", "In the massive five-flavour SU(3) SQCD vacua the six oppositely charged meson pairs have factorized holomorphic quadratic coefficients m_i m_j/S, with S cubed equal to Lambda^4 det m.").
+claim(gh14_sqcd_hessian, proposition, proved, "Issue 14", "In the massive five-flavour SU(3) SQCD vacua the six oppositely charged meson pairs have factorized holomorphic quadratic coefficients m_i m_j/S, with S cubed equal to Lambda^4 det m. The holomorphic data leave the six charged masses free. Escape: a computed microscopic Kaehler metric. Calculation: results/issues/14.md:37-39 at 13a635ee.").
 source(gh14_sqcd_hessian, 'results/issues/14.md', '').
 attempted_by(gh14_sqcd_hessian, gpt_6_2_astra_max).
 checked_by(gh14_sqcd_hessian, terra_6_1, by_hand).
@@ -2455,7 +2455,7 @@ checked_by(gh16_vector_complement, gpt_6_1_terra, by_hand).
 checked_by(gh16_vector_complement, gpt_6_1_terra, python("independent rational gap and cutoff comparison")).
 addresses(t14, gh16_vector_complement).
 
-claim(gh16_vector_scalar_comparison, proposition, proved, "Result 58, A scalar chamber comparison", "On the radius-17 ball at unit coupling the scalar singular-value kinetic form with V and the pointwise vector fermion minimum has a Gaussian cutoff trial below 19/25 even after adding 13/R_X squared. Its ground infimum cannot certify the required vector lower bound.").
+claim(gh16_vector_scalar_comparison, proposition, proved, "Result 58, A scalar chamber comparison", "On the radius-17 ball at unit coupling the scalar singular-value kinetic form with V and the pointwise vector fermion minimum has a Gaussian cutoff trial below 19/25 even after adding 13/R_X squared. Its ground infimum cannot certify the required vector lower bound. Escape: keep the equivariant angular sections. Calculation: results/58_two_d0_vector_spectrum.md:236-263 at 13a635ee.").
 source(gh16_vector_scalar_comparison, 'results/58_two_d0_vector_spectrum.md', 'a-scalar-chamber-comparison').
 depends(gh16_vector_scalar_comparison, gh16_vector_complement).
 attempted_by(gh16_vector_scalar_comparison, gpt_6_2_sol).
@@ -2784,7 +2784,7 @@ addresses(t13, shared_circle_density).
 addresses(t14, shared_circle_density).
 addresses(t18, shared_circle_density).
 
-claim(shared_circle_curvature, proposition, proved, "Proposition 59.4", "An equatorial null-contraction bound on an unwarped Einstein product with null-energy matter requires minus three times the external curvature times L squared at least (k sin beta)^2 (r_b^4/4+4/r_b^4-2)/2. It constrains the curvature relative to a coloured KK threshold.").
+claim(shared_circle_curvature, proposition, proved, "Proposition 59.4", "An equatorial null-contraction bound on an unwarped Einstein product with null-energy matter requires minus three times the external curvature times L squared at least (k sin beta)^2 (r_b^4/4+4/r_b^4-2)/2. It constrains the curvature relative to a coloured KK threshold. Escapes: tilt to zero, warping, polar support (62.1). Calculation: results/59_shared_circle_and_two_scales.md:77-88 at 13a635ee.").
 source(shared_circle_curvature, 'results/59_shared_circle_and_two_scales.md', '').
 depends(shared_circle_curvature, shared_circle_window).
 depends(shared_circle_curvature, gh1_helix_geometry).
@@ -3650,7 +3650,7 @@ attempted_by(colour_invariant_family_coupling, claude_fable_5_2).
 checked_by(colour_invariant_family_coupling, claude_sonnet_5_6, by_hand).
 addresses(t13, colour_invariant_family_coupling).
 
-claim(cup_product_mass_relations, theorem, conditional, "Theorem 124.3", "If the coupling is a cup product with classes h_0, h_1, h_2, one class gives the masses (1,1,1), (0,1,1) or (0,0,1), the pair h_0, h_1 gives m_2/m_3 >= 0.68, the pair h_0, h_2 and the exponential give m_2^2 = m_1 m_3, and h_1, h_2 give m_1 = 0. At M_Z the charged leptons have m_2^2/(m_1 m_3) = 12.4 and m_2/m_3 = 0.059, so every restricted choice fails.").
+claim(cup_product_mass_relations, theorem, conditional, "Theorem 124.3", "If the coupling is a cup product with classes h_0, h_1, h_2, one class gives the masses (1,1,1), (0,1,1) or (0,0,1), the pair h_0, h_1 gives m_2/m_3 >= 0.68, the pair h_0, h_2 and the exponential give m_2^2 = m_1 m_3, and h_1, h_2 give m_1 = 0. At M_Z the charged leptons have m_2^2/(m_1 m_3) = 12.4 and m_2/m_3 = 0.059, so every restricted choice fails. All three classes together predict no ratio; (0,0,1) fails only beyond leading order. Calculation: results/124_lepton_families_as_form_kernels.md:50-66 at 13a635ee.").
 source(cup_product_mass_relations, 'results/124_lepton_families_as_form_kernels.md', '3-the-cup-product-restricted-classes-and-the-test').
 depends(cup_product_mass_relations, colour_invariant_family_coupling).
 attempted_by(cup_product_mass_relations, claude_fable_5_2).
@@ -3658,7 +3658,7 @@ checked_by(cup_product_mass_relations, claude_fable_5_2, python("paper/lepton_fa
 checked_by(cup_product_mass_relations, claude_sonnet_5_6, by_hand).
 addresses(t13, cup_product_mass_relations).
 
-claim(no_string_on_colour_line, proposition, proved, "Proposition 124.4", "In the total space S^5 x S^2 every map of a two-sphere projects to the colour base with degree zero, and the three-sphere over a colour line bounds. Closed strings and membranes have no wrapping number on a colour line, and no topological weight for them is defined in the parent.").
+claim(no_string_on_colour_line, proposition, proved, "Proposition 124.4", "In the total space S^5 x S^2 every map of a two-sphere projects to the colour base with degree zero, and the three-sphere over a colour line bounds. Closed strings and membranes have no wrapping number on a colour line, and no topological weight for them is defined in the parent. Escape: a parent where the colour line is a cycle, as the projective product with a separate circle. Calculation: results/124_lepton_families_as_form_kernels.md:78-93 at 13a635ee.").
 source(no_string_on_colour_line, 'results/124_lepton_families_as_form_kernels.md', '4-strings-wrapped-on-the-colour-line').
 attempted_by(no_string_on_colour_line, claude_fable_5_2).
 checked_by(no_string_on_colour_line, claude_sonnet_5_6, by_hand).
@@ -3681,7 +3681,7 @@ checked_by(lock_field_texture, claude_fable_5_2, python("paper/lepton_lock_units
 checked_by(lock_field_texture, claude_sonnet_5_6, by_hand).
 addresses(t13, lock_field_texture).
 
-claim(lock_field_fixes_no_ratio, proposition, proved, "Proposition 125.4", "The lock field is parallel with constant norm, so all overlaps of the lepton members are constants. With three separate doublet fields and three separate singlet fields a link has nine independent complex couplings. For exponents (0,1,2) the invariant m_2^2/(m_1 m_3) does not depend on epsilon and takes every positive value.").
+claim(lock_field_fixes_no_ratio, proposition, proved, "Proposition 125.4", "The lock field is parallel with constant norm, so all overlaps of the lepton members are constants. With three separate doublet fields and three separate singlet fields a link has nine independent complex couplings. For exponents (0,1,2) the invariant m_2^2/(m_1 m_3) does not depend on epsilon and takes every positive value. So the texture predicts no mass ratio; one fitted epsilon = 0.011 gives the six adjacent ratios between 0.18 and 5.3 epsilon. Calculation: results/125_lock_units_of_the_lepton_members.md:85-97 at 13a635ee.").
 source(lock_field_fixes_no_ratio, 'results/125_lock_units_of_the_lepton_members.md', '4-the-coefficients').
 depends(lock_field_fixes_no_ratio, lepton_member_lock_units).
 attempted_by(lock_field_fixes_no_ratio, claude_fable_5_2).
@@ -4162,7 +4162,7 @@ checked_by(reset_moment_two_sided, claude_opus_5_6, by_hand).
 checked_by(reset_moment_two_sided, claude_sonnet_5_6, by_hand).
 addresses(t18, reset_moment_two_sided).
 
-claim(rotor_path_screened_energies, proposition, conditional, "Proposition 122.9", "At leading order in strong coupling, for endpoints on one axis and no hypercharge flux, the lowest energies in the three channels are 16/3 g3^2, 3 g2^2 and 28/3 g3^2 + 3 g2^2 for four or more links and the straight electric energies for one or two links. The first plaquette correction fails the test of one metric with the hold-out label (6,0).").
+claim(rotor_path_screened_energies, proposition, conditional, "Proposition 122.9", "At leading order in strong coupling, for endpoints on one axis and no hypercharge flux, the lowest energies in the three channels are 16/3 g3^2, 3 g2^2 and 28/3 g3^2 + 3 g2^2 for four or more links and the straight electric energies for one or two links. The first plaquette correction fails the test of one metric with the hold-out label (6,0). The straight (6,0) flux is not the lowest state (26/3 against 9 g3^2 at one link), so the hold-out channel fails the test already at leading order.").
 source(rotor_path_screened_energies, 'results/122_radius_of_a_rotor_path.md', '6-energies-in-the-channels-abc').
 attempted_by(rotor_path_screened_energies, claude_opus_5_6).
 checked_by(rotor_path_screened_energies, claude_opus_5_6, python("paper/rotor_path_energies.py part 2: exact search of the smallest screening graph and rational second-order corrections")).
@@ -4185,7 +4185,7 @@ attempted_by(wrapped_string_root_bilinear, claude_fable_5_2).
 checked_by(wrapped_string_root_bilinear, claude_sonnet_5_6, by_hand).
 addresses(t18, wrapped_string_root_bilinear).
 
-claim(split_pattern_no_string_mixing, no_go, proved, "Theorem 123.3", "With no coupling between the two lifts and the sheet vertices of results 86 and 90, the number of quarks of the common lift minus that of the conjugate lift is conserved by the bulk, the electric sheet and colour instantons, and changes only together with baryon number in weak instantons. The gas of wrapped electric strings generates no mass link between the lifts, hence no V_cb and V_ub of a single third family.").
+claim(split_pattern_no_string_mixing, no_go, proved, "Theorem 123.3", "With no coupling between the two lifts and the sheet vertices of results 86 and 90, the number of quarks of the common lift minus that of the conjugate lift is conserved by the bulk, the electric sheet and colour instantons, and changes only together with baryon number in weak instantons. The gas of wrapped electric strings generates no mass link between the lifts, hence no V_cb and V_ub of a single third family. Escapes: a doublet coupling that breaks the difference, a spectator Dirac mass, the dual string, sheet fermions with quark number.").
 source(split_pattern_no_string_mixing, 'results/123_wrapped_string_in_the_split_pattern.md', '3-the-conserved-charge').
 depends(split_pattern_no_string_mixing, hopf_family_mass_links).
 depends(split_pattern_no_string_mixing, split_pattern_electric_sheet).
@@ -4589,7 +4589,7 @@ addresses(t4, dual_tensor_hadronic_resolvent).
 addresses(t13, dual_tensor_hadronic_resolvent).
 addresses(t18, dual_tensor_hadronic_resolvent).
 
-claim(dual_tensor_finite_neck, claim, numerical, "Result 93, finite-neck and fixed-shape examples", "On the specified lower 500 GeV branch at b=0.001, a 22 TeV scalar window resolves the four colour directions, shared circle and weak meridian with the weak azimuth above the window. At fixed shape the charged Galerkin limit has first sourced M_C^2/(CV) about 37.25. The hadronic comparisons depend on calibrated comoving mass ratios.").
+claim(dual_tensor_finite_neck, claim, numerical, "Result 93, finite-neck and fixed-shape examples", "On the specified lower 500 GeV branch at b=0.001, a 22 TeV scalar window resolves the four colour directions, shared circle and weak meridian with the weak azimuth above the window. At fixed shape the charged Galerkin limit has first sourced M_C^2/(CV) about 37.25. The hadronic comparisons depend on calibrated comoving mass ratios. With compact-point Yukawas independent of the dilaton the projected top mass grows by about 136 on the neck and no state of its charge sector lies below the 387 GeV circle threshold; the strong dynamics at the shifted masses is not computed. Calculation: results/93_tensor_photon_and_the_five_dimensional_pole.md:75 at 13a635ee.").
 source(dual_tensor_finite_neck, 'results/93_tensor_photon_and_the_five_dimensional_pole.md', 'the-photon-cost-along-the-neck').
 depends(dual_tensor_finite_neck, dual_tensor_finite_fit).
 depends(dual_tensor_finite_neck, dual_tensor_photon_cost).
@@ -4656,7 +4656,7 @@ addresses(t4, hopf_broken_colour_vectors).
 addresses(t14, hopf_broken_colour_vectors).
 addresses(t18, hopf_broken_colour_vectors).
 
-claim(hopf_source_free_freund_rubin, proposition, proved, "Proposition 94.6", "At restored weak symmetry, for the stated invariant unwarped Berger-S5 times round-S2 class with a maximally symmetric external four-space, the two-derivative source-free eleven-dimensional supergravity equations require zero internal four-form and give the electric Freund-Rubin round product.").
+claim(hopf_source_free_freund_rubin, proposition, proved, "Proposition 94.6", "At restored weak symmetry, for the stated invariant unwarped Berger-S5 times round-S2 class with a maximally symmetric external four-space, the two-derivative source-free eleven-dimensional supergravity equations require zero internal four-form and give the electric Freund-Rubin round product. Escapes: warping, sources, other matter or geometry. Calculation: results/94_spin_hopf_trajectory_and_its_charge_lift.md:114-126 at 13a635ee.").
 source(hopf_source_free_freund_rubin, 'results/94_spin_hopf_trajectory_and_its_charge_lift.md', 'the-homogeneous-source-free-supergravity-comparison').
 depends(hopf_source_free_freund_rubin, spin_seven_periods).
 attempted_by(hopf_source_free_freund_rubin, gpt_6_2_sol_ultra).

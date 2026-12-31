@@ -84,17 +84,7 @@ With plain end members the units are $(0,x,1)$ in the degrees $0,1,2$, and the h
 
 ## 5. Test on the masses
 
-| Sector at $M_Z$ | $m_2/m_3$ | $m_1/m_2$ | $m_2^2/(m_1m_3)$ | Quantile |
-|---|---:|---:|---:|---:|
-| Charged leptons | $0.0589$ | $0.0048$ | $12.40$ | $0.98$ |
-| Up quarks | $0.0037$ | $0.0020$ | $1.86\pm0.33$ | $0.65$ |
-| Down quarks | $0.0187$ | $0.0502$ | $0.37$ | $0.12$ |
-
-The masses are those of 124. The last column is the fraction of complex Gaussian matrices $g$ with a smaller $M^3/(A^3D)$, for $x=0$ (Python, NumPy, 20000 draws).
-
-1. No ratio is predicted. The invariants $A$, $M$, $D$ are independent. The free numbers are nine complex couplings for each link, $\epsilon$ and the units.
-2. One lock field gives one $\epsilon$ if the links share the scale $\Lambda$. The geometric mean of the six ratios is $0.011$. The ratios are compatible with this one fitted number, with ratio over $\epsilon$ from $0.18$ to $5.3$. The quark values of the third column are typical and the lepton value lies in the upper two per cent.
-3. With equal root norms, as in 94.4, $m_b/m_t=0.017$ and $m_\tau/m_t=0.010$ are of order $\epsilon$. If the top entry had exponent $0$ and the $\tau$ entry exponent $1$, the leptons would need the exponents $(1,2,3)$, which units in $\lbrace0,1\rbrace$ do not reach.
+The texture predicts no mass ratio (closed route); one fitted $\epsilon=0.011$ is compatible with the six adjacent ratios, between $0.18\thinspace\epsilon$ and $5.3\thinspace\epsilon$. At $M_Z$ the ratios $m_1/m_2$ are $0.0048$, $0.0020$, $0.0502$ for leptons, up and down quarks, and $M^3/(A^3D)$ lies at the quantiles $0.98$, $0.65$, $0.12$ of complex Gaussian couplings. With equal root norms $m_b/m_t=0.017$ and $m_\tau/m_t=0.010$ are of order $\epsilon$; exponents $(1,2,3)$ are not reached by units in $\lbrace0,1\rbrace$.
 
 ## 6. Test of the units at the Z pole
 

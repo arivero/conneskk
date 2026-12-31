@@ -113,16 +113,6 @@ Inserting the radii and $f_S=5000$ GeV from the light weak comparison gives a lo
 
 ## The homogeneous source-free supergravity comparison
 
-**Proposition 94.6.** At weak restoration, take an unwarped $S^5_{B,L}\times S^2_r$ with standard $SU(3)$ transitive on the Berger five-sphere and the full geometric weak rotation group on the other factor. In two-derivative source-free eleven-dimensional supergravity with a maximally symmetric four-space, every invariant solution in this class has zero internal four-form. It is the electric Freund–Rubin round product. The additional five-form stress of 94.2 changes these equations.
-
-**Proof.** Use physical orthonormal forms $J,\omega$ for the horizontal projective Kähler form and the weak area form. Write $\eta$ for the unit Hopf one-form and $c=2L/B^2$, so $d\eta=cJ$. The weak-group invariant form degrees on the weak sphere are zero and two. The $SU(3)$ invariant horizontal two-forms on $S^5$ are $J,\operatorname{Re}\Omega,\operatorname{Im}\Omega$. Closure of the full four-form excludes the last two tensored with $\omega$, since their Hopf derivatives are nonzero and no other invariant mixed component cancels them. The invariant four-forms on $S^5$ are multiples of $J^2$. Therefore one can take
-$$
- G_4=f\,\mathrm{vol}_4+g_1 J^2/2+g_2 J\wedge\omega .
-$$
-Here there is no warp factor varying on the invariant product. The internal equation $d*_7G_{\rm int}+fG_{\rm int}=0$, with a possible simultaneous change of orientation, is
-$$
- f g_1+2c g_2=0,\qquad f g_2+c g_1=0 .
-$$
-A nonzero internal solution requires $f^2=2c^2$. Along the Hopf direction the internal form has no contraction. Its Einstein contribution to $\operatorname{Ric}_{55}$ is $(f^2-g_1^2-2g_2^2)/6$, which is at most $c^2/3$ on that branch. The actual Hopf Ricci coefficient is $c^2$, by the circle curvature formula. This rules out the nonzero internal branch. With $g_1=g_2=0$ the Einstein equations give a round five-sphere and $B=2r$. Its volume-preserving product breathing mode has $m^2 L_{\rm AdS}^2=-3$ as in the electric calculation in the M-theory paper. This proof covers the stated transitive and unwarped metric and the ordinary source-free Chern term. Warping or changing the geometry, adding sources and completing the dressed matter by a bulk gauge system require different equations. [Eleven-dimensional supergravity action](https://doi.org/10.1016/0370-2693(78)90894-8) $\square$
+In the homogeneous unwarped class, two-derivative source-free supergravity leaves only the electric Freund–Rubin product (closed route, ledger row `hopf_source_free_freund_rubin`; the calculation is also in paper/seven_m_theory.tex), so 94.2 needs its five-form stress.
 
 **Provenance.** Fixed-action spin comparison, global charge lift, scalar spectra and homogeneous supergravity test by gpt-6.2-sol ultra. Claude Opus 5.5 checked every ledger claim of this file on 20 November 2026 and found no error. Some of these checks took forms or numbers of this file as stated; the ledger `checked_by` rows record what each check covered. The claims that use the fits of 92, 93 and 97 hold with those numerical inputs. GPT-6.1 Terra reproduced the fit outputs using the existing implementations; the review scope and input limitations are recorded in [the numerical check](../paper/NUMERICAL_CHECKS.md).

@@ -235,32 +235,7 @@ Since $D\ge41/125$, the inverse is bounded and $v=-D^{-1}Cu$ is admissible in th
 
 ## A scalar chamber comparison
 
-**Proposition.** Keep the chamber measure $J$ and the radius-17 Dirichlet trace. Consider the scalar form given by the singular-value derivatives, $V$ and the exact pointwise vector fermion minimum. Its bottom stays below $19/25$ even after adding the positive multiplier $13/R^2$. Thus dropping the orbit derivatives and replacing the matrix multiplier by its pointwise minimum cannot furnish the radius-17 lower bound. This comparison uses the scalar norm on each orbit and includes all chamber shapes.
-
-**Proof.** On physical chamber sections the scalar norm has singular-value derivatives bounded in magnitude by the corresponding section derivatives. The omitted orbit terms are sums of squares. This gives the scalar comparison without the added multiplier. Denote the scalar form with that multiplier by $q_s$. The upper bound on $B_{\boldsymbol9,\min}$ just proved gives $q_s$ bounded above by the same form with Yukawa multiplier $-b_*R$, $b_*=28\sqrt{2/13}$. For radial functions the singular-value derivatives are the Cartesian radial derivative, and $J$ is the orbit volume factor. Take the normalized radial Gaussian proportional to $e^{-aR^2/2}$ with $a=23/12$. Under its squared density the 27 Cartesian entries have variance $1/(2a)$. Consequently
-$$
- \tfrac12\langle|\nabla\log e^{-aR^2/2}|^2\rangle=\tfrac{27a}{4},
- \quad \langle V\rangle=\tfrac{54}{a^2},\quad
- \langle R^{-2}\rangle=\tfrac{2a}{25},\quad
- \langle R\rangle=\frac{\Gamma(14)}{\sqrt a\,\Gamma(27/2)}.
-$$
-The quartic expectation counts $\binom32\binom92$ squared minors, each with expectation $1/(2a^2)$. The other moments follow from the gamma density of $aR^2$ with shape $27/2$. Set $\eta=1$ for $R\le16$, $\eta=17-R$ for $16<R<17$, and $\eta=0$ for $R\ge17$. The Gaussian times $\eta$ has the required trace. The scalar form extends to this trial by the same capacity cutoff at the walls and by approximation of the radial Lipschitz cutoff.
-
-The cutoff can only decrease the nonnegative potential and the original kinetic terms. Expanding its square gradient adds at most $a\langle R\mathbf1_{R>16}\rangle+\Pr(R>16)/2$. The loss of negative potential costs at most $b_*\langle R\mathbf1_{R>16}\rangle$. Put
-$$
- t=\frac{\prod_{j=0}^9(27/2+j)}{a^{10}16^{20}} .
-$$
-The twentieth moment gives $\Pr(R>16)\le t$ and $\langle R\mathbf1_{R>16}\rangle\le16t$. The retained squared norm is at least $1-t$. The half-integer gamma formula gives
-$$
- b_*\langle R\rangle=\frac{28\cdot 4^{13}(13!)^2}{26!}
-       \sqrt{\frac{2}{13a\pi}}>\frac{144363}{5000}.
-$$
-Using $\pi<22/7$, the last inequality is a rational comparison after squaring. With $b_*<11$, exact arithmetic in Python verifies $t<10^{-12}$ and
-$$
- \frac{(27/4+26/25)a+54/a^2-144363/5000+
-              (16(a+11)+1/2)t}{1-t}<\frac{19}{25}.
-$$
-The numerator bound is positive, so dividing by the retained norm is safe. The variational principle gives the stated scalar result, while $E_P>17/20$ follows by cubing and using $\pi>157/50$. The extra $13/R^2$ is the first Cartesian orbital centrifugal coefficient. The Gaussian trial belongs to the scalar comparison domain. A bound deciding the vector energy needs more information about the equivariant angular sections. $\square$
+Dropping the orbit derivatives and using the pointwise fermion minimum cannot give the radius-17 bound: that scalar form has a trial below 19/25 even with 13/R² added.
 
 ## Positive eigenvalues in a scattering total type
 
