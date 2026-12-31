@@ -154,6 +154,8 @@ The K-theory obstruction and its scope, the 7-to-5 Kasparov factorization, the h
 
 ### 1.16 Fermion masses as internal momenta; Yukawa textures
 
+The [finite lepton connector](results/issues/44.md) gives a neutral rank condition for an odd first-order root. The full charged current tests the reflected family line. A finite messenger changes both the pole ratio and the signed reflection. [PDF](results/issues/44.pdf)
+
 Quantized internal momentum, bulk masses in quadrature, exponential hierarchies from localization, the towerless D_F texture.
 
 [lemma 09, Remark: fermion mass as internal momentum](lemmas/09_massive_chiral_interval.md#remark-fermion-mass-as-internal-momentum) · [lemma 12, Hierarchies from localization](lemmas/12_boundary_yukawa_interval.md#hierarchies-from-localization) · [strategy, Ranked list](STRATEGY.md#ranked-list) · [lemma 17, explicit masses and chiral limit](lemmas/17_explicit_masses_chiral_limit.md) · [steer for the next paper: D = 9 to D = 4 masses and the QCD and Fermi scales](d9_masses_fermi_qcd_steer.md) · [lemma 22, the finite Dirac operator as a boundary condition](lemmas/22_dirac_operator_as_boundary_condition.md) · [lemma 23, two gradings on an interval](lemmas/23_two_gradings_interval.md) · [lemma 25, the sum rule and the effective dimension](lemmas/25_sum_rule_effective_dimension.md)

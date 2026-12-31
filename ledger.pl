@@ -5596,6 +5596,73 @@ addresses(t16, gh34_normal_circle).
 addresses(t18, gh34_normal_circle).
 
 
+%% Finite lepton roots and the pole test for the reflected pair.
+hypothesis(gh44_root_pattern, "Require a self-adjoint odd real root of abs(D_F) preserving the photon and the same first-order blocks as the three-family lepton Dirac operator.").
+hypothesis(gh44_paired_links, "A common orthonormal left family space with one Hermitian amplitude sI+H and its trace reflection, s positive. The charged current is universal and all six neutral poles and current columns are retained.").
+hypothesis(gh44_graph_gap, "On two copies of the Hermitian matrix space take the two Jordan actions and add a finite positive definite operator on the negative graph of trace reflection.").
+hypothesis(gh44_messenger, "One vectorlike pair per line with a common positive finite mass, equal real mixings yq, no direct light mass, canonical kinetic terms and one zero amplitude. The sign response assumes an independently oriented additive singlet source.").
+hypothesis(gh44_kinetic, "One pair per line with common positive finite mass and equal real mixings yq, no direct light mass, common positive definite constant chiral kinetic forms on the two species. For the one-zero pole Koide bounds require invariance of the singular spectrum under reversal of the amplitude sign.").
+
+claim(gh44_charged_root, proposition, proved, "Proposition 44.1", "An odd real matrix root always exists. The charged root relative to the polar map is a unitary commuting with the positive mass times its square root. Hermiticity makes that unitary an involution. The one charged Higgs link cannot supply this second map for unequal positive masses.").
+source(gh44_charged_root, 'results/issues/44.md', 'the-charged-trace-and-the-allowed-fields').
+depends(gh44_charged_root, l52_lepton_line).
+depends(gh44_charged_root, projected_lepton_moments).
+depends(gh44_charged_root, l50_split_after_connector).
+attempted_by(gh44_charged_root, codex_gpt_6).
+checked_by(gh44_charged_root, terra_6_1, partial("Polar classification, grading, conjugates and the fixed-family-factor test, taking the cited classification and fluctuation theorem as input.")).
+addresses(t16, gh44_charged_root).
+addresses(t13, gh44_charged_root).
+
+claim(gh44_neutral_rank, theorem, conditional, "Theorem 44.2", "For invertible neutrino Dirac matrix N, a root with the same first-order pattern exists exactly for vanishing Majorana block. For singular N a Takagi subspace criterion remains. A sterile parity can protect a missing column without fixing the charged link.").
+source(gh44_neutral_rank, 'results/issues/44.md', 'the-neutral-first-order-test').
+depends(gh44_neutral_rank, gh44_charged_root).
+depends(gh44_neutral_rank, hyp(gh44_root_pattern)).
+depends(gh44_neutral_rank, l06_neutral).
+attempted_by(gh44_neutral_rank, codex_gpt_6).
+checked_by(gh44_neutral_rank, terra_6_1, by_hand).
+addresses(t16, gh44_neutral_rank).
+addresses(t13, gh44_neutral_rank).
+
+claim(gh44_reflected_line, proposition, proved, "Proposition 44.3", "On the signed Koide cone the zero line becomes the line of largest absolute root under trace reflection. The old heavy line carries the negative entry. The cone admits a transverse variation lifting the zero.").
+source(gh44_reflected_line, 'results/issues/44.md', 'the-zero-and-the-reflected-line').
+attempted_by(gh44_reflected_line, codex_gpt_6).
+checked_by(gh44_reflected_line, terra_6_1, by_hand).
+addresses(t8, gh44_reflected_line).
+
+claim(gh44_current_projector, proposition, conditional, "Proposition 44.4", "The complete neutral squared-mass moment of the charged current gives N N dagger for arbitrary Majorana matrix. The reflected rank-two Koide pair needs unit overlap of its active null projector with the heaviest charged projector. The fixed representation leaves this overlap free.").
+source(gh44_current_projector, 'results/issues/44.md', 'a-test-using-both-lepton-currents-and-poles').
+depends(gh44_current_projector, gh44_reflected_line).
+depends(gh44_current_projector, l52_lepton_line).
+depends(gh44_current_projector, hyp(gh44_paired_links)).
+attempted_by(gh44_current_projector, codex_gpt_6).
+checked_by(gh44_current_projector, terra_6_1, partial("General Majorana current moment, paired-square reconstruction and projector test for a fully resolved finite spectrum.")).
+addresses(t13, gh44_current_projector).
+addresses(t18, gh44_current_projector).
+
+claim(gh44_graph_zero, proposition, conditional, "Proposition 44.5", "At the rank-two family point on the Koide cone the doubled Jordan action with a positive finite gap on the opposite graph is invertible. Its compressed zero has nonzero leakage.").
+source(gh44_graph_zero, 'results/issues/44.md', 'the-proposed-zero-on-the-space-of-matrices').
+depends(gh44_graph_zero, gh44_reflected_line).
+depends(gh44_graph_zero, hyp(gh44_graph_gap)).
+attempted_by(gh44_graph_zero, codex_gpt_6).
+checked_by(gh44_graph_zero, terra_6_1, by_hand).
+addresses(t16, gh44_graph_zero).
+
+claim(gh44_reflected_poles, theorem, conditional, "Proposition 44.6 and Theorem 44.7", "At exact one-zero pole Koide the common finite messenger requires 2 < r + 1/r - 2 < 12. For the same-sign input pair the signed quotient of the reflected pole roots strictly exceeds two thirds. An additive singlet response can read the original signs.").
+source(gh44_reflected_poles, 'results/issues/44.md', 'the-finite-poles-and-the-signed-reflection').
+depends(gh44_reflected_poles, hyp(gh44_messenger)).
+attempted_by(gh44_reflected_poles, codex_gpt_6).
+checked_by(gh44_reflected_poles, terra_6_1, by_hand).
+addresses(t8, gh44_reflected_poles).
+addresses(t13, gh44_reflected_poles).
+
+claim(gh44_kinetic_bound, proposition, conditional, "Proposition 44.8", "For common positive constant chiral kinetic matrices the larger squared singular value is strictly convex in the real amplitude. A quadratic light pole law holds at most at two distinct nonzero amplitudes, at most one absolute value for even spectra. The even case preserves the strict ratio and reflection tests.").
+source(gh44_kinetic_bound, 'results/issues/44.md', 'kinetic-terms-and-possible-extensions').
+depends(gh44_kinetic_bound, hyp(gh44_kinetic)).
+attempted_by(gh44_kinetic_bound, codex_gpt_6).
+checked_by(gh44_kinetic_bound, terra_6_1, by_hand).
+addresses(t8, gh44_kinetic_bound).
+addresses(t18, gh44_kinetic_bound).
+
 %% Transport of interval and disc spinors.
 hypothesis(gh35_product, "The static reflected particle Hamiltonian of Theorem 35.2, a parallel real diagonal link, periodic spatial box and two prescribed lengths. The three growing bands use ell=Rh and d=Rh squared.").
 hypothesis(gh35_probe, "The signed disc generator with a fixed C1 real potential of coefficient equal to the absolute bordered transmission in shape units.").
