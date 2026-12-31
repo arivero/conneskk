@@ -35,13 +35,12 @@ Judge the purpose of each ticket and each closure plan. A negative result from a
 
 The rules above guard against false claims. This section says what the work aims at. On 26 November 2026 the ledger held 469 proved claims, 14 no-go results and two conjectures, it had no kind for a prediction, and most tickets of that week closed on a check, a scoped negative result or a free coefficient. Careful work drifts towards what a strict referee accepts cheaply. The aim is discovery, and the following rules point the work at it.
 
-**Three outcomes move a STRATEGY item**, in this order of value.
+**Two outcomes move a STRATEGY item**, in this order of value.
 
 1. **An input is derived.** A quantity that the corpus puts in by hand (a coefficient, a scale, a charge assignment, a boundary condition, a matching constant) is computed from the parent structure, and one free choice disappears.
 2. **A prediction is made and tested.** A number or a structural statement with no adjusted input is written down with its precision before the comparison, and is then compared with a held-out observable. Agreement and disagreement both count.
-3. **A candidate is eliminated by a test it could have passed**, and the next candidate is named.
 
-Everything else is support: checks of earlier results, restatements, lemmas in a simplified setting, comparisons with the literature, and findings that a coefficient is free. Support work is needed and is recorded with the same care. It leaves the item where it was, and the text says so.
+Everything else is support: checks of earlier results, restatements, lemmas in a simplified setting, comparisons with the literature, eliminated candidates, and findings that a coefficient is free. Support work is needed and is recorded with the same care. It leaves the item where it was, and the text says so.
 
 **Inputs put in by hand.** STRATEGY.md lists, for each item, the inputs that the corpus supplies by hand. A finding that a quantity is free in a given action adds that quantity to the list, as a target. A research step starts by naming the input it tries to derive or the prediction it tries to make. In the ledger such inputs are `hypothesis/2` facts, and a result that uses one depends on it.
 
@@ -53,7 +52,18 @@ Everything else is support: checks of earlier results, restatements, lemmas in a
 
 **Existing machinery first.** Before deriving an input from first principles, search the literature for the theorem or computation that would supply it (index theorems, anomaly inflow, localization, published matching computations), and import it with its hypotheses.
 
-**Tickets and closure plans.** A plan names the input it aims to derive or the prediction it aims to test. When the ticket closes, the closing comment classifies the exit: *reached* (the input is derived or the prediction is tested), *narrowed* (a candidate is eliminated and the next one is named) or *blocked* (the decisive computation remains, and it is stated as the next target). A plan may allow a negative or inconclusive outcome, and that exit is narrowed or blocked. After three tickets in a row on one item without a reached exit, the next step is a review of the approach to that item in STRATEGY.md: whether the item asks the right question, and which single computation would decide it.
+**Tickets and closure plans.** A plan names the input it aims to derive or the prediction it aims to test. When the ticket closes, the closing comment classifies the exit: *reached* (the input is derived or the prediction is tested), *narrowed* (a candidate is eliminated and the next one is named; the item stays where it was) or *blocked* (the decisive computation remains, and it is stated as the next target). A plan may allow a negative or inconclusive outcome, and that exit is narrowed or blocked. After three tickets in a row on one item without a reached exit, the next step is a review of the approach to that item in STRATEGY.md: whether the item asks the right question, and which single computation would decide it.
+
+## Files and closed routes
+
+1. One statement in one place. A result proved in a lemma is stated there and in its ledger row, and gets no file in results/. A file in results/ holds the proof or calculation it states.
+2. Before opening a file, look for the one that owns the result (results/README.md). If the new text replaces a statement, edit the old one in the same commit. If it only uses it, link it and do not repeat the proof.
+3. A closed route takes one ledger row: the route, the calculation that closes it with its scope, its escapes, and the commit and lines of the calculation. New rows stay within 45 words. The kind is no_go when two models are recorded on it, and proposition with status reported until then. It gets no file, section or table of its own. A bound or no-go that a surviving result uses stays with that result.
+4. A row needs a calculation. "Not found" and "not derived" are not rows. Widen an existing row before adding one, and delete a row when its hypothesis fails.
+5. Do not open a ticket whose goal is to rule something out, unless the owner asks for that test.
+6. When a later result answers an open point, corrects or generalizes an earlier one, update the earlier file in the same commit.
+7. If a deleted file holds one line worth keeping, save it in an issue and cite the issue in the commit message; if the line is dropped, quote it there. When in doubt, keep the file.
+8. The part numbers of the supplement are fixed: result n is part S(n+154), and the number of a deleted file is not reused.
 
 ## Mathematical writing
 
