@@ -14,7 +14,7 @@ def reading_routes():
     for line in table.splitlines():
         if line.startswith("| `"):
             key, strategies, question, links = line.strip("|").split("|")
-            paths = re.findall(r"\]\(((?:issues/)?[\w.-]+\.md)\)", links)
+            paths = re.findall(r"\]\(((?:issues/|\.\./lemmas/)?[\w.-]+\.md)(?:#[\w-]+)?\)", links)
             yield key.strip(" `"), strategies.strip().split(", "), question.strip(), paths
 
 
@@ -62,13 +62,14 @@ def main():
             if name in printed:
                 continue
             printed.add(name)
-            path = RESULTS / name
+            path = (RESULTS / name).resolve()
+            shown = path.relative_to(RESULTS.parent)
             if not path.is_file():
                 parser.error(f"missing result on route '{key}': {path}")
             if args.paths:
-                print(f"results/{name}")
+                print(shown)
             else:
-                print(f"\nresults/{name}\n\n{path.read_text(encoding='utf-8').rstrip()}")
+                print(f"\n{shown}\n\n{path.read_text(encoding='utf-8').rstrip()}")
 
 
 if __name__ == "__main__":

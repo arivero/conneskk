@@ -40,13 +40,15 @@ for n in 03 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
 part "H (history of the field, to November 2026)" paper/NCG_HISTORY.md
 part "L (literature check and record of searches)" paper/LITERATURE.md
 part "R1 (Counterexample R1 to Farsi-Latrémolière, Theorem 3.4)" results/R1_counterexample_farsi_latremoliere.md
-# Part S204 is the unnumbered orientability result published after lemma 52.
-i=0
-for f in results/[0-4][0-9]_*.md results/5[0-2]_*.md results/[a-z]*.md \
-         results/5[3-9]_*.md results/[6-9][0-9]_*.md results/[1-9][0-9][0-9]_*.md; do
+# Parts keep the numbers printed in the papers: result n >= 54 is part S(n+154).
+snum() {
+  n=${1##*/}; n=${n%%_*}
+  case "$n" in 47) echo 190 ;; orientability) echo 204 ;; *) echo $((n+154)) ;; esac
+}
+for f in results/47_berger_radius_at_matching.md results/orientability_*.md results/5[4-9]_*.md results/[6-9][0-9]_*.md \
+         results/[1-9][0-9][0-9]_*.md; do
   [ -f "$f" ] || continue
-  i=$((i+1))
-  part "S$i ($(sed -n '1s/^# //p' "$f"))" "$f"
+  part "S$(snum "$f") ($(sed -n '1s/^# //p' "$f"))" "$f"
 done
 for f in results/issues/[0-9][0-9].md; do
   [ -f "$f" ] || continue
