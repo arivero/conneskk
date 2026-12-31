@@ -133,6 +133,8 @@ Choose the partition so that the derivative of the Agmon weight is supported whe
 
 For a family with l -> infinity, M >= M_eta, with uniform bounds on the end geometry, the cutoffs, the connection and the positive bulk mass, the constants are uniform, so lambda is exponentially small in l at the rate (1 - eta)(M/2) inf f. This is the uniform decay rate required by Conjecture 28.6.
 
+For the pull-back connection see [the factor at every mass](../results/issues/10.md#the-factor-at-every-mass).
+
 **Theorem 29.9 (compression).** Under Theorem 29.7 or Theorem 29.11, for a in C^1(X),
 
     || Q_M(a) - (Q_B(a|_{S^4}) (+) Q_Y(a|_{CP^3})) || <= C ||a||_{C^1} M^{-1/2},

@@ -2,7 +2,7 @@
 
 *Lemma 34. Written as file 05 of the eleven-dimensional line (branch 11D, by another Claude session) and moved here on 4 November 2026 with its text unchanged; its proposals keep their labels, and the plan and the unfinished files of that line are in [historical/11D/](../historical/11D/README.md). Internal references to "file 0n" of that line mean the lemma with the same content: 01 is lemma 31, 02 is 32, 03 is 39, 04 is 33, 05 is 34, 06 is in historical/11D, 07 is 40, 08 is 35, 09 is 36, 10 is 37, 11 is 38.*
 
-Part of the 11D line of research ([README](../historical/11D/README.md), [PLAN](../historical/11D/PLAN.md), step 4). Attempted by Claude (Anthropic), 4 Nov 2026. Proposition 5.1 (a negative result in its scope) and Proposition 5.2 are proved by hand, with further proofs by Terra 6.1 at the end; an exploratory search in Python with exact fractions found the same results (no isometry for three families, signed coordinate permutations for four). Readings are labelled as proposals. Proposition 5.6 was stated by Claude Sonnet 5.5 in Reading 3b (c) and proved by Claude Opus 5.5 on 5 November 2026.
+Part of the 11D line of research ([README](../historical/11D/README.md), [PLAN](../historical/11D/PLAN.md), step 4). Attempted by Claude Opus 5.5 (Anthropic), 4 Nov 2026. Proposition 5.1 (a negative result in its scope) and Proposition 5.2 are proved by hand, with further proofs by Terra 6.1 at the end; an exploratory search in Python with exact fractions found the same results (no isometry for three families, signed coordinate permutations for four). Readings are labelled as proposals. Proposition 5.6 was stated by Claude Sonnet 5.5 in Reading 3b (c) and proved by Claude Opus 5.5 on 5 November 2026.
 
 ## Setting
 

@@ -72,7 +72,7 @@ source(l05_truncation, 'lemmas/05_deconstruction_interval.md', 'part-3-minimal-s
 attempted_by(l05_truncation, astra6).
 checked_by(l05_truncation, claude_opus_5_5, python("spectra, commutator norms, distances, truncation")).
 checked_by(l05_truncation, terra_6_1, by_hand).  % as Theorem A of the paper, report 08_13_14
-claim(l05_limits, no_go, proved, "Proposition", "At fixed N: m -> 0 gives no heat dimension; m -> infinity leaves no light fermions (bare interval has no zero mode).").
+claim(l05_limits, no_go, proved, "Proposition", "Massless chiral interval and N-site chain, no wall coupling. Fixed N: m -> 0 gives no heat dimension; m -> infinity leaves no light fermions (|lambda| >= m = pi/(2l)). Escapes: N m -> infinity; tuned bulk mass (Theorem 9.9); scaled boundary coupling (Theorem 12.7).").
 source(l05_limits, 'lemmas/05_deconstruction_interval.md', 'part-4-the-two-limits').
 depends(l05_limits, l05_truncation).
 attempted_by(l05_limits, astra6).
@@ -95,7 +95,7 @@ depends(l06_counterexample, l06_factorization).
 attempted_by(l06_counterexample, astra6).
 checked_by(l06_counterexample, claude_opus_5_5, python("both involutions on the electrodynamics triple")).
 checked_by(l06_counterexample, terra_6_1, by_hand).
-claim(l06_nuL, no_go, proved, "No-go", "The strict light spectrum of the Standard Model representation with one or three unpaired nu_L and no Majorana term admits only the KO-7 factorization (odd multiplicity in the neutral criterion); no factorization while H is in the algebra. A statement about that finite triple, not about a parent manifold.").
+claim(l06_nuL, no_go, proved, "No-go", "Finite Standard Model triple only. With H represented, no KO-6 factorization exists for any D; after the heavy projection, one or three unpaired nu_L (no Majorana term) allow KO-7 only. Escapes: other algebra or representation, even multiplicities, Dirac nu_R, boundary chirality.").
 source(l06_nuL, 'lemmas/06_vectorlike_odd_factorization.md', 'consequence-for-the-10---9-claim').
 depends(l06_nuL, l06_factorization).
 attempted_by(l06_nuL, astra6).
@@ -147,7 +147,7 @@ depends(l11_bounds, hyp(ccm_relation)).
 attempted_by(l11_bounds, claude_opus_5_5).
 checked_by(l11_bounds, claude_opus_5_5, by_hand).
 checked_by(l11_bounds, terra_6_1, by_hand).  % referee, 3 Nov 2026
-claim(l11_nogo, no_go, conditional, "Corollary 11.2", "The heavy-W limit with all fermion masses fixed (canonical 14.1) is impossible in the spectral-action family; M_W -> infinity forces m_max -> infinity.").
+claim(l11_nogo, no_go, conditional, "Corollary 11.2", "Under the CCM relation 8 M_W^2 = sum N_f m_f^2 (asymptotic action, matching scale), M_W -> infinity with all Dirac masses fixed is impossible: m_max >= M_W/sqrt(N_g). Escapes: other action or normalization, finite-cutoff action, other particle content, growing Dirac masses.").
 source(l11_nogo, 'lemmas/11_spectral_action_heavy_w.md', '').
 depends(l11_nogo, l11_bounds).
 attempted_by(l11_nogo, claude_opus_5_5).
@@ -188,7 +188,7 @@ source(l12_mixing, 'lemmas/12_boundary_yukawa_interval.md', 'hierarchies-from-lo
 depends(l12_mixing, l12_graded).
 attempted_by(l12_mixing, claude_opus_5_5).
 checked_by(l12_mixing, claude_opus_5_5, python("500 anarchic samples")).
-claim(l12_mixing_bound, proposition, proved, "Remark 12.10, bound", "For M_s = F X_s G_s with X_s invertible and nonzero trailing minors, |V_ij| <= 3 K_u K_d f_i/f_j for i < j, independent of the right-hand profiles; identical sectors give V = 1, so there is no universal lower bound.").
+claim(l12_mixing_bound, proposition, proved, "Proposition 12.11", "For M_s = F X_s G_s with X_s invertible and nonzero trailing minors, |V_ij| <= 3 K_u K_d f_i/f_j for i < j, independent of the right-hand profiles; identical sectors give V = 1, so there is no universal lower bound.").
 source(l12_mixing_bound, 'lemmas/12_boundary_yukawa_interval.md', 'hierarchies-from-localization').
 attempted_by(l12_mixing_bound, terra_6_1).  % in the referee report on lemma 12
 checked_by(l12_mixing_bound, claude_opus_5_5, python("numpy: 60000 inequalities on 20000 random complex 3x3 pairs, no violation; a numerical check of the bound, the proof is the referee's")).
@@ -223,7 +223,7 @@ depends(l08_reconcile, l06_factorization).
 attempted_by(l08_reconcile, astra6).
 checked_by(l08_reconcile, claude_opus_5_5, python("numpy; scratch check job08_check")).
 checked_by(l08_reconcile, terra_6_1, by_hand).
-claim(l08_nogo, no_go, proved, "No-go theorem 8", "Literal collapse of the massless chiral interval in the product leaves no light sector: |D_F| >= pi/(2l).").
+claim(l08_nogo, no_go, proved, "No-go theorem 8", "For the product D_0 x 1 + Gamma_0 x D_I with the massless chiral interval, |D_F| >= pi/(2l): literal collapse leaves no light sector below any fixed cutoff. Escapes: tuned bulk mass (Theorem 9.9); scaled boundary coupling (Theorem 12.7).").
 source(l08_nogo, 'lemmas/08_product_selects_ko.md', '').
 depends(l08_nogo, l05_limits).
 attempted_by(l08_nogo, astra6).
@@ -263,7 +263,7 @@ depends(l13_compression, l05_truncation).
 attempted_by(l13_compression, astra6).
 checked_by(l13_compression, claude_opus_5_5, by_hand).
 checked_by(l13_compression, terra_6_1, by_hand).
-claim(l13_not_covariant, no_go, proved, "No-go theorem 3", "Fixed compression is not gauge covariant: a gauge-trivial A_5 with trivial Wilson line changes the compressed spectrum.").
+claim(l13_not_covariant, no_go, proved, "No-go theorem 3", "Compression by the fixed lowest-pair projection is not gauge covariant: gauge-trivial A_5 = a cos(2 pi x/l), with Wilson line 1, gives |phi|^2 = m^2 + 4a^2/(9 pi^2). Escapes: transported frames (no radial mode); covariant spectral projection (lemma 14).").
 source(l13_not_covariant, 'lemmas/13_gauge_sector_truncation.md', '').
 depends(l13_not_covariant, l13_compression).
 attempted_by(l13_not_covariant, astra6).
@@ -348,7 +348,7 @@ depends(l14_tuned, l09_lightpair).
 attempted_by(l14_tuned, astra6).
 checked_by(l14_tuned, claude_opus_5_5, by_hand).
 checked_by(l14_tuned, terra_6_1, by_hand).
-claim(l14_nogo_collapse, no_go, proved, "No-go theorem 8", "Bounded light fermions give M_spec^2 <= 6 C^2 and cannot match the collapsing Neumann-Dirichlet tower pi/(2l).").
+claim(l14_nogo_collapse, no_go, proved, "No-go theorem 8", "Leading a_4 spectral action, no added bosonic terms, ||V_0(l)|| <= C: M_spec^2 <= 6 C^2, so bounded fermions cannot match the Neumann-Dirichlet mass pi/(2l) as l -> 0. Escapes: a fermion scale >= pi/(2 sqrt6 l); another action or order.").
 source(l14_nogo_collapse, 'lemmas/14_gauge_covariant_reduction.md', '').
 depends(l14_nogo_collapse, l14_sum_rule).
 depends(l14_nogo_collapse, l13_kk_mass).
@@ -412,7 +412,7 @@ source(l16_interval_algebra, 'lemmas/16_coarse_truncation.md', 'setting').
 attempted_by(l16_interval_algebra, claude_opus_5_5).
 checked_by(l16_interval_algebra, claude_opus_5_5, python("numpy quadrature: dimensions 4 and 8, the two displayed compressions")).
 checked_by(l16_interval_algebra, terra_6_1, by_hand).
-claim(l16_standard_nogo, no_go, proved, "Proposition 16.1", "With pointwise reality J a J^-1 = a*, the compressed data with inherited J satisfy order zero iff the generated algebra is commutative.").
+claim(l16_standard_nogo, no_go, proved, "Proposition 16.1", "With inherited pointwise reality J a J^-1 = a* and a J-invariant window, the compressed data satisfy order zero iff the generated algebra is commutative; a compatible finite factor changes nothing. Escapes: a separate opposite action (doubled or two-sheet parent), another real structure.").
 source(l16_standard_nogo, 'lemmas/16_coarse_truncation.md', 'the-standard-correspondence').
 attempted_by(l16_standard_nogo, claude_opus_5_5).
 checked_by(l16_standard_nogo, terra_6_1, by_hand).
@@ -867,7 +867,7 @@ source(l18_no_centralizer, 'lemmas/18_heavy_limit_near_cutoff.md', '').
 depends(l18_no_centralizer, l18_taylor).
 attempted_by(l18_no_centralizer, astra6).
 checked_by(l18_no_centralizer, terra_6_1, by_hand).
-claim(l18_radial, no_go, proved, "No-go theorem 9", "For f in the positive Laplace class and V_* != 0, without an added potential or constraint, no finite c > 0 is stationary along V = c V_*: the constant-background density decreases monotonically.").
+claim(l18_radial, no_go, proved, "No-go theorem 9", "For positive-Laplace f, V_* != 0, A = 0 and no added potential or constraint, U'(c) < 0: no finite c > 0 is stationary along V = c V_*. Escapes: compact support, sign-changing f, a fixed noncommuting mass, an added term.").
 source(l18_radial, 'lemmas/18_heavy_limit_near_cutoff.md', '').
 attempted_by(l18_radial, astra6).
 checked_by(l18_radial, claude_opus_5_5, by_hand).
@@ -903,7 +903,7 @@ claim(l16_ce_centre, counterexample, proved, "Counterexample in Corollary 16.8",
 source(l16_ce_centre, 'lemmas/16_coarse_truncation.md', 'two-sheets-the-form-of-the-classification').
 attempted_by(l16_ce_centre, terra_6_1).
 checked_by(l16_ce_centre, claude_opus_5_5, by_hand).
-claim(l16_grading_not_even, no_go, proved, "Example 16.9, grading", "An even parent has [P gamma P, P a P] = 0 for compressed functions, while Gamma_5 = 5 Q(x_5) anticommutes with Q(x_1); so the grading of the classification cannot come from the stated even parent.").
+claim(l16_grading_not_even, no_go, proved, "Example 16.9, grading", "With even retained observables, g = P gamma P, g^2 = 1 and Q(x_a) = Gamma_a/5 retained, g = Gamma_5 is impossible: g commutes with every compression. Escapes: added finite data, a graded prealgebra, restriction to the even algebra; changing the window alone is none.").
 source(l16_grading_not_even, 'lemmas/16_coarse_truncation.md', 'two-sheets-the-form-of-the-classification').
 attempted_by(l16_grading_not_even, terra_6_1).
 checked_by(l16_grading_not_even, claude_opus_5_5, by_hand).
@@ -994,7 +994,7 @@ depends(l22_transport, l22_parent).
 attempted_by(l22_transport, claude_opus_5_5).
 checked_by(l22_transport, claude_opus_5_5, python("the quadratic-term identity on two-point data")).
 checked_by(l22_transport, terra_6_1, by_hand).
-claim(l22_no_radial, no_go, proved, "No-go theorem 22.7", "One interval, fixed X, no bulk masses, even scalar inner fluctuations, moving spectral window: singular values fixed, so no radial Higgs mode; a fixed compression can change singular values at second order. Escapes: X as a wall field, odd connections, noncommuting bulk masses, two or more internal dimensions, quantum effective action, finite-only fluctuation.").
+claim(l22_no_radial, no_go, proved, "No-go theorem 22.7", "One interval, fixed X, no bulk masses, even scalar inner fluctuations, moving spectral window: singular values fixed, so no radial Higgs mode; a fixed compression can change singular values at second order. Escapes: X as a wall field, odd connections, noncommuting bulk masses, two or more internal dimensions, an additional composite degree of freedom, finite-only fluctuation. A quantum effective action on the same configuration space does not by itself add a radial coordinate.").
 source(l22_no_radial, 'lemmas/22_dirac_operator_as_boundary_condition.md', 'scalar-fluctuations').
 depends(l22_no_radial, l22_transport).
 attempted_by(l22_no_radial, claude_opus_5_5).
@@ -1056,11 +1056,11 @@ checked_by(l25_sum_rule, claude_opus_5_5, python("top-only family and neutral di
 checked_by(l25_sum_rule, terra_6_1, by_hand).
 addresses(t5b, l25_mass).  addresses(t5b, l25_sum_rule).  addresses(t13, l25_sum_rule).
 %% Lemma 24 (T0, T0b). Astra 6; referee: historical/reviews/2026-11-03_terra_check_24.md
-claim(l24_spectral, theorem, proved, "Theorem 24.1", "On CP^3 x I, spectral walls with finite gradings on the level-one kernel give an exact reduction to the two-gradings operator, with the modes orthogonal to the tangential kernel at or above Delta_K/r.").
+claim(l24_spectral, theorem, proved, "Theorem 24.1", "On CP^3 x I, spectral walls with finite gradings of type (2, 2) on the level-one kernel, -1 not in spec(Gamma_1 Gamma_0), give an exact reduction to the two-gradings operator, with the modes orthogonal to the tangential kernel at or above Delta_K/r. At fixed l the resolvent differs from that of the window operator by at most r/Delta_K (Theorem 24.5).").
 source(l24_spectral, 'lemmas/24_commutative_parent.md', '').
 attempted_by(l24_spectral, astra6).
 checked_by(l24_spectral, terra_6_1, by_hand).
-claim(l24_walls, proposition, proved, "Propositions 24.2, 24.3", "Local walls under an ellipticity condition preserve all scalar functions; spectral walls only constants at the wall; a local grading whose compression to the level-one window is a grading compresses to +-1.").
+claim(l24_walls, proposition, proved, "Propositions 24.2, 24.3", "Local walls under an ellipticity condition on the principal symbol preserve all scalar functions; spectral walls only those constant on CP^3 at the wall. On the unchanged level-one window of Example 16.9, a local multiplication grading whose compression is a grading compresses to +-1. Escapes: a different coupled window, additional fibres, spectral boundary conditions.").
 source(l24_walls, 'lemmas/24_commutative_parent.md', '').
 attempted_by(l24_walls, astra6).
 checked_by(l24_walls, claude_opus_5_5, python("trace of the auxiliary field")).
@@ -1070,7 +1070,7 @@ source(l24_two_stage, 'lemmas/24_commutative_parent.md', '').
 attempted_by(l24_two_stage, astra6).
 checked_by(l24_two_stage, claude_opus_5_5, python("conditional expectation of the Clifford generators")).
 checked_by(l24_two_stage, terra_6_1, by_hand).
-claim(l24_no_minimum, no_go, proved, "Theorem 24.9", "Flat massless one-loop potential, frequency-one fermions, the stated gauge towers, no wall terms: theta = pi/2 is the unique global minimum; strictly decreasing for n_f >= 54/5; for smaller n_f exactly one interior stationary point, a strict maximum. Escapes: frequency-two fermions, warping or other form factors, bulk-mass sectors, wall potentials and wall terms.").
+claim(l24_no_minimum, no_go, proved, "Theorem 24.9", "Flat massless one-loop potential on one interval, frequency-one fermions, the stated gauge towers with the prescribed connector wall condition, no fermion connector, no wall terms: theta = pi/2 is the unique global minimum; strictly decreasing for n_f >= 54/5; for smaller n_f exactly one interior stationary point, a strict maximum. Escapes: frequency-two fermions, warping or other form factors, bulk-mass sectors, wall potentials and wall terms.").
 source(l24_no_minimum, 'lemmas/24_commutative_parent.md', '').
 attempted_by(l24_no_minimum, astra6).
 checked_by(l24_no_minimum, claude_opus_5_5, python("monotonicity of H and e on grids")).
@@ -1121,7 +1121,7 @@ attempted_by(l41_unimod, claude_fable_5_1).
 checked_by(l41_unimod, claude_fable_5_1, python("the six traces of the first version, not kept")).
 checked_by(l41_unimod, claude_opus_5_5, by_hand).  % found the first version used (i, 0, 0) outside B and counted 26 states for 20; recomputed the traces and the charges
 addresses(t17, l41_forms).  addresses(t17, l41_orient).  addresses(t17, l41_unimod).
-claim(l42_no_higgs_in_window, proposition, proved, "Proposition 42.1", "With one copy of the 4 of Sp(2) in each degree of the end grading, the off-diagonal part of the window operator is lambda I_4 (Proposition 28.19, Schur), G-invariant, so it transforms trivially under the isotropy group of any marked point and carries no Higgs representation.").
+claim(l42_no_higgs_in_window, proposition, proved, "Proposition 42.1", "With one copy of the 4 of Sp(2) in each degree of the end grading, the off-diagonal part of the window operator is lambda I_4 (Proposition 28.19, Schur), G-invariant, so it transforms trivially under the isotropy group of any marked point and carries no Higgs representation. Escape: Hom(W, V) = 1 + 5 + 10 contains T_p S^4 = (2,2) twice, so a G-breaking off-diagonal block at p carries it.").
 source(l42_no_higgs_in_window, 'lemmas/42_higgs_as_connector_moduli.md', 'statements').
 attempted_by(l42_no_higgs_in_window, claude_fable_5_1).
 checked_by(l42_no_higgs_in_window, claude_fable_5_1, by_hand).
@@ -1358,7 +1358,7 @@ source(l53_conic_window, 'lemmas/53_flag_conic_and_monopole_window.md', 'the-mon
 attempted_by(l53_conic_window, gpt_6_2_astra_max).
 checked_by(l53_conic_window, terra_6_1, by_hand).
 addresses(t15, l53_conic_window).  addresses(t18, l53_conic_window).
-claim(l23_potential, no_go, proved, "Proposition 23.8", "Flat massless family, this gauge content, fermions of frequency 1, one loop: theta = pi/2 is the unique global minimum for n_f > 0, and V is strictly decreasing for n_f >= 10.8; for smaller n_f, the early grid check is superseded by the proof of Theorem 24.9. Escapes: general bulk masses with a completion, warping, wall scalar with a potential, wall terms, fermions of frequency 2.").
+claim(l23_potential, no_go, proved, "Proposition 23.8", "Flat massless family on one interval, no bulk masses, this gauge content and condition at the connector wall, fermions of frequency 1, one loop: theta = pi/2 is the unique global minimum for n_f > 0, and V is strictly decreasing for n_f >= 10.8; the range 0 < n_f < 54/5 is Theorem 24.9. For c_U = -c_Q the absence of interior minima is a numerical scan; for c_Q + c_U != 0 the potential has angle-dependent divergences. Escapes: general bulk masses with a completion, warping, wall scalar with a potential, wall terms, fermions of frequency 2.").
 source(l23_potential, 'lemmas/23_two_gradings_interval.md', 'the-one-loop-potential-in-the-same-family').
 attempted_by(l23_potential, claude_opus_5_5).
 attempted_by(l23_potential, terra_6_1).
@@ -1453,7 +1453,7 @@ contradiction(9, "canonical 8 vs research_state 6.12", "no parity restriction on
 contradiction(10, "canonical 2.2 and 3", "alpha used for two quantities; staircase b/a = 0.02 versus 0.01", "the hypercharge phase is now varphi; the two staircases are separate figures, each stating its own radii, and no result depends on the value", resolved).
 
 %% ---------------------------------------------------------------- lemma 26
-claim(l26_classification, theorem, proved, "Theorem 26.2", "Flat family with pure channels of frequency 1 and 2 at one loop, no wall terms, n_1, n_2 >= 0. With n_c = 2.8855: for n_1 = 0, theta = pi/4 is the unique global minimum iff n_2 >= n_c; for 27/10 < n_2 < n_c two symmetric minima; for n_2 <= 27/10 the two endpoints have equal minimum value, with their quadratic term vanishing at equality. For n_1 > 0 and n_2 >= n_c, with n_* = (4/3)(4 n_2 - 54/5): one interior minimum in (pi/4, pi/2) iff n_1 < n_*, otherwise theta = pi/2. The range n_1 > 0, n_2 < n_c is not classified. Escapes: other towers, wall terms, warping, bulk-mass sectors.").
+claim(l26_classification, theorem, proved, "Theorem 26.2", "Flat family with pure channels of frequency 1 and 2 at one loop, no wall terms, n_1, n_2 >= 0. With n_c = 2.8855: for n_1 = 0, theta = pi/4 is the unique global minimum iff n_2 >= n_c; for 27/10 < n_2 < n_c two symmetric minima; for n_2 <= 27/10 the two endpoints have equal minimum value, with their quadratic term vanishing at equality. For n_1 > 0 and n_2 >= n_c, with n_* = (4/3)(4 n_2 - 54/5): one interior minimum in (pi/4, pi/2) iff n_1 < n_*, otherwise theta = pi/2. The range n_1 > 0, n_2 < n_c is classified in gh11_flat_folds. Escapes: other towers, wall terms, warping, bulk-mass sectors.").
 source(l26_classification, 'lemmas/26_interior_vacuum_matching_scale.md', 'the-classification').
 depends(l26_classification, l24_no_minimum).
 attempted_by(l26_classification, claude_opus_5_5).
@@ -1907,6 +1907,11 @@ checked_by(gh26_fixed_band_dispersion, gpt_6_2_astra, by_hand).
 checked_by(gh26_fixed_band_dispersion, codex_gpt_6, python("Symbolic band coefficient, slope-subtracted coefficient and scaling exponents. Fixed-band integration of the finite sum in both kernels.")).
 addresses(t14, gh26_fixed_band_dispersion).
 
+claim(gh26_strict_wall_atlas, no_go, proved, "Issue 26, strict-wall gap check", "The atlas panel m_f = M_W = h = 0.300 GeV has l m_f = pi/2 on the strict wall, so the window has zero gap; with the canonical content the matching-scale mass sum gives 21 h^2 = 1.89 against 8 M_W^2 = 0.72 GeV^2. Escapes: another panel, other content. Calculation: results/issues/26.md:150-154 at 13a635ee.").
+source(gh26_strict_wall_atlas, 'results/issues/26.md', '').
+attempted_by(gh26_strict_wall_atlas, codex_gpt_6).
+checked_by(gh26_strict_wall_atlas, gpt_6_2_astra, by_hand).
+
 claim(gh27_semileptonic_rate, proposition, conditional, "Proposition 27.1", "The normalized interval weak vertex factors into its cosine-pair overlap and V_ud. Tree charged-pole exchange at finite momentum matches the allowed continuum rate in hadronic units to the squared leptonic contact G_F H_N^2, squared relative semileptonic overlap, squared flavour coefficient, allowed nucleon spin factor and dimensionless phase-space integral.").
 source(gh27_semileptonic_rate, 'results/issues/27.md', 'normalized-semileptonic-amplitude').
 hypothesis(gh27_beta_inputs, "Strict finite Dirac interval window, flavour-blind charged profiles and the prescribed matched quadratic pole sector with a positive leptonic contact. Matched QCD+QED rest masses and pure-QCD current form factors at prescribed renormalized inputs. Massless antineutrino, one tree weak insertion, leading nucleon recoil, form-factor and charged-propagator orders for the rate, and the stated point-charge Coulomb prescription.").
@@ -2351,6 +2356,9 @@ checked_by(gh16_matrix_radius, codex_gpt_6, by_hand).
 checked_by(gh16_matrix_radius, terra_6_1, by_hand).
 addresses(t14, gh16_matrix_radius).
 
+claim(gh16_bmn_radius, proposition, reported, "Issue 16, A.3", "Minimizing the BMN transverse potential gives zero energy at every circle radius, at the fuzzy spheres (m/h) X_pi, so it puts no force on the radius; the scale-free tied-angle action fixes at most l m. Escape: a radion term. Calculation: results/issues/16.md:58-70 at 13a635ee.").
+source(gh16_bmn_radius, 'results/issues/16.md', '').
+
 claim(gh16_superspin_bound, corollary, proved, "Issue 16", "All polarizations in a positive SU(2) BFSS supermultiplet with second superspin coordinate greater than nine inherit the lower mass bound, by the highest weight in the 84 tensor product.").
 source(gh16_superspin_bound, 'results/issues/16.md', '').
 attempted_by(gh16_superspin_bound, gpt_6_2_astra_max).
@@ -2544,7 +2552,7 @@ attempted_by(gh1_helix_geometry, gpt_6_2_astra_max).
 checked_by(gh1_helix_geometry, gpt_6_1_terra, by_hand).
 addresses(t18, gh1_helix_geometry).
 
-claim(gh1_helix_scalar, theorem, proved, "Issue 1, helical scalar spectrum with matched radii", "At isotropic projected weak matching B/P tends to 2/3 and L/(kP) to sqrt(5/54). In diameter units every scalar eigenvalue tends to that of an explicit operator on the projective plane times a circle and a Neumann interval. The null energy condition requires liminf of minus the external curvature parameter at least 1/10 in vortex units. At fixed circle radius the entire helical three-factor instead has bounded physical diameter.").
+claim(gh1_helix_scalar, theorem, proved, "Issue 1, helical scalar spectrum with matched radii", "At isotropic projected weak matching B/P tends to 2/3 and L/(kP) to sqrt(5/54). In diameter units every scalar eigenvalue tends to that of an explicit operator on the projective plane times a circle and a Neumann interval. The null energy condition requires liminf of minus the external curvature parameter at least 3/20 in vortex units, by Proposition 59.4. At fixed circle radius the entire helical three-factor instead has bounded physical diameter.").
 source(gh1_helix_scalar, 'results/57_helical_weak_sphere.md', '').
 depends(gh1_helix_scalar, gh1_helix_geometry).
 attempted_by(gh1_helix_scalar, gpt_6_2_astra_max).

@@ -2,7 +2,7 @@
 
 *Lemma 39. Written as file 03 of the eleven-dimensional line (branch 11D, by another Claude session) and moved here on 4 November 2026 with its text unchanged; its proposals keep their labels, and the plan and the unfinished files of that line are in [historical/11D/](../historical/11D/README.md). Internal references to "file 0n" of that line mean the lemma with the same content: 01 is lemma 31, 02 is 32, 03 is 39, 04 is 33, 05 is 34, 06 is in historical/11D, 07 is 40, 08 is 35, 09 is 36, 10 is 37, 11 is 38.*
 
-Part of the 11D line of research ([README](../historical/11D/README.md)). Propositions 3.2 and 3.5 and Corollary 3.9 are proved here, with further proofs by Terra 6.1 at the end, and Proposition 3.8 is a negative result in a stated scope; the numbered proposals are conjectures to test. Attempted by Claude (Anthropic), 3 Nov 2026. Checks: [checks_11d.py](../historical/11D/checks_11d.py), sections B, E and G, Python with exact fractions.
+Part of the 11D line of research ([README](../historical/11D/README.md)). Propositions 3.2 and 3.5 and Corollary 3.9 are proved here, with further proofs by Terra 6.1 at the end, and Proposition 3.8 is a negative result in a stated scope; the numbered proposals are conjectures to test. Attempted by Claude Opus 5.5 (Anthropic), 3 Nov 2026. Checks: [checks_11d.py](../historical/11D/checks_11d.py), sections B, E and G, Python with exact fractions.
 
 ## Setting
 

@@ -2,7 +2,7 @@
 
 *Lemma 36. Written as file 09 of the eleven-dimensional line (branch 11D, by another Claude session) and moved here on 4 November 2026 with its text unchanged; its proposals keep their labels, and the plan and the unfinished files of that line are in [historical/11D/](../historical/11D/README.md). Internal references to "file 0n" of that line mean the lemma with the same content: 01 is lemma 31, 02 is 32, 03 is 39, 04 is 33, 05 is 34, 06 is in historical/11D, 07 is 40, 08 is 35, 09 is 36, 10 is 37, 11 is 38.*
 
-Part of the 11D line of research ([README](../historical/11D/README.md), [PLAN](../historical/11D/PLAN.md), task C). Attempted by Claude (Anthropic), 4 Nov 2026, after the steer of the same day (the coincident-brane route is overused; the type I' dilaton and the colour-flavour idea are worth pursuing; compare with the SO(32) of the EPJC paper). Proposition 9.1 is proved from the recalled type I' slope rule; Proposition 9.2 is proved from representation theory and the recalled orientifold projections; Proposition 9.3 is proved (linear algebra and Connes's sign table); the comparison of section 1 is with the LaTeX source of the paper; the rest are proposals. Further proofs by Terra 6.1 are at the end.
+Part of the 11D line of research ([README](../historical/11D/README.md), [PLAN](../historical/11D/PLAN.md), task C). Attempted by Claude Opus 5.5 (Anthropic), 4 Nov 2026, after the steer of the same day (the coincident-brane route is overused; the type I' dilaton and the colour-flavour idea are worth pursuing; compare with the SO(32) of the EPJC paper). Proposition 9.1 is proved from the recalled type I' slope rule; Proposition 9.2 is proved from representation theory and the recalled orientifold projections; Proposition 9.3 is proved (linear algebra and Connes's sign table); the comparison of section 1 is with the LaTeX source of the paper; the rest are proposals. Further proofs by Terra 6.1 are at the end.
 
 ## 1. The SO(32) of A. Rivero, Eur. Phys. J. C 84 (2024) 1058 (arXiv:2407.05397)
 
@@ -48,7 +48,7 @@ That paper uses the adjoint of SO(32) to classify the scalars of a supersymmetri
 
 ## 4. Proposition 9.3 (the real structure decides between the two diquark counts)
 
-*Scope.* The sign constraint excludes a nonzero antisymmetric block in the three KO labels and permits all of S^2 V (for eps eps' = +1 the block B ranges over exactly S^2 V, with the diagonal block free); the algebra, grading and order conditions of a triple then select a subspace. Blocks between distinct multiplets remain related to their transposes.
+*Scope.* The sign constraint excludes a nonzero antisymmetric block in the three KO labels and permits all of S^2 V (for eps eps' = +1 the block B ranges over exactly S^2 V, with the diagonal block free); the algebra, grading and order conditions of a triple then select a subspace. Blocks between distinct multiplets remain related to their transposes. That B ranges over exactly S^2 V for eps eps' = +1 was shown by Claude Sonnet 5.5.
 
 **Setting.** E = V ⊕ Vbar with V as in Proposition 9.2, an antiunitary J on E that maps V onto Vbar and Vbar onto V (as particles and antiparticles are exchanged), J² = ε, and a Hermitian X on E with JX = ε' XJ, the condition that inner fluctuations obey in a KO-dimension with signs (ε, ε'). Let B be the block of X from Vbar to V, an element of V ⊗ V.
 

@@ -1,6 +1,6 @@
 # The finite Dirac operator as a boundary condition on an interval
 
-For STRATEGY T0, T0b, T10 and T13, following [lemma 12](12_boundary_yukawa_interval.md) and [lemma 20](20_connecting_operator.md). Proved by Claude Opus 5.5, with the identities checked in Python (section "Numerical check").
+For STRATEGY T0, T0b, T10 and T13, following [lemma 12](12_boundary_yukawa_interval.md) and [lemma 20](20_connecting_operator.md). Proved by Claude Opus 5.5, with the identities checked in Python (section "Numerical check"). The discontinuity example after Theorem 22.4, the gauge equivalence of every scalar connection to the original parent in Theorem 22.5 and the endpoint-preserving proof of No-go theorem 22.7 are by Terra 6.1.
 
 **Outcome.** Let (H_F, D_F, J_F, Gamma_F) be finite data of signs (+, +, -), and let l ||D_F|| < pi/2. Then D_F, with J_F and Gamma_F, is exactly the lowest spectral window of the pure derivative on an interval of length l, with no bulk mass and no Yukawa term, on the domain fixed by the boundary coupling tan(l D_F). So all the eigenvalues of D_F, Yukawa and Majorana blocks alike, are quantized internal momenta k with tan(k l) equal to a singular value of the coupling. The input is the finite triple: the content is that a consistent parent exists, with these properties:
 

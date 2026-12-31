@@ -84,7 +84,7 @@ checked_by(d11_z6, claude, python("historical/11D/checks_11d.py section B")).
 checked_by(d11_z6, terra_6_1, by_hand).
 checked_by(d11_z6, sonnet_5_5, by_hand).
 
-claim(d11_flux_nogo, no_go, proved, "Proposition 2.5", "Ten-dimensional Weyl fermions on CP^2 x CP^1 with one abelian line bundle per Standard Model field and the canonical formal spin^c shift: no generation for fluxes along Y and B - L. Equal u^c and d^c images and unsigned linearity of 2j + 1 require a common ten-dimensional chirality.").
+claim(d11_flux_nogo, no_go, proved, "Proposition 2.5", "Ten-dimensional Weyl fermions on M^4 x CP^2 x CP^1, one abelian line bundle per Standard Model field, canonical formal spin^c shift, Dolbeault index as chiral content: no generation, with or without nu^c, for any flux quanta along Y and B - L, since c_L = -3 c_Q while both doublets need |P^(2)| = 2. Holds for independent ten-dimensional chiralities; equal u^c and d^c images and unsigned linearity of 2j + 1 require a common one. Escapes: nonabelian bundles, several ten-dimensional fields per field, a fourth independent charge, orbifolds, walls, brane states.").
 source(d11_flux_nogo, 'lemmas/32_witten_spaces_hypercharge_quotient.md', 'proposition-25-no-generation-from-fluxes-along-hypercharge-and-b---l').
 attempted_by(d11_flux_nogo, claude).
 checked_by(d11_flux_nogo, claude, python("historical/11D/checks_11d.py section D: required bidegrees, span test, search over a third charge in [-3,3]^6")).
@@ -99,7 +99,7 @@ checked_by(d11_flux_third_bounded, terra_6_1, by_hand).
 checked_by(d11_flux_third_bounded, sonnet_5_5, by_hand).
 
 claim(d11_flux_third_general, no_go, proved, "Third-charge extension", "In the one-line-bundle setting of Proposition 2.5, adding any real third charge z to Y and B - L, with independent source chiralities, gives no generation: the vectors y, b, p, w have rank 4 for every sign pattern, so no three-dimensional span of charges carries both pairing components. A changed common twist is the case z = F and is covered. Open: fourth charges and nonabelian bundles; the solution of Proposition 2.6 lies outside span(Y, B - L, z).").
-source(d11_flux_third_general, 'historical/reviews/2026-11-04_terra_check_11d.md', 'proposition-25-adding-a-third-charge').
+source(d11_flux_third_general, 'lemmas/32_witten_spaces_hypercharge_quotient.md', '').
 attempted_by(d11_flux_third_general, terra_6_1).
 checked_by(d11_flux_third_general, terra_6_1, by_hand).
 checked_by(d11_flux_third_general, sonnet_5_5, python("rank of [y, b, p, w] over all sign patterns, exact fractions; not kept")).
@@ -153,7 +153,7 @@ depends(d11_two_completions, d11_ads5).
 depends(d11_two_completions, d11_betti_y).
 attempted_by(d11_two_completions, claude).
 
-claim(d11_colour84, no_go, proved, "Proposition 3.8", "For every homomorphism SU(3) -> SO(9), Lambda^3 R^9 (and Lambda^6 R^9) is not the colour content of either family of 84 of lemma 21: real nine-dimensional representations give only singlets, a 6bar, or 10 + 27.").
+claim(d11_colour84, no_go, proved, "Proposition 3.8", "For every homomorphism SU(3) -> SO(9) (a linear colour action on the nine transverse directions), Lambda^3 R^9 and Lambda^6 R^9 are not the colour content of either family of 84 of lemma 21: real nine-dimensional representations give only singlets, a 6bar, or 10 + 27. Escapes: colour acting on the internal space, a nonlinear or brane realization, a map without colour equivariance.").
 source(d11_colour84, 'lemmas/39_branes_hypercharge_and_the_84.md', 'proposition-38-no-colour-equivariant-identification-of-the-84-with-the-three-form').
 depends(d11_colour84, l21_counts).
 attempted_by(d11_colour84, claude).
@@ -161,7 +161,7 @@ checked_by(d11_colour84, claude, python("historical/11D/checks_11d.py section E:
 checked_by(d11_colour84, terra_6_1, by_hand).
 checked_by(d11_colour84, sonnet_5_5, by_hand).
 
-claim(d11_kk_triality, corollary, proved, "Corollary 3.9", "Under the quotient realization, on a background invariant under the displayed action, no tensor Kaluza-Klein mode of C_3 or of the metric on Y_{3,2} is a colour triplet (the same colour centre acts trivially on ordinary spinors), so the coloured states of either family of 84 are not modes of C_3 on Y_{3,2}.").
+claim(d11_kk_triality, corollary, proved, "Corollary 3.9", "Under the quotient realization, on a background invariant under the displayed action, no tensor Kaluza-Klein mode of C_3 or of the metric on Y_{3,2} is a colour triplet (the same colour centre acts trivially on ordinary spinors), so the coloured states of either family of 84 are not modes of C_3 on Y_{3,2}. Escapes: wrapped M2 and M5 states, spinors twisted by an independent gauge bundle, other internal spaces.").
 source(d11_kk_triality, 'lemmas/39_branes_hypercharge_and_the_84.md', 'corollary-39-the-coloured-states-of-the-84-are-not-kaluza-klein-modes-of-c_3-on-y_32').
 depends(d11_kk_triality, d11_z6).
 depends(d11_kk_triality, d11_colour84).
@@ -179,7 +179,7 @@ checked_by(d11_blocks, claude, by_hand).
 checked_by(d11_blocks, terra_6_1, by_hand).
 checked_by(d11_blocks, sonnet_5_5, by_hand).
 
-claim(d11_colour_families, no_go, proved, "Propositions 4.2(a), 4.3", "The colour contents of F1 and F2 differ, so no colour-commuting unitary exchanges them; for every SU(3) -> SU(9), Lambda^3 C^9 is neither family. Lambda^3 C^9 contains only 1, 3 and 3bar exactly when C^9 is 9 (1), 3 + 6 (1) or 3bar + 6 (1); the last two give 15 (3) + 6 (3bar) + 21 (1) or its conjugate.").
+claim(d11_colour_families, no_go, proved, "Propositions 4.2(a), 4.3", "The colour contents of F1 and F2 differ, so no colour-commuting unitary exchanges them; for every SU(3) -> SU(9), Lambda^3 C^9 is neither family. It contains only 1, 3 and 3bar exactly when C^9 is 9 (1), 3 + 6 (1) or 3bar + 6 (1); the last two give 15 (3) + 6 (3bar) + 21 (1) or its conjugate. Scope: linear colour on the full exterior cube. Escapes: other dimensions, non-equivariant identifications, nonlinear or brane constructions, maps that do not preserve the colour action.").
 source(d11_colour_families, 'lemmas/33_two_families_e8_placement.md', '2-colour-obstructions').
 depends(d11_colour_families, d11_colour84).
 attempted_by(d11_colour_families, claude).
@@ -202,7 +202,7 @@ checked_by(d11_yukawa_brackets, claude, by_hand).
 checked_by(d11_yukawa_brackets, terra_6_1, by_hand).
 checked_by(d11_yukawa_brackets, sonnet_5_5, by_hand).
 
-claim(d11_m2m5_is_j, no_go, proved, "Proposition 4.6", "In the specified aligned three-family embedding, a complex e8 automorphism preserving or inverting the family grading cannot exchange the top and neutrino blocks. The complex-linear Chevalley involution preserves both families; an antiunitary J requires an additional conjugation, and its identification with physical M2/M5 duality is a proposal.").
+claim(d11_m2m5_is_j, no_go, proved, "Proposition 4.6", "In the specified aligned three-family embedding, a complex e8 automorphism preserving or inverting the family grading cannot exchange the top and neutrino blocks. The complex-linear Chevalley involution preserves both families; an antiunitary J requires an additional conjugation, and its identification with physical M2/M5 duality is a proposal. Escapes: automorphisms that neither preserve nor invert the family grading (d11_transposition, with four families), other embeddings or state spaces, dualities not given by such an automorphism.").
 source(d11_m2m5_is_j, 'lemmas/33_two_families_e8_placement.md', '6-the-chevalley-involution-and-the-real-structure-j').
 depends(d11_m2m5_is_j, d11_e8_grading).
 attempted_by(d11_m2m5_is_j, claude).
@@ -226,7 +226,7 @@ checked_by(d11_discrete_z3, terra_6_1, by_hand).
 checked_by(d11_discrete_z3, sonnet_5_5, by_hand).
 
 %% ---------------------------------------------------------------- 05: the colour-family exchange
-claim(d11_no_isometry, no_go, proved, "Proposition 5.1", "As configurations of E8 roots in the specified aligned three-family embedding, the two families of 84 have equal pair counts but are not isometric, so no element of W(E8) maps F1 onto F2 and no isometry of H_F maps the top block onto the neutrino block.").
+claim(d11_no_isometry, no_go, proved, "Proposition 5.1", "As configurations of E8 roots in the specified aligned three-family embedding, the two families of 84 have equal pair counts but are not isometric, so no element of W(E8) maps F1 onto F2 and no isometry of H_F maps the top block onto the neutrino block. Scope: one root per state, Euclidean isometries. Escapes: maps not linear on the roots, realizations of H_F in a larger group, a fourth family (d11_transposition), states spread over several roots.").
 source(d11_no_isometry, 'lemmas/34_colour_family_exchange.md', 'proposition-51-the-two-families-of-84-are-not-isometric').
 depends(d11_no_isometry, d11_blocks).
 depends(d11_no_isometry, l21_counts).
@@ -257,7 +257,7 @@ depends(d11_two_heavy, d11_transposition).
 depends(d11_two_heavy, d11_no_isometry).
 attempted_by(d11_two_heavy, claude).
 
-claim(d11_misaligned, no_go, proved, "Proposition 5.4", "For none of the 192 assignments of the four types to three of the four family slots, aligned or misaligned, is there an isometry of R^8 mapping S - T onto S - N. The original universal neighbour counts are false for some misaligned assignments; the referee gives corrected formulas.").
+claim(d11_misaligned, no_go, proved, "Proposition 5.4", "For none of the 192 assignments of the four types to three of the four family slots, aligned or misaligned, is there an isometry of R^8 mapping S - T onto S - N: S - N has degrees in {13, 17, 19, 20}, and each neutrino root of S - T has 16 or 22. Scope: one root slot per species, whole colour multiplets, Euclidean isometries. Escapes: zero modes of a nonsplit SU(4) bundle, maps without an isometric action on the roots.").
 source(d11_misaligned, 'lemmas/34_colour_family_exchange.md', 'proposition-54-no-three-slot-assignment-admits-the-exchange').
 depends(d11_misaligned, d11_no_isometry).
 attempted_by(d11_misaligned, claude).
@@ -308,6 +308,10 @@ attempted_by(d11_far_wall, claude).
 checked_by(d11_far_wall, claude, by_hand).
 checked_by(d11_far_wall, terra_6_1, by_hand).
 checked_by(d11_far_wall, sonnet_5_5, by_hand).
+
+claim(d11_far_wall_d0, proposition, reported, "Lemma 37, the far-wall electroweak group", "In the classical chamber 15 + 1 with the top's brane on the far wall, D0-state W bosons obey M_W R_h = (R_h^2 - 7/4)/2 and grow heavier with l; a neutral Z cannot be of this kind. Escapes: other chambers, W as a Wilson-line string, top's brane in the bulk.").
+source(d11_far_wall_d0, 'lemmas/37_dilaton_and_second_scale.md', '').
+attempted_by(d11_far_wall_d0, claude_opus_5_5).
 
 claim(d11_torus_flux, proposition, conditional, "Proposition 7.3", "A doubled flux torus has KO-6 signs, a 2p-dimensional kernel and a generated M_p(C) corner. The displayed action is nonunital on the doubled space; adding a scalar summand yields a unital order-zero finite datum.").
 source(d11_torus_flux, 'lemmas/40_dualities_9_11.md', '5-proposition-73-a-torus-with-flux-doubled-has-the-colour-form').
@@ -399,7 +403,7 @@ checked_by(d11_so32_algebra, claude, by_hand).
 checked_by(d11_so32_algebra, terra_6_1, by_hand).
 checked_by(d11_so32_algebra, sonnet_5_5, by_hand).
 
-claim(d11_real_structure_diquarks, no_go, proved, "Proposition 9.3", "For an antiunitary J exchanging V and Vbar and a Hermitian J-compatible X, the particle-antiparticle block obeys B = eps eps' B^T. For KO labels 9, 10, 11 the sign is +1, excluding nonzero antisymmetric blocks within one multiplet. The signs permit all of S^2 V; the algebra, grading and order conditions of a triple select a subspace, and interval scalar modes are treated in 11D/11.").
+claim(d11_real_structure_diquarks, no_go, proved, "Proposition 9.3", "For an antiunitary J exchanging V and Vbar and a Hermitian J-compatible X, the particle-antiparticle block obeys B = eps eps' B^T. For KO labels 9, 10, 11 the sign is +1, excluding nonzero antisymmetric blocks within one multiplet; the algebra, grading and order conditions select a subspace of S^2 V. Escapes: connection components along a circle or interval (lemma 38), blocks between two distinct multiplets, derivative couplings, other real structures or signs.").
 source(d11_real_structure_diquarks, 'lemmas/36_dilaton_spectral_and_so32.md', '4-proposition-93-the-real-structure-decides-between-the-two-diquark-counts').
 depends(d11_real_structure_diquarks, d11_diquark_strings).
 depends(d11_real_structure_diquarks, l06_factorization).
@@ -410,7 +414,7 @@ checked_by(d11_real_structure_diquarks, claude, by_hand).
 checked_by(d11_real_structure_diquarks, terra_6_1, by_hand).
 checked_by(d11_real_structure_diquarks, sonnet_5_5, by_hand).
 
-claim(d11_dp_walls, conjecture, conjectural, "Section 5, item 1", "The E-type wall and local del Pezzo correspondence is conditional on the recalled dualities. The usual E_1 and tilde E_1 engineering assignments distinguish P1 x P1 from dP_1; dP_2 has the expected A1 root.").
+claim(d11_dp_walls, conjecture, conjectural, "Section 5, item 1", "The E-type wall and local del Pezzo correspondence is conditional on the recalled dualities. On dP_1 every class orthogonal to K has square -8a^2, so there is no root, while R_1 - R_2 on P^1 x P^1 has square -2; the empty E_1 wall is assigned to P^1 x P^1, and dP_1 gives tilde E_1. dP_2 has the expected A_1 root.").
 source(d11_dp_walls, 'lemmas/36_dilaton_spectral_and_so32.md', '5-two-more-dualities-between-9-and-11-recalled-proposals').
 depends(d11_dp_walls, d11_e_walls).
 attempted_by(d11_dp_walls, claude).
@@ -443,7 +447,7 @@ depends(d11_spin9_colour, d11_colour84).
 attempted_by(d11_spin9_colour, claude_opus_5_5).
 checked_by(d11_spin9_colour, claude_opus_5_5, by_hand).
 checked_by(d11_spin9_colour, sonnet_5_5, by_hand).
-claim(d11_44_sets, proposition, proved, "Reading 3b (b), strengthening", "No isometry of R^8 maps the 44 roots of (fourth family + top block) onto those of (fourth family + neutrino block): up to family permutations the degree multisets are {10^16, 12^12, 13^16} and {10^24, 13^16, 16^4}.").
+claim(d11_44_sets, proposition, proved, "Reading 3b (b), strengthening", "No isometry of R^8 maps the 44 roots of (fourth family + top block) onto those of (fourth family + neutrino block): up to family permutations the degree multisets are {10^16, 12^12, 13^16} and {10^24, 13^16, 16^4}. Scope: one root per state, four family slots, Euclidean isometries. Escapes: maps not linear on the roots, larger groups, states spread over several roots, as zero modes of an SU(4) bundle.").
 source(d11_44_sets, 'lemmas/34_colour_family_exchange.md', 'readings-proposals').
 depends(d11_44_sets, d11_no_isometry).
 attempted_by(d11_44_sets, sonnet_5_5).
@@ -476,14 +480,14 @@ checked_by(d11_angle_map, claude_opus_5_5, by_hand).
 checked_by(d11_angle_map, sonnet_5_5, by_hand).
 checked_by(d11_angle_map, terra_6_1, by_hand).  % 5 Nov 2026: sources reread; the qualification of exactly-when added
 addresses(t14, d11_angle_map).
-claim(d11_romans, proposition, proved, "Proposition 10.4", "On a segment with N != 8, proper length is linear in the inverse coupling, so the classical 15 + 1 profile has no region both strongly coupled and resolved at the formal local scale g^(1/3) l_s; no eleven-dimensional lift is established for the massive background.").
+claim(d11_romans, proposition, proved, "Proposition 10.4", "On a segment with N != 8, proper length is linear in the inverse coupling, so the classical 15 + 1 profile has no region both strongly coupled and resolved at the formal local scale g^(1/3) l_s; no eleven-dimensional lift is established for the massive background. Scope: the classical profile, uncontrolled where g is of order one. Escapes: other chambers (8 + 8 removes the Romans mass), a controlled description at strong coupling.").
 source(d11_romans, 'lemmas/37_dilaton_and_second_scale.md', '').
 attempted_by(d11_romans, claude_opus_5_5).
 checked_by(d11_romans, claude_opus_5_5, by_hand).
 checked_by(d11_romans, sonnet_5_5, by_hand).
 checked_by(d11_romans, terra_6_1, by_hand).  % 5 Nov 2026: coefficient and bound confirmed; orientation, N = 8 and the formal eleven-dimensional scale amended
 addresses(t14, d11_romans).
-claim(d11_gradient, proposition, proved, "Propositions 10.5, 10.6", "In scope (a regular joint expansion in theta and alpha'/l^2): the relative profile variation is at most 16 pi/B = 6/R^2 + O(R^-4) at large R. A stationary joint branch requires a_0 = 0. If V(0,l) vanishes for every l, it also requires b = 0. With only a_0 = a_1 = 0, G_0 = -theta^2, G_1 = 0, G_2 = c > 0 gives a strict joint minimum at l^6 = 4c (alpha')^2/m^2; 8 pi^2 a_0 = (3 zeta(5)/16)(4 n_D' - 3 (n_i - (15/16) n_h) - n_s - 5 n_g), with n_i = 16, n_h = 9 for sp(2) + su(4).").
+claim(d11_gradient, proposition, proved, "Propositions 10.5, 10.6", "In scope (a regular joint expansion in theta and alpha'/l^2 around the flat family): the relative profile variation is at most 16 pi/B = 6/R^2 + O(R^-4) at large R. A stationary joint branch requires a_0 = 0. If V(0,l) vanishes for every l, it also requires b = 0. With only a_0 = a_1 = 0, G_0 = -theta^2, G_1 = 0, G_2 = c > 0 gives a strict joint minimum at l^6 = 4c (alpha')^2/m^2; 8 pi^2 a_0 = (3 zeta(5)/16)(4 n_D' - 3 (n_i - (15/16) n_h) - n_s - 5 n_g), with n_i = 16, n_h = 9 for sp(2) + su(4). Escapes: a dilaton potential (string tree level, tadpoles, no supersymmetry), another relation between l and the four-dimensional Planck mass, wall-localized dynamics, chambers other than 15 + 1.").
 source(d11_gradient, 'lemmas/37_dilaton_and_second_scale.md', '').
 attempted_by(d11_gradient, claude_opus_5_5).
 checked_by(d11_gradient, claude_opus_5_5, by_hand).

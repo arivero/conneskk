@@ -1,6 +1,6 @@
 # The interior vacuum and the matching scale in the flat parent
 
-For STRATEGY T13, T5b and T12, following [lemma 23](23_two_gradings_interval.md), [lemma 24](24_commutative_parent.md), [lemma 25](25_sum_rule_effective_dimension.md) and the [steer note](../d9_masses_fermi_qcd_steer.md), items 9 and 11. Proved by Claude Opus 5.5; the numerical statements are in Python and each is labelled. Proposition 26.2b and the self-adjoint problems of Propositions 26.3b and 26.3c are by Terra 6.1. The calculations still open are listed under "Outstanding".
+For STRATEGY T13, T5b and T12, following [lemma 23](23_two_gradings_interval.md), [lemma 24](24_commutative_parent.md), [lemma 25](25_sum_rule_effective_dimension.md) and the [steer note](../d9_masses_fermi_qcd_steer.md), items 9 and 11. Proved by Claude Opus 5.5; the numerical statements are in Python and each is labelled. Proposition 26.2b, the self-adjoint problems of Propositions 26.3b and 26.3c and the monotonicity of the root in 26.3c are by Terra 6.1. The calculations still open are listed under "Outstanding".
 
 **Outcome.**
 

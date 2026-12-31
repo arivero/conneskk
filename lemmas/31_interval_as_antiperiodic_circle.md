@@ -2,7 +2,7 @@
 
 *Lemma 31. Written as file 01 of the eleven-dimensional line (branch 11D, by another Claude session) and moved here on 4 November 2026 with its text unchanged; its proposals keep their labels, and the plan and the unfinished files of that line are in [historical/11D/](../historical/11D/README.md). Internal references to "file 0n" of that line mean the lemma with the same content: 01 is lemma 31, 02 is 32, 03 is 39, 04 is 33, 05 is 34, 06 is in historical/11D, 07 is 40, 08 is 35, 09 is 36, 10 is 37, 11 is 38.*
 
-Part of the 11D line of research ([README](../historical/11D/README.md)). Propositions 1.1, 1.4 and 1.5 are proved here; Proposal 1.3 is a dictionary to be tested. The joint-limit family of the section of that name is from the Astra 6 audit of 3 Nov 2026 ([historical/reviews/2026-11-03_astra_audit_d11.md](../historical/reviews/2026-11-03_astra_audit_d11.md), §3 and §4), restated here in circle language. Attempted by Claude (Anthropic), 3 Nov 2026; checks in Python, [checks_11d.py](../historical/11D/checks_11d.py), sections F, F2 and H.
+Part of the 11D line of research ([README](../historical/11D/README.md)). Propositions 1.1, 1.4 and 1.5 are proved here; Proposal 1.3 is a dictionary to be tested. The joint-limit family of the section of that name is from the Astra 6 audit of 3 Nov 2026 ([historical/reviews/2026-11-03_astra_audit_d11.md](../historical/reviews/2026-11-03_astra_audit_d11.md), §3 and §4), restated here in circle language. Attempted by Claude Opus 5.5 (Anthropic), 3 Nov 2026; checks in Python, [checks_11d.py](../historical/11D/checks_11d.py), sections F, F2 and H.
 
 *Scope.* The unfolded circle is scalar, and even extensions of arbitrary smooth interval functions need not be smooth at the fixed points.
 
