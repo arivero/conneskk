@@ -353,7 +353,7 @@ A dated record to November 2026 in nine sections: origins beside the Kaluza-Klei
 
 ### Results: [results/README.md](results/README.md)
 
-One file per result (statement, hypotheses, scope, status, place of the proof, checkers). Written on 4 Nov 2026; the first two are [Counterexample R1 to Farsi-Latrémolière](results/R1_counterexample_farsi_latremoliere.md) and [orientability under a heavy centralizer](results/orientability_under_heavy_centralizer.md).
+This directory contains the results whose proof is written there, one file each. Written on 4 Nov 2026; the first two are [Counterexample R1 to Farsi-Latrémolière](results/R1_counterexample_farsi_latremoliere.md) and [orientability under a heavy centralizer](results/orientability_under_heavy_centralizer.md).
 
 ### Background note: the current Connes et al. framework: [current_framework.md](current_framework.md)
 
