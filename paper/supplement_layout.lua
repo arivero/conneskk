@@ -541,6 +541,12 @@ local function add_hints(text)
 end
 
 local function display(el)
+  -- Long lists of signed numbers can exceed a mobile column, including
+  -- inside a table. Keep each sign with its number when wrapping the list.
+  if el.mathtype == "InlineMath" and textwidth < 300 and el.text:match("^[-%d., ]+,%s*%-?%d[%d.]*$") then
+    el.text = el.text:gsub(",", ",\\allowbreak ")
+    return el
+  end
   if el.mathtype ~= "DisplayMath" then return nil end
   local body, tag = el.text:match("^(.-)\\tag%s*(%b{})%s*$")
   if body then
@@ -548,6 +554,10 @@ local function display(el)
   else
     body, tag = el.text, ""
   end
+  -- The width probe in \suppdisplay uses inline math in a box. An outer
+  -- amsmath split needs a display, whereas aligned also works in the probe.
+  body = body:gsub("^%s*\\begin%s*{split}(.-)\\end%s*{split}%s*$",
+                   "\\begin{aligned}%1\\end{aligned}")
   return pandoc.RawInline("latex", "\\suppdisplay{" .. add_hints(body) .. "}{" .. tag .. "}")
 end
 

@@ -23,7 +23,16 @@ OUT=paper/supplemental.md
 PL=; FL=; OL=
 part() {
   case "$2" in lemmas/*|results/*|paper/*) ;; *) echo "part $1 is outside lemmas/, results/ and paper/: $2" >&2; exit 1 ;; esac
-  printf '\n\n# Part %s\n\n' "$1" >> "$OUT"; sed -E 's/^(#{1,5}) /#\1 /' "$2" >> "$OUT"
+  printf '\n\n# Part %s\n\n' "$1" >> "$OUT"
+  # Keep the byline of a standalone note local to its part. Embedded YAML
+  # would otherwise set the author of the entire supplement in Pandoc.
+  awk '
+    NR == 1 && $0 == "---" { header = 1; next }
+    header && $0 == "---" { header = 0; next }
+    header { if (sub(/^(author|date): /, "")) print; next }
+    /^#+ / && index($0, " ") <= 6 { $0 = "#" $0 }
+    { print }
+  ' "$2" >> "$OUT"
   case "$1" in
     [0-9]*) PL="${PL:+$PL, }${1%% *}" ;;
     *) OL="${OL:+$OL, }${1%% *}" ;;
@@ -48,7 +57,9 @@ snum() {
 for f in results/47_berger_radius_at_matching.md results/orientability_*.md results/5[4-9]_*.md results/[6-9][0-9]_*.md \
          results/[1-9][0-9][0-9]_*.md; do
   [ -f "$f" ] || continue
-  part "S$(snum "$f") ($(sed -n '1s/^# //p' "$f"))" "$f"
+  title=$(sed -nE '1s/^# //p; 2s/^title: (.*)$/\1/p' "$f")
+  title=${title#\"}; title=${title%\"}
+  part "S$(snum "$f") ($title)" "$f"
 done
 for f in results/issues/[0-9][0-9].md; do
   [ -f "$f" ] || continue
@@ -67,10 +78,15 @@ cat > "$HDR" <<'H'
 \usepackage{slashed}
 \usepackage{unicode-math}
 \setmathfont{Latin Modern Math}
+\providecommand{\gt}{>}
+\providecommand{\lt}{<}
 \newfontfamily\fallback{DejaVu Serif}
 \usepackage{newunicodechar}
 \newunicodechar{∎}{\ensuremath{\blacksquare}}
 \newunicodechar{≠}{{\fallback ≠}}
+\newunicodechar{≃}{{\fallback ≃}}
+\newunicodechar{⁻}{{\fallback ⁻}}
+\newunicodechar{⁵}{{\fallback ⁵}}
 \newunicodechar{∩}{{\fallback ∩}}
 \newunicodechar{≥}{{\fallback ≥}}
 \newunicodechar{⊆}{{\fallback ⊆}}
