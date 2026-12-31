@@ -112,7 +112,7 @@ For t = +1/2, s_M acts on the 27 by omega^b: omega on the 10 and on the 5 (H_u, 
 
 ## 9. What remains open
 
-1. Colour-family exchange in E8 ⊃ SU(3)^4 acting on the placed states: does an element map the top block onto the neutrino block and F1 onto F2? (PLAN, step 4.)
+1. Colour-family exchange in E8 ⊃ SU(3)^4 acting on the placed states: does an element map the top block onto the neutrino block and F1 onto F2? (PLAN, step 4.) [Lemma 34, Propositions 5.1 and 5.2](34_colour_family_exchange.md) treats the three-slot obstruction and the four-slot construction.
 2. A finite real spectral triple on the graded e8 with D_F = ad(Higgs): order zero and order one, and comparison with C + H + M_3(C) (PLAN, step 5).
 3. Hořava-Witten dynamics: whether an M5-brane moving into a wall (small-instanton transition) can remove one of the 12-state blocks of Proposition 4.1 (PLAN, step 6).
 4. The E11 level decomposition beyond E8, where C_3, C_6 and the dual graviton sit at levels 1, 2, 3: test the assignment 10 -> level 1, (d^c, L) -> level 2, nu^c -> level 0 or 3 (PLAN, step 7).

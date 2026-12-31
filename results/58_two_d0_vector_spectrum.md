@@ -197,7 +197,7 @@ $$
 $$
 Take $a=19/8$ and the trial coefficients $(1,-2/25,-2/25,1/100,-1/20)$. The Rayleigh quotient is $77724057835922261/4201920559840352<9249/500$ by exact rational arithmetic in Python. The variational principle on the whole physical sector gives the upper bound. The full-domain angular and radial estimate of Result 56 for protected multiplets gives the lower bound. To see the fraction, every such multiplet has a confined component with three-plane weight $j\ge4$, so $K_{\rm W}=j^2/(64(227/7200))\ge1800/227$. The inequality $E\ge13K_{\rm W}/(252.5+K_{\rm W})$ gives $720/1819$ for $E<13$. The vector sector occurs only in protected multiplets. The bound therefore applies to its lowest energy. $\square$ [Common vector and uniform mass floor](56_two_d0_mass_certificate.md#from-the-matrix-radius-to-an-invariant-mass)
 
-The higher-degree trial and its rational calculation are by GPT-6.2 Sol. The arithmetic checks used Python. Independent review of this added trial is pending.
+The higher-degree trial and its rational calculation are by GPT-6.2 Sol. The arithmetic checks used Python. On 1 January 2027 GPT-6.1 Terra independently checked the harmonic and Yukawa projections and the rational quotient, reproducing the eight scalar moments in Ruby by Wishart integration by parts. The inputs $240$ and $44$ use the separate checks of the first two orbital degrees in the ledger. This review covers the upper trial.
 
 ## A high orbital degree gap on the radius-17 ball
 

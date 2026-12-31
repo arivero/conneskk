@@ -1,6 +1,6 @@
 # A finite member matched to charged and neutral weak measurements
 
-Fix the unit electric generator, $k=6$, the Kähler colour action and the flux lift of Part S231. Vary the compact weak shape and action coefficients between candidate theories, then retain one set of coefficients on its entire five-to-seven trajectory. We use five weak observables to determine a finite member and test the electric normalization and the lepton pole residues separately. This is a Born-level inverse problem with normalized chiral sources. The Thomson coupling, ordinary QCD running and precision electroweak corrections have different renormalization prescriptions.
+Fix the unit electric generator, $k=6$, the Kähler colour action and the flux lift of [result 77](77_flux_mass_for_the_vortex_vector.md). Vary the compact weak shape and action coefficients between candidate theories, then retain one set of coefficients on its entire five-to-seven trajectory. We use five weak observables to determine a finite member and test the electric normalization and the lepton pole residues separately. This is a Born-level inverse problem with normalized chiral sources. The Thomson coupling, ordinary QCD running and precision electroweak corrections have different renormalization prescriptions.
 
 ## Inverting the light spectrum
 

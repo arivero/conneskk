@@ -37,7 +37,7 @@ where $\bar f$ is the average of the function $f$ over $X_d$.
 
 **Proof.** Let $n(X_d)$ be the fermion norm of $\Omega$ at fixed other variables. Since $W$ is unitary, $\langle K_d\rangle\le\int(\int n\thinspace dX_d)^2$, so the total variance of $n$ is at most $\kappa_d$. The first bound follows with Cauchy–Schwarz. For the second, $\int\|W(X,X')\Omega(X')-\Omega(X)\|^2=2\kappa_d$ bounds $\|K_d(O\Omega)\|$ by $\|O\|_\infty\sqrt{2\kappa_d}$, and $\|(1-K_d)\Omega\|^2\le2\kappa_d$ because $0\le1-K_d\le2$. $\square$
 
-On flat links the paired vacuum of the construction has $\kappa_d=0$ before the residual gauge constraint. The existence of a state with $\kappa_d=0$ for dynamical links is not established. 116.1 is then read as the limit $\kappa_d\to0$ of 116.2.
+On flat links the paired vacuum of the construction has $\kappa_d=0$ before the residual gauge constraint. The existence of a state with $\kappa_d=0$ for dynamical links is not established. 116.1 is then read as the limit $\kappa_d\to0$ of 116.2. [Result 122](122_radius_of_a_rotor_path.md) computes the leading weak-coupling correction to $\kappa_d$.
 
 ## The three lengths
 
@@ -76,6 +76,6 @@ Equality of the first two expressions tests 116.1 without knowledge of the coupl
 
 **Continuation.** The size of $\kappa_d$ and the lowest energies are in [result 122](122_radius_of_a_rotor_path.md).
 
-**Exit:** narrowed. In states with $\kappa_x=\kappa_y=0$ the three moments carry no information on a dynamical radius. Whether the ground state has $\kappa_d$ small enough is open. The next candidate is the ratio of the lowest excitations in the channels $A$, $B$, $C$. The strategy item stays where it was.
+**Exit:** narrowed. In states with $\kappa_x=\kappa_y=0$ the three moments carry no information on a dynamical radius. [Result 122](122_radius_of_a_rotor_path.md) treats the leading ground-state correction and the lowest excitations in channels $A,B,C$ in the stated coupling regimes. The strategy item stays where it was.
 
 **Provenance.** Claude Opus 5.6 derived the statements and wrote [the check](../paper/rotor_path_moments.py) on 22 December 2026. It tests the harmonics in rational arithmetic and the inequalities on random finite models. The decomposition of the moment and the electric spectrum are taken from the issue. Claude Sonnet 5.6 checked the formula, the propositions and the corollary by hand and limited the scope of the conclusion.

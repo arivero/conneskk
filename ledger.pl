@@ -341,11 +341,14 @@ depends(l14_three_fifths, l14_sum_rule).
 attempted_by(l14_three_fifths, astra6).
 checked_by(l14_three_fifths, claude_opus_5_5, by_hand).
 checked_by(l14_three_fifths, terra_6_1, by_hand).
-claim(l14_tuned, proposition, proved, "Proposition 7", "Equality holds for some bulk mass 0 < M_* < 3 pi/(4l); the matched fermion sits at the tower scale.").
+claim(l14_tuned, proposition, proved, "Proposition 7", "On the single charge-one interval at leading a_4 the squared vector mass ratio increases strictly from 3/5 to 3/2 for M >= 0. Its unique crossing has M_* l = 2.07408901 and lambda_*/M_KK = 1.97344253.").
 source(l14_tuned, 'lemmas/14_gauge_covariant_reduction.md', '').
 depends(l14_tuned, l14_sum_rule).
 depends(l14_tuned, l09_lightpair).
 attempted_by(l14_tuned, astra6).
+attempted_by(l14_tuned, gpt_6_2_sol).  % Global derivative estimate, 1 January 2027
+attempted_by(l14_tuned, codex_gpt_6).  % Direct overlaps and GNU bc bisection
+checked_by(l14_tuned, terra_6_1, partial("Global monotonicity on the full nonnegative branch, derivative polynomial and crossing bracket, 1 January 2027.")).
 checked_by(l14_tuned, claude_opus_5_5, by_hand).
 checked_by(l14_tuned, terra_6_1, by_hand).
 claim(l14_nogo_collapse, no_go, proved, "No-go theorem 8", "Leading a_4 spectral action, no added bosonic terms, ||V_0(l)|| <= C: M_spec^2 <= 6 C^2, so bounded fermions cannot match the Neumann-Dirichlet mass pi/(2l) as l -> 0. Escapes: a fermion scale >= pi/(2 sqrt6 l); another action or order.").
@@ -366,7 +369,7 @@ addresses(t4b, l14_sum_rule).  addresses(t4b, l14_tuned).  addresses(t4b, l14_no
 claim(fl_R1, counterexample, proved, "Counterexample R1", "Theorem 2.5 of arXiv v1 of Farsi-Latremoliere, Theorem 3.4 in v3 and in J. London Math. Soc. 114 (2026) e70628, with the same six hypotheses and the step printed as (3.11): the printed hypotheses are insufficient, since a scalar-algebra family meets them and contradicts Corollary 3.5. Anticommutation of D_h and D_v, or the stated uniform relative bound, supplies a sufficient additional hypothesis; the anticommuting applications avoid this defect.").
 source(fl_R1, 'historical/reviews/2026-11-03_farsi_latremoliere_assessment.md', '31-theorem-34-is-missing-a-hypothesis').
 source(fl_R1, 'results/R1_counterexample_farsi_latremoliere.md', '').  % the statement, the failing step and the sufficient repairs, written out on 4 Nov 2026
-attempted_by(fl_R1, claude_subagent).
+attempted_by(fl_R1, claude_opus_5_5).
 checked_by(fl_R1, claude_opus_5_5, by_hand).
 checked_by(fl_R1, terra_6_1, by_hand).  % report paper_note, item 49, on arXiv v3
 checked_by(fl_R1, astra6, by_hand).  % Astra validation, 3 Nov 2026, item 4: against the journal text
@@ -1327,7 +1330,7 @@ checked_by(l52_lepton_line, claude_opus_5_5, python("32-state bimodule for w on 
 claim(l52_majorana_nine, proposition, proved, "Proposition 52.2", "The Dirac spinor C^16 of Spin(1, 8) is (2, 1) (x) 4 + (1, 2) (x) 4 under Spin(1, 3) x Spin(5), a Majorana conjugation exists and exchanges the summands, so the Majorana spinor R^16 is the complex space (2, 1) (x) 4: four left-handed Weyl spinors in the spinor fibre W = H^2 of the internal five-manifold (the sheet of Proposition 49.1 for A x S^1, with c(e_5) = +-Gamma), which under K_p is (2, 1) + (1, 2) and under Sp(1)_a x U(1)_b is (2)_0 + (1)_{+1} + (1)_{-1}: the weak multiplets of a lepton generation, with Y = T_3R + (B-L)/2 requiring the additional B-L action; the nine-dimensional mass bilinear vanishes (rs_F3), a Majorana field has no Wilson line and admits the torsion of lemma 51 (C Gamma^{(3)} antisymmetric), so on A x S^1 the sector (k, k_5) has the mass operator c(k) + i c(eta) Gamma + k_5 Gamma, squared masses m_+-(k)^2 + k_5^2; the all-periodic spin structure has the self-conjugate zero sector carrying one generation with the masses |eta| of both members, and a pair of sectors +-(k, k_5) != 0 a generation and a mirror; a Majorana mass for nu_R alone is absent from Lorentz-invariant and constant bulk data (rs_F3; constant fluxes give nu_R^c and e_R^c Majorana entries of equal modulus), wall data (Remark 44.4), and selects KO-7 for one generation (lemma 06).").
 source(l52_majorana_nine, 'lemmas/52_lepton_generation_three_views.md', 'statements').
 attempted_by(l52_majorana_nine, claude_fable_5_1).
-checked_by(l52_majorana_nine, claude_fable_5_1, python("explicit Cl(1,8) on C^16: the Majorana matrix B with B conj(B) = 1 (solution space of dimension one, none of the other type), commutation with the spin generators, exchange of the gamma_5 eigenspaces, commutant dimensions 4, 16, 2; not kept")).
+checked_by(l52_majorana_nine, claude_fable_5_1, python("explicit Cl(1,8) on C^16: the Majorana matrix B with B conj(B) = 1 (solution space of dimension one, none of the other type), commutation with the spin generators, exchange of the gamma_5 eigenspaces, commutant dimensions 32, 16, 2 (first entry corrected from 4 using the independent check below); not kept")).
 depends(l52_majorana_nine, l49_sheet_is_spinor_fibre).  depends(l52_majorana_nine, l42_tangent).  depends(l52_majorana_nine, l51_window).  depends(l52_majorana_nine, l06_neutral).  depends(l52_majorana_nine, rs_F3).
 checked_by(l52_majorana_nine, claude_opus_5_5, python("Cl(1,8) on C^16: B conj(Gamma) B^-1 = Gamma unique up to scale, B conj(B) = 1, none of the other sign; C symmetric, C Gamma^(n) symmetric for n = 0, 1, 4 and antisymmetric for n = 2, 3; commutants 32, 16, 2; zero-sector masses |eta|; constant-flux Majorana entries of equal modulus; statement (iii) corrected")).  % refereed 5 Nov 2026
 claim(l52_flavour_adjoint, proposition, proved, "Proposition 52.3", "Under SU(2)_u x SU(3)_d x U(1)_em the adjoint of the flavour SU(5) of the five light quarks is (3, 1)_0 + (1, 8)_0 + (1, 1)_0 + (2, 3-bar)_{+1} + (2-bar, 3)_{-1}; three lepton generations with nu_R (24 states) have the U(1)_em weights 0 (12), +1 (6), -1 (6), so H_l^{(3)} and sl(5, C) are isomorphic U(1)_em-modules; the twelve left-handed Weyl fields pair by charge with the twelve complex scalars of the adjoint (the slepton counts 6, 6, 12 of lemma 21); the charged states count 2 x 3 on both sides, with the matching of generations to the 3 of SU(3)_d (3-bar for the conjugates) and of (e_L, e_R) to the 2 of SU(2)_u a reading; the top is absent.").
@@ -2438,12 +2441,13 @@ checked_by(gh16_vector_higher_harmonics, gpt_6_1_terra, by_hand).
 addresses(t4, gh16_vector_higher_harmonics).
 addresses(t14, gh16_vector_higher_harmonics).
 
-claim(gh16_vector_trial, proposition, numerical, "Result 58, Exact rational trial", "A physical SU(2) total-vector Gaussian trial with orbital degrees 1, 2, 3 and 5 gives E_vector < 9249/500 at unit matrix coupling. The Rayleigh quotient is certified in exact rational arithmetic. Independent review of this trial is pending.").
+claim(gh16_vector_trial, proposition, numerical, "Result 58, Exact rational trial", "A physical SU(2) total-vector Gaussian trial with orbital degrees 1, 2, 3 and 5 gives E_vector < 9249/500 at unit matrix coupling. The Rayleigh quotient is certified in exact rational arithmetic. The upper trial was independently checked with the two Yukawa norms of gh16_vector_oscillator as inputs.").
 source(gh16_vector_trial, 'results/58_two_d0_vector_spectrum.md', 'an-exact-trial-with-higher-orbital-degrees').
 depends(gh16_vector_trial, gh16_vector_chamber).
 depends(gh16_vector_trial, gh16_vector_oscillator).
 attempted_by(gh16_vector_trial, gpt_6_2_sol).
 checked_by(gh16_vector_trial, gpt_6_2_sol, python("exact Wick moments, polynomial derivatives and Rayleigh quotient")).
+checked_by(gh16_vector_trial, terra_6_1, partial("Harmonic and Yukawa projections by hand, eight scalar moments by exact Ruby Wishart recursion and the rational quotient, assuming the earlier 240 and 44 coefficients.")).
 addresses(t14, gh16_vector_trial).
 
 claim(gh16_vector_complement, proposition, proved, "Result 58, A high orbital degree gap on the radius-17 ball", "On the physical charge-two vector Dirichlet domain the form restriction to orbital l >= 59 has energy at least 59/50. The test at 213/250 reduces to a Schur form on l <= 58. The coupling enters only through orbital degrees 55 to 58.").
@@ -3519,6 +3523,15 @@ checked_by(zero_modes_match_colour_pairing, claude_opus_5_6, python("paper/six_f
 prior_work(zero_modes_match_colour_pairing, partial, "The count was proposed in an unpublished AI note of 24 December 2026; the proof is independent").
 addresses(t18, zero_modes_match_colour_pairing).
 
+hypothesis(gh50_flat_kuhn, "Craig flat hopping block and scalar cutoffs, colour-only Clifford pairing, static Kuhn tetrahedra with nonzero affine face projections and barycentric superlevel interpolation.").
+claim(gh50_static, proposition, conditional, "Proposition 129.3a", "For spacing eight and nine the half commutator norms are bounded by 0.98082325 and 0.89912145 respectively. Both certify a static singular-value floor of 0.05.").
+source(gh50_static, 'results/129_the_six_dimensional_floor_and_the_two_ends.md', '2-the-two-ends').
+depends(gh50_static, colour_end_pairs_the_mirrors).
+depends(gh50_static, hyp(gh50_flat_kuhn)).
+attempted_by(gh50_static, codex_gpt_6).
+checked_by(gh50_static, terra_6_1, partial("Nested Gram identities, Poisson partition, weighted spin Schur bound and independent execution and review of the Python integer certificate at both spacings.")).
+addresses(t18, gh50_static).
+
 claim(loop_couplings_keep_the_relation, proposition, proved, "Proposition 129.4", "For M the mean of XX^dagger on S^5xS^3 and every n the numbers q_n(t) = tr(M^n t^2) obey q_n(Y) = q_n(t_2) + (2/3) q_n(t_3).").
 source(loop_couplings_keep_the_relation, 'results/129_the_six_dimensional_floor_and_the_two_ends.md', '3-loops-of-any-length').
 attempted_by(loop_couplings_keep_the_relation, claude_opus_5_6).
@@ -3697,6 +3710,16 @@ checked_by(axial_lock_units_at_the_z_pole, claude_fable_5_2, python("paper/lepto
 checked_by(axial_lock_units_at_the_z_pole, claude_sonnet_5_6, by_hand).
 addresses(t13, axial_lock_units_at_the_z_pole).
 
+hypothesis(gh47_contact, "Full leading neutral block of 94.4 at zero momentum, universal vortex, quark charges of 94.1, pure tree vector exchange and specified gold overlaps. The illustrative rotations and diagonal units are inputs.").
+claim(gh47_lock_contact, proposition, conditional, "Proposition 125.5a", "The mixed static propagator vanishes. Proton and neutron lock sources are 1+eta and 2. At the reference charges gold conversion requires a stiffness above 52.7 TeV times sqrt(D/0.007), with D the combined off-diagonal lock matrix element.").
+source(gh47_lock_contact, 'results/125_lock_units_of_the_lepton_members.md', 'flavour-change-with-both-neutral-poles').
+depends(gh47_lock_contact, hopf_locking_weak_charges).
+depends(gh47_lock_contact, lepton_member_lock_units).
+depends(gh47_lock_contact, hyp(gh47_contact)).
+attempted_by(gh47_lock_contact, codex_gpt_6).
+checked_by(gh47_lock_contact, terra_6_1, partial("Static inverse, chiral and nucleon sources, rate conventions, representative scales and alignment exception.")).
+addresses(t18, gh47_lock_contact).
+
 claim(lepton_member_phases, proposition, proved, "Proposition 125.7", "In the action of 124 the phases of the lepton members are broken by the root links alone, apart from their sum, which weak instantons break. An overlap matrix supported on one column keeps two massless leptons to all orders. A matrix of rank one with entries in two rows and two columns is unprotected against the thresholds of the tower. A kinetic bilinear between members of equal charge breaks the phases with a free coefficient.").
 source(lepton_member_phases, 'results/125_lock_units_of_the_lepton_members.md', '8-loops').
 depends(lepton_member_phases, form_kernels_per_colour_rep).
@@ -3739,126 +3762,152 @@ checked_by(wall_field_with_tower_loop, claude_sonnet_5_6, by_hand).
 addresses(t13, wall_field_with_tower_loop).
 
 %% Issue 37. The sphere is an extension of the scout in 124.6.
-%% Analytical derivations in the linked paper, pending independent review.
+%% Scoped checks of the five December notes recorded 1 January 2027 (issue 48).
 hypothesis(gh37_sphere_action, "Round family sphere of radius R with the specified three-component first-order mass map, metric-normalized complex derivatives, canonical external kinetic terms and diagonal universal Yukawa. The vertex is taken at zero Higgs expectation.").
 hypothesis(gh37_real_exchange, "In the calibrated Cartesian triplet the positive vertex is proportional to B squared, with B real positive and tr(B squared)/(tr B)^2 = 2/3. The common profile is nonnegative.").
 
-claim(gh37_sphere_modes, proposition, reported, "Chiral modes and extra fermions", "Each sector has three chiral zero modes. The extra masses in angular momenta zero and one determine the derivative weight in its diagonal current. Only angular momenta zero and two compete for the first extra mass.").
+claim(gh37_sphere_modes, proposition, conditional, "Chiral modes and extra fermions", "Each sector has three chiral zero modes. The extra masses in angular momenta zero and one determine the derivative weight in its diagonal current. Only angular momenta zero and two compete for the first extra mass.").
 source(gh37_sphere_modes, 'results/issues/37.md', '').
 depends(gh37_sphere_modes, hyp(gh37_sphere_action)).
 attempted_by(gh37_sphere_modes, codex_gpt_6).
+checked_by(gh37_sphere_modes, terra_6_1, partial("Kernel embedding, diagonal weights and monotonicity of the lower block for j at least two at zero Higgs expectation.")).
 addresses(t18, gh37_sphere_modes).
 
-claim(gh37_sphere_gap, proposition, reported, "Same-sign gap bound", "For vectorlike masses of the same sign, with independent magnitudes and positive mixings, the ratio c/d of value to derivative coefficients is at least z(7-z+z^2)/(3(2-z)) with z the squared gap in radius units. This bound is sharp. The positive exchange target then requires a gap below 0.159/R.").
+claim(gh37_sphere_gap, proposition, conditional, "Same-sign gap bound", "For vectorlike masses of the same sign, with independent magnitudes and positive mixings, the ratio c/d of value to derivative coefficients is at least z(7-z+z^2)/(3(2-z)) with z the squared gap in radius units. This bound is sharp. The positive exchange target then requires a gap below 0.159/R.").
 source(gh37_sphere_gap, 'results/issues/37.md', '').
 depends(gh37_sphere_gap, gh37_sphere_modes).
 depends(gh37_sphere_gap, hyp(gh37_real_exchange)).
 attempted_by(gh37_sphere_gap, codex_gpt_6).
+checked_by(gh37_sphere_gap, terra_6_1, partial("Independent left and right gaps, saturated bound and calibrated real positive target under universal couplings.")).
 addresses(t13, gh37_sphere_gap).
 addresses(t18, gh37_sphere_gap).
 
-claim(gh37_sphere_sign, example, reported, "Opposite vectorlike masses", "At vectorlike masses +1/R and -1/R and mixings 2/R, the value channel cancels and the gap is sqrt(5-sqrt(17))/R. At equal mass magnitudes the spectra and diagonal currents alone miss the sign. The normalized transition quadrupole changes from zero for equal signs to 2/5 for opposite signs at these parameters.").
+claim(gh37_sphere_sign, example, conditional, "Opposite vectorlike masses", "At vectorlike masses +1/R and -1/R and mixings 2/R, the value channel cancels and the gap is sqrt(5-sqrt(17))/R. At equal mass magnitudes the spectra and diagonal currents alone miss the sign. The normalized transition quadrupole changes from zero for equal signs to 2/5 for opposite signs at these parameters.").
 source(gh37_sphere_sign, 'results/issues/37.md', '').
 depends(gh37_sphere_sign, gh37_sphere_modes).
 attempted_by(gh37_sphere_sign, codex_gpt_6).
+checked_by(gh37_sphere_sign, terra_6_1, partial("Opposite signs, degree-two spectrum, diagonal current and transition quadrupole.")).
 addresses(t13, gh37_sphere_sign).
 addresses(t18, gh37_sphere_sign).
 
 %% The spin-two comparison uses the Einstein normalization of issue 32.
-%% Separate flat D3 model, analytical derivation pending independent review.
+%% Separate flat D3 model with a specified stress source.
 hypothesis(d3_photon_source, "One flat D3 with canonical abelian massless N=4 fields, the leading Born-Infeld interaction, linearly realized unbroken supersymmetry and a specified incident photon pair of opposite helicities.").
 hypothesis(d3_bulk_normalization, "Tree Einstein action in ten flat dimensions, a continuum of six transverse momenta and kappa_10 squared times T_3 squared equal to pi.").
-claim(d3_photon_vertex, proposition, reported, "Opposite-helicity photon source", "The leading on-shell amplitude of the photon pair into the massless brane multiplet is the stress contraction with coefficient 1/(2 T_3). The scalar trace improvement drops out.").
+claim(d3_photon_vertex, proposition, conditional, "Opposite-helicity photon source", "The leading on-shell amplitude of the photon pair into the massless brane multiplet is the stress contraction with coefficient 1/(2 T_3). The scalar trace improvement drops out.").
 source(d3_photon_vertex, 'results/issues/d3-spin-two.md', '').
 depends(d3_photon_vertex, hyp(d3_photon_source)).
 attempted_by(d3_photon_vertex, codex_gpt_6).
+checked_by(d3_photon_vertex, terra_6_1, partial("Born-Infeld stress coefficient and vanishing trace improvement using the stated on-shell supersymmetry Ward identity.")).
 addresses(t18, d3_photon_vertex).
-claim(d3_spin_two_cuts, proposition, reported, "The brane and bulk spin-two cuts", "For the same incident photons the two leading s-channel contributions to twice the forward imaginary part agree at s^4/(64 pi T_3^2), from all massless brane pairs and from a single bulk graviton respectively. This equality concerns a traceless source.").
+claim(d3_spin_two_cuts, proposition, conditional, "The brane and bulk spin-two cuts", "For the same incident photons the two leading s-channel contributions to twice the forward imaginary part agree at s^4/(64 pi T_3^2), from all massless brane pairs and from a single bulk graviton respectively. This equality concerns a traceless source.").
 source(d3_spin_two_cuts, 'results/issues/d3-spin-two.md', '').
 depends(d3_spin_two_cuts, d3_photon_vertex).
 depends(d3_spin_two_cuts, hyp(d3_bulk_normalization)).
 attempted_by(d3_spin_two_cuts, codex_gpt_6).
+checked_by(d3_spin_two_cuts, terra_6_1, partial("Multiplet sum, phase space and transverse density with the stated tension and gravity relation.")).
 addresses(t18, d3_spin_two_cuts).
 
-%% Two photon rates on a wrapped D5-brane. Analytical derivations pending independent review.
+%% Two photon rates on a wrapped D5-brane. See the scope of each check below.
 hypothesis(d5_wrapped_action, "One flat D5 on a two-torus of volume V, periodic abelian multiplet, zero flux and two-form, incident opposite-helicity photon zero modes, leading supersymmetric Born-Infeld and Einstein vertices, flat type-II T-duality and perturbative control below the string scale.").
 hypothesis(d5_wilson_periods, "Unit endpoint charge and canonical zero-mode kinetic metric on the complete lattice of Wilson-line periods.").
-claim(d5_threshold_rates, proposition, reported, "Polarizations and the two photon rates", "The complete symmetrized pair strength divided by lambda squared times s to the fourth is 1/2 at each open momentum and angle. The open rate is s^3 O/(128 pi (V T5)^2) and the closed rate including the winding states dual to D3 gravitons is kappa^2 s^2 G/(16 pi V).").
+claim(d5_threshold_rates, proposition, conditional, "Polarizations and the two photon rates", "The complete symmetrized pair strength divided by lambda squared times s to the fourth is 1/2 at each open momentum and angle. The open rate is s^3 O/(128 pi (V T5)^2) and the closed rate including the winding states dual to D3 gravitons is kappa^2 s^2 G/(16 pi V).").
 source(d5_threshold_rates, 'results/issues/d5-thresholds.md', '4-rates-and-the-closed-winding-tower').
 depends(d5_threshold_rates, hyp(d5_wrapped_action)).
 depends(d5_threshold_rates, d3_photon_vertex).
 attempted_by(d5_threshold_rates, codex_gpt_6).
+checked_by(d5_threshold_rates, terra_6_1, partial("Polarization sum, flux and phase space. The on-shell spinor argument uses the one-derivative local basis, full zero-mode multiplet and its Ward normalization.")).
 addresses(t18, d5_threshold_rates).
-claim(d5_threshold_average, proposition, reported, "The integral prediction for the closed curve", "A rotation of the integral lattice relates the squared thresholds by a common dilation rho^2. The reduced closed curve at rho^2 s is the average of the open curve at us with weight (2/pi) sqrt(u/(1-u)) on the unit interval. Common multiplicative resolution of the reduced curves preserves this relation.").
+claim(d5_threshold_average, proposition, conditional, "The integral prediction for the closed curve", "A rotation of the integral lattice relates the squared thresholds by a common dilation rho^2. The reduced closed curve at rho^2 s is the average of the open curve at us with weight (2/pi) sqrt(u/(1-u)) on the unit interval. Common multiplicative resolution of the reduced curves preserves this relation.").
 source(d5_threshold_average, 'results/issues/d5-thresholds.md', '5-the-two-spectra-are-related-by-a-rotation-and-a-dilation').
 depends(d5_threshold_average, d5_threshold_rates).
 attempted_by(d5_threshold_average, codex_gpt_6).
+checked_by(d5_threshold_average, terra_6_1, partial("Integral rotation and beta integral including common multiplicative smearing.")).
 addresses(t18, d5_threshold_average).
-claim(d5_visible_shear, proposition, reported, "Accessible lattice ranks and the undetermined shear", "If positive open and closed thresholds are both resolved with the product of the upper energies below 2/alpha prime, their lattice spans are mutually orthogonal in the integral pairing and have rank one each. In a common low-energy window a continuous torus shear leaves both leading rates invariant.").
+claim(d5_visible_shear, proposition, conditional, "Accessible lattice ranks and the undetermined shear", "If positive open and closed thresholds are both resolved with the product of the upper energies below 2/alpha prime, their lattice spans are mutually orthogonal in the integral pairing and have rank one each. In a common low-energy window a continuous torus shear leaves both leading rates invariant.").
 source(d5_visible_shear, 'results/issues/d5-thresholds.md', '7-what-geometry-can-be-inferred-below-the-string-scale').
 depends(d5_visible_shear, d5_threshold_rates).
 attempted_by(d5_visible_shear, codex_gpt_6).
+checked_by(d5_visible_shear, terra_6_1, partial("Dual-lattice inequality, one-dimensional spans and continuous shear in the specified window.")).
 addresses(t18, d5_visible_shear).
-claim(d5_wilson_area, proposition, reported, "Independent scalar-period normalization", "With the threshold functions divided out of the rates, the closed rate squared divided by s times the open rate equals pi over twice the squared kinetic cell area of the two Wilson-line scalars. The full metric measures the undetermined shear.").
+claim(d5_wilson_area, proposition, conditional, "Independent scalar-period normalization", "With the threshold functions divided out of the rates, the closed rate squared divided by s times the open rate equals pi over twice the squared kinetic cell area of the two Wilson-line scalars. The full metric measures the undetermined shear.").
 source(d5_wilson_area, 'results/issues/d5-thresholds.md', '8-an-independent-measurement-using-two-periodic-scalars').
 depends(d5_wilson_area, d5_visible_shear).
 depends(d5_wilson_area, hyp(d5_wilson_periods)).
 attempted_by(d5_wilson_area, codex_gpt_6).
+checked_by(d5_wilson_area, terra_6_1, partial("Full-period cell and rate constants in the unit endpoint convention.")).
 addresses(t18, d5_wilson_area).
-claim(d5_recurrent_crossings, proposition, reported, "Equality at finite size", "For fixed shape, open zero modes only and a growing closed lattice radius y, the leading rate ratio has recurrent crossings of unity with an oscillatory relative correction of order y^(-5/2). Physical resolution and subleading corrections limit the observation of these crossings.").
+claim(d5_recurrent_crossings, proposition, conditional, "Equality at finite size", "For fixed shape, open zero modes only and a growing closed lattice radius y, the leading rate ratio has recurrent crossings of unity with an oscillatory relative correction of order y^(-5/2). Physical resolution and subleading corrections limit the observation of these crossings.").
 source(d5_recurrent_crossings, 'results/issues/d5-thresholds.md', '10-equality-at-finite-size-and-approach-to-the-continuum').
 depends(d5_recurrent_crossings, d5_threshold_rates).
 attempted_by(d5_recurrent_crossings, codex_gpt_6).
+checked_by(d5_recurrent_crossings, terra_6_1, partial("Cap transform, power and recurrent signs in the varying-geometry leading family with only open zero modes.")).
 addresses(t18, d5_recurrent_crossings).
 
-%% Disk form factors beyond the leading energy expansion. Pending independent review.
+%% Disk form factors beyond the leading energy expansion. Checked under the stated disk inputs.
 hypothesis(disk_tree_inputs, "Single flat abelian brane with no background flux, opposite fixed incident photon helicities, full tree-level open and mixed disk form factors, complete open multiplet and the specified closed graviton sector at 0 < alpha prime times s < 1. No finite-width or loop effects.").
 hypothesis(disk_mixed_calibration, "On the wrapped D5 both first positive thresholds are measured independently and held fixed. The two rank-one ladders are complete. Relative efficiencies are calibrated and the common positive exposure measure has fixed compact support below the first oscillator pole throughout the fitted interval.").
-claim(disk_d3_ratio, proposition, reported, "Strict D3 disk ratio", "For the noncompact D3 the open-pair to graviton rate ratio increases strictly from one to the limiting 16/pi^2 as x = alpha prime times s runs from zero to one. The expansion begins at 1 + pi^2 x^2/18.").
+claim(disk_d3_ratio, proposition, conditional, "Strict D3 disk ratio", "For the noncompact D3 the open-pair to graviton rate ratio increases strictly from one to the limiting 16/pi^2 as x = alpha prime times s runs from zero to one. The expansion begins at 1 + pi^2 x^2/18.").
 source(disk_d3_ratio, 'results/issues/disk-ratio.md', '3-what-an-inclusive-experiment-measures').
 depends(disk_d3_ratio, d3_spin_two_cuts).
 depends(disk_d3_ratio, hyp(disk_tree_inputs)).
 attempted_by(disk_d3_ratio, codex_gpt_6).
+checked_by(disk_d3_ratio, terra_6_1, partial("Equal leading cuts as input, digamma inequality, expansion and common pole limit.")).
 addresses(t18, disk_d3_ratio).
-claim(disk_d5_bin_inverse, proposition, reported, "Mixed D5 disk inverse in a finite bin", "The logarithmic derivative of the ratio of integrated open and closed rates with respect to the string slope exceeds 1/4 at fixed independently measured thresholds and common positive exposure. This yields a unique inverse for an admissible ratio even across the first closed threshold dip.").
+claim(disk_d5_bin_inverse, proposition, conditional, "Mixed D5 disk inverse in a finite bin", "The logarithmic derivative of the ratio of integrated open and closed rates with respect to the string slope strictly exceeds one at fixed independently measured thresholds and common positive exposure. The infimum is one. This yields a unique inverse for an admissible ratio even across the first closed threshold dip.").
 source(disk_d5_bin_inverse, 'results/issues/disk-ratio.md', 'any-common-positive-bin-gives-a-unique-inverse').
 depends(disk_d5_bin_inverse, d5_visible_shear).
 depends(disk_d5_bin_inverse, hyp(disk_tree_inputs)).
 depends(disk_d5_bin_inverse, hyp(disk_mixed_calibration)).
 attempted_by(disk_d5_bin_inverse, codex_gpt_6).
+checked_by(disk_d5_bin_inverse, terra_6_1, partial("Original quarter bound and sharpened unit infimum, including the first dip, ordered pairs, atoms and the varying-geometry limit.")).
 addresses(t18, disk_d5_bin_inverse).
-claim(disk_central_angle, proposition, reported, "Angular recovery of the geometric sum", "At right angles the open disk factor is independent of the speed of the produced level. A symmetric angular bin bounds the reduced open curve and gives a positive integral bracket on the reduced closed curve in the common domain.").
+claim(disk_central_angle, proposition, conditional, "Angular recovery of the geometric sum", "At right angles the open disk factor is independent of the speed of the produced level. A symmetric angular bin bounds the reduced open curve and gives a positive integral bracket on the reduced closed curve in the common domain.").
 source(disk_central_angle, 'results/issues/disk-ratio.md', '5-separating-the-disk-form-factor-from-geometry-without-resolving-the-levels').
 depends(disk_central_angle, d5_threshold_average).
 depends(disk_central_angle, hyp(disk_tree_inputs)).
 attempted_by(disk_central_angle, codex_gpt_6).
+checked_by(disk_central_angle, terra_6_1, partial("Speed independence of central value and positive integral bounds on the reduced towers.")).
 addresses(t18, disk_central_angle).
-claim(disk_poisson_bias, proposition, reported, "Disk bias and finite resolution", "With only open zero modes and fixed lattice shape the small-x disk bias of order x^2 competes with the relative geometric oscillation of order y^(-5/2). No compactly supported additive probability in y annihilates all leading two-dimensional lattice frequencies.").
+claim(disk_poisson_bias, proposition, conditional, "Disk bias and finite resolution", "With only open zero modes and fixed lattice shape the small-x disk bias of order x^2 competes with the relative geometric oscillation of order y^(-5/2). No compactly supported additive probability in y annihilates all leading two-dimensional lattice frequencies.").
 source(disk_poisson_bias, 'results/issues/disk-ratio.md', '6-poisson-crossings-finite-resolution-and-disk-bias').
 depends(disk_poisson_bias, d5_recurrent_crossings).
 depends(disk_poisson_bias, hyp(disk_tree_inputs)).
 attempted_by(disk_poisson_bias, codex_gpt_6).
+checked_by(disk_poisson_bias, terra_6_1, partial("Small-energy term, zero-mode regime, oscillatory correction and compact-response zero count.")).
 addresses(t18, disk_poisson_bias).
 
-%% Gauge circle with one tail. Effective-action calculations pending independent review.
+hypothesis(gh45_elastic_disk, "Two parallel D3s, tagged neutral open states, one elastic Ramond species, leading ordered disk amplitudes with T-dual internal momenta and nonzero Coulomb-branch reference rates.").
+claim(gh45_crossed, proposition, conditional, "Charged scattering on separated branes", "At matched null invariants the charged double ratio is sec squared of pi alpha prime s_B/2. Positive bin averages obey an explicit error bound from the calibrated slope interval and two angular acceptances.").
+source(gh45_crossed, 'results/issues/disk-ratio.md', '8-charged-scattering-on-two-separated-branes').
+depends(gh45_crossed, disk_d3_ratio).
+depends(gh45_crossed, hyp(gh45_elastic_disk)).
+attempted_by(gh45_crossed, codex_gpt_6).
+checked_by(gh45_crossed, terra_6_1, partial("Trace projection, poles, Gamma identities including the same-energy control, bin widths and wrapped momentum conditions under the stated amplitude input.")).
+addresses(t18, gh45_crossed).
+
+%% Gauge circle with one tail. Effective-action calculation with fixed orientation.
 hypothesis(gauge_circle_windings, "Determinant-one oriented SU(5) links with canonical metric and superpotential proportional to tr(U + eta U inverse), eta positive, on the three-plus-two branch with D-flat links and a scalar tail.").
 hypothesis(gauge_circle_thresholds, "Generator-independent site kinetic terms, supersymmetric leading logarithms and independent subtraction of all other differential thresholds. The continuum comparison uses the stated relative spectral normalization.").
 hypothesis(gauge_circle_probes, "Calibrated boundary currents, positive diagonal point kinetic terms and tree vector action with no extra contact or kinetic mixing. Each tested edge is uniformly subdivided.").
-claim(gauge_circle_masses, proposition, reported, "Two windings and the charged masses", "The three-plus-two solution has eigenvalues eta^(-2) and -eta^3. The ratio of weak and colour positive vector mass products times the square root of the octet to triplet chiral mass ratio is eta^5 even for nonuniform cycle links.").
+claim(gauge_circle_masses, proposition, conditional, "Two windings and the charged masses", "The three-plus-two solution has eigenvalues eta^(-2) and -eta^3. The ratio of weak and colour positive vector mass products times the square root of the octet to triplet chiral mass ratio is eta^5 even for nonuniform cycle links.").
 source(gauge_circle_masses, 'results/issues/gauge-circle.md', '').
 depends(gauge_circle_masses, hyp(gauge_circle_windings)).
 attempted_by(gauge_circle_masses, codex_gpt_6).
+checked_by(gauge_circle_masses, terra_6_1, partial("Stationary eigenvalues, horizontal norms and matrix-tree products at positive nonuniform links.")).
 addresses(t18, gauge_circle_masses).
-claim(gauge_circle_level, proposition, reported, "Continuum spectrum and the finite local contribution", "For uniform canonical subdivision at fixed log modulus difference zeta, the complete finite vector products retain shifts (3 zeta, -2 zeta) in the two differential logs relative to the limiting spectral products. This agrees with a local level-five term in the chosen orientation.").
+claim(gauge_circle_level, proposition, conditional, "Continuum spectrum and the finite local contribution", "For uniform canonical subdivision at fixed log modulus difference zeta, the complete finite vector products retain shifts (3 zeta, -2 zeta) in the two differential logs relative to the limiting spectral products. This agrees with a local level-five term in the chosen orientation.").
 source(gauge_circle_level, 'results/issues/gauge-circle.md', '').
 depends(gauge_circle_level, gauge_circle_masses).
 depends(gauge_circle_level, hyp(gauge_circle_thresholds)).
 attempted_by(gauge_circle_level, codex_gpt_6).
+checked_by(gauge_circle_level, terra_6_1, partial("Differential logs and sign of level five in the chosen orientation and relative normalization. Microscopic inflow is an input.")).
 addresses(t18, gauge_circle_level).
-claim(gauge_circle_subdivision, proposition, reported, "Boundary inverse response", "For an edge of n equal segments with n greater than one the ratio Gamma(0) Gamma double prime(0) over Gamma prime(0) squared of its off-diagonal inverse response is (7 n^2 + 2)/(5(n^2 - 1)), tending to 7/5 for a uniform interval. Derivatives use Euclidean squared momentum.").
+claim(gauge_circle_subdivision, proposition, conditional, "Boundary inverse response", "For an edge of n equal segments with n greater than one the ratio Gamma(0) Gamma double prime(0) over Gamma prime(0) squared of its off-diagonal inverse response is (7 n^2 + 2)/(5(n^2 - 1)), tending to 7/5 for a uniform interval. Derivatives use Euclidean squared momentum.").
 source(gauge_circle_subdivision, 'results/issues/gauge-circle.md', '').
 depends(gauge_circle_subdivision, hyp(gauge_circle_probes)).
 attempted_by(gauge_circle_subdivision, codex_gpt_6).
+checked_by(gauge_circle_subdivision, terra_6_1, partial("Small momentum expansion and uniform limit. Also checked monotonicity of the octet bound under the stated canonical cap.")).
 addresses(t1, gauge_circle_subdivision).
 
 %% Result 131. Source and linear-response assumptions. Scoped independent check recorded in the working result.
@@ -4162,7 +4211,7 @@ checked_by(reset_moment_two_sided, claude_opus_5_6, by_hand).
 checked_by(reset_moment_two_sided, claude_sonnet_5_6, by_hand).
 addresses(t18, reset_moment_two_sided).
 
-claim(rotor_path_screened_energies, proposition, conditional, "Proposition 122.9", "At leading order in strong coupling, for endpoints on one axis and no hypercharge flux, the lowest energies in the three channels are 16/3 g3^2, 3 g2^2 and 28/3 g3^2 + 3 g2^2 for four or more links and the straight electric energies for one or two links. The first plaquette correction fails the test of one metric with the hold-out label (6,0). The straight (6,0) flux is not the lowest state (26/3 against 9 g3^2 at one link), so the hold-out channel fails the test already at leading order.").
+claim(rotor_path_screened_energies, proposition, conditional, "Proposition 122.9", "At leading order in strong coupling, for endpoints on one axis and no hypercharge flux, the lowest energies in the three channels are 16/3 g3^2, 3 g2^2 and 28/3 g3^2 + 3 g2^2 for four or more links and the straight electric energies for one or two links. The first plaquette calculation refers to the straight flux branch. Competing (6,0) paths cost at most 26/3 and 14 in colour units against 9 and 18 at one and two links. The hold-out channel fails already at leading order.").
 source(rotor_path_screened_energies, 'results/122_radius_of_a_rotor_path.md', '6-energies-in-the-channels-abc').
 attempted_by(rotor_path_screened_energies, claude_opus_5_6).
 checked_by(rotor_path_screened_energies, claude_opus_5_6, python("paper/rotor_path_energies.py part 2: exact search of the smallest screening graph and rational second-order corrections")).
@@ -5405,6 +5454,16 @@ checked_by(magnetic_period_finite_vertex, gpt_6_2_sol, by_hand).
 checked_by(magnetic_period_finite_vertex, gpt_6_2_sol, python("Independent harmonic-source quadrature and residual energy using the Result 92 neutral pencil at Galerkin degrees 6, 8 and 12.")).
 addresses(t13, magnetic_period_finite_vertex).
 
+hypothesis(gh46_minimal_photon, "Ordinary determinant and the two tensor terms of 90.2 only, no further electromagnetic period coupling, fixed electric angle and no extra phase-dependent charged thresholds.").
+claim(gh46_magnetic_photon, proposition, conditional, "Proposition 110.3", "The gauge-invariant photon anomaly is 8u + (2/3)v_m in units of alpha F dual F/(8 pi). At fixed u both magnetic branches have E/N = 2/3 and central photon partial lifetimes near 42 seconds.").
+source(gh46_magnetic_photon, 'results/110_quark_sources_and_the_magnetic_period.md', 'electromagnetic-descent-and-thermal-contact').
+depends(gh46_magnetic_photon, tensor_sphere_pushforward).
+depends(gh46_magnetic_photon, magnetic_period_finite_vertex).
+depends(gh46_magnetic_photon, hyp(gh46_minimal_photon)).
+attempted_by(gh46_magnetic_photon, codex_gpt_6).
+checked_by(gh46_magnetic_photon, terra_6_1, partial("Photon restriction, gauge cancellation, lifetime estimates and equilibrium comparison. No independent Boltzmann solution.")).
+addresses(t13, gh46_magnetic_photon).
+
 %% Fourth-colour vector transfer in the round chiral interval.
 hypothesis(fourth_colour_scalar_domain, "Minimal complex adjoint scalar action of 89.2 with the E46 component retained at both walls under its natural first-order Robin domain. A small definite-weight expectation and positive gap for the other nongluonic vectors of the initial weak-broken member.").
 hypothesis(fourth_colour_vector_domain, "Round sphere, uniform Cartan gradient, degree-zero E_i4 massive vector with both external walls Dirichlet, positive chiral zero-mode profiles, and minimal common bulk gauge kinetic term with no extra source contacts.").
@@ -5637,7 +5696,7 @@ attempted_by(gh44_reflected_line, codex_gpt_6).
 checked_by(gh44_reflected_line, terra_6_1, by_hand).
 addresses(t8, gh44_reflected_line).
 
-claim(gh44_current_projector, proposition, conditional, "Proposition 44.4", "The complete neutral squared-mass moment of the charged current gives N N dagger for arbitrary Majorana matrix. The reflected rank-two Koide pair needs unit overlap of its active null projector with the heaviest charged projector. The fixed representation leaves this overlap free.").
+claim(gh44_current_projector, proposition, conditional, "Proposition 44.4", "The complete neutral squared-mass moment of the charged current gives N N dagger for arbitrary Majorana matrix. The reflected rank-two Koide pair needs unit overlap of its active null projector with the heaviest charged projector. The fixed representation leaves the overlap free. With standard propagation exact alignment prevents muon to tau appearance, contrary to OPERA. A relative rotation is required in that setting.").
 source(gh44_current_projector, 'results/issues/44.md', 'a-test-using-both-lepton-currents-and-poles').
 depends(gh44_current_projector, gh44_reflected_line).
 depends(gh44_current_projector, l52_lepton_line).
@@ -5645,6 +5704,7 @@ depends(gh44_current_projector, hyp(gh44_paired_links)).
 attempted_by(gh44_current_projector, codex_gpt_6).
 checked_by(gh44_current_projector, terra_6_1, partial("General Majorana current moment, paired-square reconstruction and projector test for a fully resolved finite spectrum.")).
 addresses(t13, gh44_current_projector).
+checked_by(gh44_current_projector, terra_6_1, partial("Positivity and row orthogonality for a pure tau null line, standard matter propagation and three-state vacuum bound.")).
 addresses(t18, gh44_current_projector).
 
 claim(gh44_graph_zero, proposition, conditional, "Proposition 44.5", "At the rank-two family point on the Koide cone the doubled Jordan action with a positive finite gap on the opposite graph is invertible. Its compressed zero has nonzero leakage.").

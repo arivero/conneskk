@@ -114,6 +114,9 @@ def beta(a, nf, loops):
 def run(a, mu0, mu1, nf, loops):
     s = solve_ivp(lambda t, y: [beta(y[0], nf, loops)], [2*log(mu0), 2*log(mu1)], [a],
                   rtol=1e-12, atol=1e-15)
+    if not s.success:
+        raise ValueError(f"{nf}-flavour running stopped near {np.exp(s.t[-1]/2):.5g} GeV "
+                         f"before the {mu1:g} GeV threshold: {s.message}")
     return s.y[0, -1]
 
 

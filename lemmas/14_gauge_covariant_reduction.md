@@ -650,13 +650,13 @@ Hence
 \]
 The matrices \(\operatorname{diag}(c_L,c_R)\) describe the coefficient of the retained vector in the induced connection; they are not the endpoint \(U(1)\) charge assignment. The explicit transformation formulas above establish covariance. \(\square\)
 
-**7. Proposition (exact matching is possible after imposing an additional bulk-mass condition).**
+**7. Proposition (unique matching mass on the nonnegative branch).**
 
 Keep the gauge and fermion boundary conditions of Result 6. At fixed \(l\), let the fermion bulk mass vary over
 \[
 0\le M\le \frac{3\pi}{4l}.
 \]
-Then at least one value
+Then exactly one value
 \[
 \boxed{0<M_*<\frac{3\pi}{4l}}
 \]
@@ -673,7 +673,7 @@ An exact defining condition is
 \bigl(c_L(M_*)^2+c_R(M_*)^2\bigr).
 }
 \]
-No uniqueness is asserted.
+The matched fermion has \(\lambda_*/M_{\rm KK}\simeq1.97344253\).
 
 *Proof.* For \(M\ge0\), write
 \[
@@ -722,7 +722,31 @@ Therefore
 =
 \frac{27}{26}>1.
 \]
-At \(M=0\), Result 6 gives \(3/5<1\). The lowest eigenvalue is simple, and the displayed root and normalized profiles depend continuously on \(M\). The intermediate value theorem proves the existence of \(M_*\). Thus universal impossibility of mass matching is false, while automatic matching is also false. \(\square\)
+At \(M=0\), Result 6 gives \(3/5<1\). The lowest eigenvalue is simple, and the displayed root and normalized profiles depend continuously on \(M\). This proves existence.
+
+**Uniqueness on the whole nonnegative branch (1 January 2027, [question 49](https://github.com/arivero/conneskk/issues/49)).** Put \(a=\pi/2,\ z=a/t,\ w=z\sin t,\ p=-\cos t,\ g=p+w/2\). The map \(Ml=-t\cot t\) is strictly increasing from zero to infinity. Integrating the two profiles against the vector mode gives \(c_L,c_R\) proportional to \(L=1+pw,\ R=1-w^2/2\) by the same positive factor. Indeed in units of \(l\) the unnormalized integrals are \(2t^2(L,R)/(a(4t^2-a^2))\). Now \(L-R=wg,\ \lambda/M_{\rm KK}=1/w\), so
+\[
+ \frac{M_{\rm spec}^2}{M_{\rm KK}^2}=\frac{6}{w^2+K^2},
+ \qquad K=(L+R)/g .
+\]
+Both denominator variables decrease strictly. This is immediate for \(w\). For \(K\), differentiation gives
+\[
+ -\frac{g^2 K'}{2\sin t}
+ =1-\frac{w^2}{2}
+ -\frac z2(p+\sin t/t)\big[(1+z^2/4)\sin t+pz\big].
+\]
+Since \(p=\sin(t-a)\le t-a\) and \(3/2<a<8/5\), we have \(z\le8/d,\ 1/t\le2/e\) with \(d=8+5p,\ e=3+2p\). Hence the right side is at least
+\[
+ 1-\frac{32}{d^2}-\frac4d\left(p+\frac2e\right)
+      \left(1+\frac{16}{d^2}+\frac{8p}{d}\right)
+ =\frac{128+800p+512p^2-357p^3-270p^4}{d^3e}>0
+\]
+because the numerator is at least \(128+800p-115p^2\). Thus the ratio rises from \(3/5\) to \(3/2\) and crosses one exactly once. Numerical evaluation by bisection in GNU bc with 34 decimal places and 80 halvings of the original bracket gives
+\[
+ t_*=2.30377684,\qquad M_*l=2.07408901,\qquad
+ \lambda_*l=3.09987628,\qquad \lambda_*/M_{\rm KK}=1.97344253.
+\]
+The ratio is conditional on matching in the specified leading abelian action. The action supplies no equation imposing that match. The global derivative estimate was obtained by GPT-6.2 Sol and checked by GPT-6.1 Terra. \(\square\)
 
 **8. No-go theorem (bounded light fermions cannot match the collapsing Neumann–Dirichlet tower).**
 

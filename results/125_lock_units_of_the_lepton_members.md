@@ -94,6 +94,41 @@ The texture predicts no mass ratio (closed route); one fitted $\epsilon=0.011$ i
 
 At $f_S=5$ TeV the program of 94.4 gives $\delta=0.00119$, and the locking vector is at $7.0$ TeV. The predicted differences $g_A^\tau-g_A^e$ and $g_A^\mu-g_A^e$ are $+0.00237$ and $+0.00119$. The [LEP and SLD combination](https://arxiv.org/abs/hep-ex/0509008), Table 7.7, has $g_A^e=-0.50111\pm0.00035$, $g_A^\mu=-0.50120\pm0.00054$ and $g_A^\tau=-0.50204\pm0.00064$, so the measured differences are $-0.00093\pm0.00077$ and $-0.00009\pm0.00068$. With the correlations of that table the fit of one $\delta$ gives $-0.00047\pm0.00038$, which is $4.3$ standard deviations from the reference member. At two standard deviations $\delta\lt0.00030$. This needs $f_S$ of about $10$ TeV or more and a locking vector at about $14$ TeV or more. The difference between $\tau$ and $\mu$ alone is $3.0$ standard deviations away, so a shift of the electron does not absorb it. The fit of 94.4 took the electron with equal units. A refit with other units changes $\delta$ only at relative order $v^2/f_S^2$, and the differences between the leptons remain. Only the axial couplings are compared.
 
+### Flavour change with both neutral poles
+
+**Proposition 125.5a (1 January 2027, [question 47](https://github.com/arivero/conneskk/issues/47)).** Keep the complete neutral matrix of [94.4](94_spin_hopf_trajectory_and_its_charge_lift.md#the-locking-vector-in-the-light-neutral-approximation), the quark charges of 94.1 and minimal vector vertices. Vary the lepton rotations at fixed kinetic coefficients. Put
+$$
+ D_X=U_X^\dagger\operatorname{diag}(c_{X,i})U_X,\quad
+ \Delta_X=(D_X)_{e\mu},\quad
+ d_L=\tfrac12+(D_L)_{ee}-\eta,\quad
+ d_R=\tfrac32+(D_R)_{ee}-\eta .
+$$
+Here $X=L,R$ and the rotations map mass coordinates into the unit basis. At zero momentum the magnitudes of the exchange coefficients of $(\bar e\gamma_\mu P_X\mu)(\bar e\gamma^\mu P_Y e)$ are $|\Delta_X d_Y|/f_S^2$. The proton and neutron vector coefficients have $d_Y$ replaced by $1+\eta$ and $2$ respectively.
+
+**Proof.** Subtract the photon in the kinetic metric. Only the locking component of the current changes flavour. The propagator of the two remaining coupled vectors is $(\operatorname{diag}(v_h^2/4,f_S^2)-q^2K)^{-1}$. Its mixed entry vanishes at zero and the vortex current is diagonal. This includes the heavy pole and cancels the apparent static cross term from the light pole alone. The projected locking source is $-C/2+\eta Q$. The averages of the two chiral sources on $u,d$ are $2\eta/3,1-\eta/3$, giving the stated nucleon charges. $\square$
+
+With no additional operators or running, negligible electron mass and contact kinematics, the normalized rates at tree level are
+$$
+ \begin{aligned}
+ B_{3e}&=\frac{|\Delta_L|^2(2d_L^2+d_R^2)+|\Delta_R|^2(2d_R^2+d_L^2)}
+                  {8G_F^2 f_S^4},\\
+ R_{\rm Au}&=\frac{m_\mu^5(|\Delta_L|^2+|\Delta_R|^2)}
+ {4\Gamma_{\rm cap} f_S^4}
+ \left[0.0974(1+\eta)+2\times0.146\right]^2 .
+ \end{aligned}
+$$
+The identical-chirality factor of two follows from [Kuno and Okada, Eqs. (114)–(117)](https://arxiv.org/pdf/hep-ph/9909265#page=48). The second line uses the full quark vector operator with coefficient normalized by $4G_F/\sqrt2$, and the gold overlaps in units of $m_\mu^{5/2}$ and capture rate $13.07\,10^6$ s$^{-1}$ from [Kitano, Koike and Okada, Eq. (14) and Tables 1, 8](https://arxiv.org/pdf/hep-ph/0203110). Both poles enter before taking the contact limit. Momentum corrections within this action are suppressed by $m_\mu^2/M_Z^2$.
+
+For the reference $\eta=1.51614$ of 94.4, use diagonal electron units $(0,1)$ at leading order in the small mixings. The [SINDRUM bound](https://doi.org/10.1016/0550-3213(88)90462-2) $B_{3e}<10^{-12}$ and [SINDRUM II gold bound](https://doi.org/10.1140/epjc/s2006-02582-x) $R_{\rm Au}<7\,10^{-13}$ at 90% confidence give the following conditional scales. Let $D=(|\Delta_L|^2+|\Delta_R|^2)^{1/2}$. Holding the indicated coefficients fixed, GNU bc with $G_F=1.1663787\,10^{-5}$ GeV$^{-2}$, $m_\mu=0.1056584$ GeV and $\hbar=6.58212\,10^{-25}$ GeV s gives
+$$
+ f_S \gtrsim (19.1\text{ to }19.2)\sqrt{D/0.007}\ {\rm TeV}
+ \quad (3e),\qquad
+ f_S \gtrsim 52.7\sqrt{D/0.007}\ {\rm TeV}\quad ({\rm Au}).
+$$
+Gold exceeds the axial comparison at 10 TeV for $D>2.52\,10^{-4}$. The value 0.007 is a benchmark, independent of the fit of 94.4. The mass hierarchy alone allows alignment with $D=0$.
+
+There is also a test independent of the amount of mixing. For nonzero $D$ the ratio $R_{\rm Au}/B_{3e}$ is between its pure left and pure right values because the denominator is a positive weighted sum. At these diagonal charges it lies between $39.6$ and $40.5$ to the quoted accuracy. A different quark-unit choice, additional dipoles, other poles outside 94.4 or nuclear and radiative corrections would require a new comparison. The neutral matrix reduction and the two scales were independently checked by GPT-6.1 Terra.
+
 ## 7. Quarks
 
 **Proposition 125.6 (items 1 and 2 proved; item 3 under assumption A, checked numerically with Gaussian couplings).**
@@ -135,7 +170,7 @@ A second operator, $\partial+\partial^\ast$ between adjacent degrees, vanishes o
 ## What stays open
 
 1. A symmetry that contains $C$ and acts on the unit, or on the member label, would relate the nine couplings. The parent has none.
-2. Flavour-changing currents of the locking vector between members of different units, with mixing of order $\epsilon$. They bound $f_S$ further and are not evaluated here.
+2. The off-diagonal lock charges in 125.5a. The full light neutral matrix gives a bound on the charge divided by the squared stiffness. Deriving the rotations and including the higher radial modes remain open.
 3. The refit of 94.4 with the electron at the units $(0,1)$, the vector couplings, and the anomaly of the two Abelian directions before locking for each assignment.
 4. Assumption A. The parent defines neither $\Lambda$ nor a small ratio.
 

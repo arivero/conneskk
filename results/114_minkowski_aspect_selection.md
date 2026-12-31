@@ -250,7 +250,7 @@ $$
  V_{\min}\sim 2 B \sqrt{P Q_*}\, A^{-4}.
  \tag{9}
 $$
-The second derivative in $y$ divided by the energy at this minimum tends to $81/4$. For $Q_*<0$ the paired interaction potential runs down at the $r\to\infty$ end for sufficiently small fixed $A$. At the critical splitting the leading balance is inconclusive.
+The second derivative in $y$ divided by the energy at this minimum tends to $81/4$. For $Q_*<0$ the paired interaction potential runs down at the $r\to\infty$ end for sufficiently small fixed $A$. At the critical splitting [Theorem 43.1 of the two-length calculation](issues/43.md) gives the next balance, with aspect exponent $2/9$ and weak mass exponent $1/9$ in the stated projected action.
 
 **Proof.** First take $r\to\infty$ with $A\to0$, so $d$ is short. The heat kernel in the continuous-$x$ term starts with $H M^2 t^{-3/2}$. Rescale $t$ by $d^2$ in (2). The first term is
 $$

@@ -46,7 +46,7 @@ $$
        f^2(U')^2+16(z'-A'U)^2+16 f^2p(z-\mu U)^2
        \right]dt .
 $$
-The sourced harmonic has $U$ odd and $z$ even by reflection. The other parity has $L_m=0$ and decouples. The constraint is $\int z A'\,dt=0$, and the electric primitive has derivative $z A'/\pi$ and zero values at the caps. On the constraint $L_m=-\tfrac12\int f^2K_h' U\,dt$. Using symmetric cubic splines with constant polar tails and subtracting the electric-period mean from $z$ gives $\inf\mathscr H_5/(3I_3)\simeq0.19575813$ at $b=.001$. With spline spacings $1,1/2,1/4,1/8$ the estimates of $C_{\rm soft}$ are about $6601.91,6598.26,6598.24,6598.24$. These numbers evaluate the sharp fixed-shape limit. The sufficient finite-radius crossing bound of 105.4 uses its explicit trial and does not require extrapolating these values.
+The sourced harmonic has $U$ odd and $z$ even by reflection. The other parity has $L_m=0$ and decouples. The constraint is $\int z A'\,dt=0$, and the electric primitive has derivative $z A'/\pi$ and zero values at the caps. On the constraint $L_m=-\tfrac12\int f^2K_h' U\,dt$. Using symmetric cubic splines with constant polar tails and subtracting the electric-period mean from $z$ gives $\inf\mathscr H_5/(3I_3)\simeq0.19575813$ at $b=.001$. With spline spacings $1,1/2,1/4,1/8$ the estimates of $C_{\rm soft}$ are about $6601.91,6598.26,6598.24,6598.24$. The [independent reruns](../paper/NUMERICAL_CHECKS.md) give $6601.93,6598.28,6598.26,6598.26$. Both sequences support $C_{\rm soft}\simeq6598$ to four significant figures. The sufficient finite-radius crossing bound of 105.4 uses its explicit trial and does not require extrapolating these values.
 
 ## The covariant harmonic operator and the Pauli coefficient
 

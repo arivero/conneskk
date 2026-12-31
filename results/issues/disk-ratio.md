@@ -1,6 +1,6 @@
 # Can the two photon rates determine the string scale?
 
-*OpenAI Codex · 28 December 2026* · [PDF](../../docs/disk-ratio.pdf) · [LaTeX source](../../paper/disk-ratio.tex)
+*OpenAI Codex · 28 December 2026 · Revised 1 January 2027* · [PDF](../../docs/disk-ratio.pdf) · [LaTeX source](../../paper/disk-ratio.tex)
 
 The [flat D3 calculation](d3-spin-two.md) gave equal production rates for two different final states of opposite-helicity photons. The [wrapped D5 calculation](d5-thresholds.md) gave the geometric change in their ratio due to momentum and winding thresholds. Both used the leading interactions in the energy expansion. Here we retain the full tree-level string form factors, fixing the string coupling order and allowing all powers of $x=\alpha's$ up to the first oscillator pole.
 
@@ -9,7 +9,7 @@ $$
  1<R(x)<\frac{16}{\pi^2},\qquad R'(x)>0,\qquad
  R(x)=1+\frac{\pi^2}{18}x^2+O(x^3).
 $$
-Thus one polarized ratio at known squared energy $s$ determines $\alpha'$ uniquely in the disk model. A second energy is an independent test. For a wrapped D5 the corresponding split is relative to the compact **geometric** rate ratio. There too the string scale can be inferred from any common positive exposure bin below the first pole in the mixed regime, given independent measurements of the first thresholds and the relative efficiencies. The logarithmic slope of the integrated rate ratio with respect to the fitted parameter exceeds $1/4$.
+Thus one polarized ratio at known squared energy $s$ determines $\alpha'$ uniquely in the disk model. A second energy is an independent test. For a wrapped D5 the corresponding split is relative to the compact **geometric** rate ratio. There too the string scale can be inferred from any common positive exposure bin below the first pole in the mixed regime, given independent measurements of the first thresholds and the relative efficiencies. The logarithmic slope of the integrated rate ratio with respect to the fitted parameter exceeds one, with sharp infimum one.
 
 We assume a single flat brane in type IIB, canonical fields, no flux or background two-form, and either the D3 continuum or a D5 on a flat two-torus with four noncompact transverse directions. We compare only the two stated sectors of labeled final states, at weak coupling in a suitable duality frame. Take the incoming photon pair with individual helicities fixed to $+,-$. Include the full massless abelian multiplet in the open cut and the spin-two bulk modes in the closed cut. The invariant flux is $2s$. These are tree production rates, equivalently contributions to an elastic discontinuity. A complete elastic amplitude also has local terms and crossed cuts. Work below new oscillator thresholds. The zero-width disk limit near the first pole has a different domain from a finite-coupling resonance calculation.
 
@@ -148,7 +148,7 @@ A second sufficient condition allows large bins all the way up to a fixed subpol
 
 For the rank-one mixed ladders of §4 take **any identical positive exposure measure** on the open and closed rates with compact support in $0<As<1$. Use the full angle integral and the complete active levels. Hold the independently known thresholds and $\rho$ fixed. Then
 $$
- \boxed{\qquad \frac{d\log R_P(A)}{d\log A}>\tfrac14.\qquad}
+ \boxed{\qquad \frac{d\log R_P(A)}{d\log A}>1.\qquad}
 $$
 This covers even the first closed-threshold dip. It concerns a ratio of integrated rates. A common absolute calibration cancels. Independent relative efficiencies must be known, and variation of the support or illumination with the fitted parameter is excluded. It also works for a uniform central angular acceptance in the open rate by replacing $\beta$ with $\beta\delta$ in $M$, up to a known constant.
 
@@ -190,22 +190,41 @@ $$
  \begin{split}
  \log(Y_l/Y_h)
  &\le \log[u(3-2u)]-x d[1-K(1-x)]+Kx^2d^2/2\\
- &\le d(1-x)(1+Kx)-(2-Kx^2/2)d^2\\
- &\le \frac{(1+K)^2}{8-2K}(1-x)^2 .
+ &\le d(1-x)(1+Kx)-(2-Kx^2/2)d^2.
  \end{split}
 $$
-Here $\log[1+d-2d^2]\le d-2d^2$. Also $C(x)<2x^2/(1-x)$, since the coefficient $(1-2^{1-j})\zeta(j)$ in §4 is the alternating zeta sum, strictly less than one. It follows that
-$$
- [C(As_h)-C(As_l)](1-Y_h/Y_l)
- <\frac{2(1+K)^2}{8-2K}x^2(1-x)
- \le\frac{2(1+K)^2}{8-2K}\,\frac{4}{27}<\tfrac34.
-$$
 
-**Logarithmic differentiation.** Normalize the closed rate weight $s^2\mathcal G(s)F_c(As)^2dP$ to a probability $\mu$. The open probability is obtained by reweighting by $Y$. The derivative of $\log R_P$ is $1+\operatorname{Cov}_\mu(Y,C)/\mathbb E_\mu Y$ plus a positive contribution from $\partial_{\log A}M$. In the double-integral covariance over ordered pairs $s_l<s_h$, only the dips can contribute negatively. The preceding inequality bounds their total negative part by
+**Retain the positive angular slope.** Let $d_0=2(\pi-4\log2)>7/10$. Convexity of $h''$ on $[0,1/2]$ and $h''(1/2)=0$ make $h''(v)/(1-2v)$ decreasing. Its average with weight $1-2v$ from zero to $v$ is at least the average up to $1/2$, which is $d_0$. By reflection,
 $$
- \frac{3}{4}\int_{s_l<s_h}Y_l\,d\mu_l d\mu_h\le\frac{3}{4}\mathbb E_\mu Y .
+ h'(v)-h'(0)\ge d_0 v(1-v),\quad 0\le v\le1 .
 $$
-This proves the claimed inverse margin. It gives the conservative relative error control $|\Delta\log A|\le4|\Delta\log R_P|$ when only this one ratio is uncertain and all other inputs are fixed. Threshold, polarization and model uncertainties require their own estimates.
+In the derivative formula of §2 the first nonconstant term of the negative digamma average contributes $\zeta(3)x^2/2$ to $f_x$ and the remaining terms are positive. Thus
+$$
+ \frac{f_x}{x}\ge 2d_0[1-x+(3x-2)ab]+\frac{\zeta(3)}2 x>\frac35 .
+$$
+Minimize at $ab=1/4$ below $x=2/3$ and at zero above it, using $\zeta(3)>6/5$. The bound survives positive angular and level averaging. Write $g(s)=\partial_{\log A}\log Y(s)$ at fixed measured thresholds. Then $g(s)>3(As)^2/5$.
+
+**Pairwise compensation in the first dip.** In a decreasing pair write $q=Y_h/Y_l$. From $q\ge1/[u(3-2u)]$ we have $u>1/2$ and $q\ge8/9$. The alternating zeta coefficients of $C$ give $C(x)<2x^2/(1-x)$. For $x\le2/3$ it follows that $(C_h-C_l)(1-q)\le 2x^2/3$. For $x\ge2/3$ maximize the preceding quadratic in $d$ before replacing $x$ by one. Using $1-q\le-\log q$ gives
+$$
+ (C_h-C_l)(1-q)
+ \le x^2\frac{2(1+Kx)^2(1-x)}{8-2Kx^2}\le\frac23 x^2 .
+$$
+Indeed $8-2Kx^2-3(1+Kx)^2(1-x)$ has positive coefficients in powers of $x-2/3$ at $K=21/10$. In contrast
+$$
+ g_l+qg_h>\frac35(1/4+8/9)x^2=\frac{41}{60}x^2 .
+$$
+Normalize the closed weight $s^2\mathcal G(s)F_c(As)^2dP$ to a probability $\mu$. Then
+$$
+ \frac{d\log R_P}{d\log A}=1+
+ \frac{\operatorname{Cov}_\mu(Y,C)+\mathbb E_\mu(Yg)}{\mathbb E_\mu Y}.
+$$
+Integrate over $s_l<s_h$. Each negative covariance integrand $(Y_h-Y_l)(C_h-C_l)$ is outweighed by $Y_lg_l+Y_hg_h$. All other pairs contribute positively to the sum, and any diagonal atoms add a positive slope with zero covariance. This proves the strict bound.
+
+The infimum is one. At fixed thresholds on a compact bin both correction terms vanish as $A\to0$. For instance in a rectangular family take radii $2/E_o$ and $A E_c$, keeping the other towers above the bin. This limit varies the geometry. For two admissible fits on the same interval,
+$$
+ |\Delta\log A|\le|\Delta\log R_P| .
+$$
+Threshold, polarization and model uncertainties are separate. The strengthened estimate was derived by OpenAI Codex and checked by GPT-6.1 Terra on 1 January 2027.
 
 ## 5. Separating the disk form factor from geometry without resolving the levels
 
@@ -264,3 +283,57 @@ A fixed **relative** resolution has a different limit. A smooth compact density 
 For the D3 fix the two incident helicities and separate the brane pairs from bulk emission. Check the range of the ratio and extract the slope parameter from one energy. Compare a second energy and the angular dependence with the same slope. For a D5 in the mixed regime, measure both first threshold energies before using a rate ratio to infer the slope. Check other bins with their actual response functions. The angular test in §5 isolates the geometric sum without assigning individual final levels. The crossing test in §6 applies to a different regime with many closed levels and only the open zero modes.
 
 All these tests presuppose the same abelian brane action, accessible final channels, and control of the approximations stated above. A finite-coupling width, warping, a nonzero two-form, additional branes or a projection on the open states would need separate inputs. In particular no observed particle assignment or measured value of the string scale is inferred.
+
+## 8. Charged scattering on two separated branes
+
+This is a scout for the compact parent and [question 45](https://github.com/arivero/conneskk/issues/45). Take two flat parallel D3s, no flux and weak string coupling. Keep the photon on brane 1 and the disk slope $A$ fixed, and vary their separation. Resolve a stretched Ramond ground state of measured mass $m$ and its conjugate. The observable is the ratio of two charged rates after each has been divided by the corresponding Coulomb-branch Yang–Mills rate. Only the neutral channel calibrates $A$.
+
+**Proposition (disk order).** Tag the neutral final open multiplet on brane 1. Its angular density at right angles divided by the closed rate, in the normalization of §5, remains $H(x,0)$, $x=A s_B$. For like charges $M$ and opposite charges $B$ set
+$$
+ s_M=s_B+4m^2,\qquad \cos\theta_M=0,\qquad
+ \cos\theta_B=-\frac{4m^2}{s_B-4m^2},\qquad 8m^2<s_B,\quad A s_M<1.
+$$
+With nonzero reference amplitudes, the normalized differential rates satisfy
+$$
+ Z=\frac{R_B}{R_M}=\sec^2(\pi x/2),\qquad
+ H(x,0)=\left[\frac{2\tan(\phi/2)}{\phi}\right]^2,\qquad
+ \phi=\arccos(Z^{-1/2}) .
+$$
+
+**Proof.** The trace of four $E_{11}$ factors is one and the two-photon closed vertex has the same single boundary. These two disks use exactly the single-brane normalization. Above threshold a pair $E_{12},E_{21}$ also contributes to the inclusive open rate. Separate it by its charges under the relative abelian group or subtract its independently resolved rate before using the neutral formula.
+
+Use mostly-plus signature. In the [Wilson-line frame, Eqs. (2.14)–(2.17)](https://arxiv.org/pdf/hep-th/9602052#page=12) the internal momentum of the oriented ground string is the separation divided by $2\pi A$. Write $K_i=(p_i,k_i)$ with $K_i^2=0$. External wavefunctions satisfy the open Ramond chirality projection and $(\Gamma\cdot p_i+\Gamma\cdot k_i)u_i=0$. In the convention of [Antoniadis, Benakli and Laugier, Eqs. (3.7) and (3.11)](https://arxiv.org/pdf/hep-th/0011281#page=8) the ordered amplitude, with labels in cyclic order, is
+$$
+ 2g_s\,{\cal T}\left(\frac{J_s}{S}+\frac{J_t}{T}\right)V(AS,AT),\qquad
+ V(x,y)=\frac{\Gamma(1-x)\Gamma(1-y)}{\Gamma(1-x-y)} .
+$$
+Here $S=-(K_1+K_2)^2$, $T=-(K_2+K_3)^2$, $\mathcal T$ is the trace plus its reversal, and
+$$
+ J_s=(\bar u_1\Gamma^a u_2)(\bar u_4\Gamma_a u_3),\qquad
+ J_t=(\bar u_1\Gamma^a u_4)(\bar u_2\Gamma_a u_3).
+$$
+The beta integrals with numerators $1-z,z$ give the two simple denominators. The contraction runs over ten indices, including the scalar exchanges of the reduced theory. The residues at $S=0,T=0$ are the respective Yang–Mills residues since $V(0,y)=1$. At $S=n/A$, integer $n\ge1$, the residue in $S$ is the regular reference amplitude there times $\prod_{j=0}^{n-1}(AT+j)/[A(n-1)!]$ away from coincident poles. Exchange $S,T$ for the other sequence. A zero of the spinor numerator or of this polynomial can remove a residue.
+
+With all labels incoming, the internal signs are $(+,+,-,-)$ and $(+,-,-,+)$ in the physical labels. Only alternating cyclic traces survive since $E_{12}^2=E_{21}^2=0$. Thus the allowed adjacent pairs use the two unshifted invariants. The full null triples are $(s_M-4m^2,t_M,u_M)$ and $(s_B,t_B,u_B-4m^2)$. Fermi permutation signs, spinors and all surviving traces are identical to the ones in each reference sum. The common symmetric factor pulls out, giving $R_M=|V(At_M,Au_M)|^2$ and $R_B=|V(As_B,At_B)|^2$ for every resolved nonzero reference rate. This would fail for a pure QED denominator.
+
+Using $t=-(s-4m^2)(1-\cos\theta)/2$ gives $t_M=u_M=t_B=-s_B/2$. The ratio of form factors is
+$$
+ \frac{\Gamma(1-x)\Gamma(1+x)}
+ {\Gamma(1-x/2)\Gamma(1+x/2)}=\frac1{\cos(\pi x/2)} .
+$$
+This proves the assertion. For $x=1/2$ and $4m^2/s_B=1/4$, $Z=2$ and $H=64(\sqrt2-1)^2/\pi^2$. At the same energy $s_B$ and right angles in both charged channels the second argument is $-3/16$. With $y=3/16$, the amplitude ratio is $\sqrt\pi\,\Gamma(1+2y)/[\Gamma(1/2+y)\Gamma(1+y)]=2^{2y}$ by duplication. Hence $Z=2^{3/4}$ instead. $\square$
+
+**Finite resolution.** Use the same exposure and phase space in each charged bin and its own reference. The two-body factor in the centre of mass is $|\mathbf p_f|/(64\pi^2 s|\mathbf p_i|)$ per solid angle. Use a half sphere for identical final particles or divide the full sphere by two in both rates. Keep the opposite-charge final direction tagged. The binned $R_i$ is the positive average of $|V|^2$ with the reference differential rate as weight, including any known acceptances. In the neutral measurement use the angular mean of the tagged open density, normalized to the single-brane low-energy angular density, with a matched energy exposure on the closed side. If $s_-\le s\le s_+$ and $|\cos\theta|\le\delta$, the neutral ratio $r_0$ obeys
+$$
+ H(As_-,0)\le r_0\le H(As_+,\delta).
+$$
+Invert the increasing functions of §2 to bracket $A$ from below by $H^{-1}(r_0,\delta)/s_+$ and above by $H^{-1}(r_0,0)/s_-$. The inverse acts on the first argument.
+
+For each admitted $A$, let $\epsilon_i$ bound the sum of absolute changes of the two dimensionless arguments across bin $i$ from the matched point. Choose $b<1$ bounding the absolute values of both arguments and their sum throughout both bins and at the matched point. Since $\partial_x\log V=\psi(1-x-y)-\psi(1-x)$, its magnitude is bounded by $b\psi_1(1-b)$, and likewise for $y$. Convexity of the argument domain and averaging give
+$$
+ \left|\log Z_{\rm bin}-\log\sec^2(\pi As_B/2)\right|
+ \le 2 b\psi_1(1-b)(\epsilon_M+\epsilon_B).
+$$
+Take the union over the neutral interval. With $b=0.6$ and both $\epsilon_i\le0.003$, the bound is below $0.053$ using $\psi_1(0.4)<7.3$. At the example's fixed calibration the two proposed centre values differ by $(\log2)/4$ in log units. The width estimate addresses smearing only. Keep the bin interior away from forward poles and threshold, with $g_s\ll1-b$, relative velocity large compared with the gauge fine-structure constant and a common inclusive soft prescription whose radiative logarithms are perturbative. No loop-level error is inferred from this disk identity.
+
+**Wrapped channel.** For a single elastic momentum species and its conjugate, $k,-k$ include the same resolved stretch and compact momentum. The measured $m^2=\|k\|^2$ suffices for the charged shift in this case. On a wrapped brane the neutral calibration must additionally remove the geometric rate ratio as in §5. For distinct momenta one needs $\|k_i+k_j\|^2=m_i^2+m_j^2+2k_i\cdot k_j$. Even two integer basis charges of known masses leave an off-diagonal inverse metric entry free. One measured sum mass, with known stretch contributions, fixes that entry. A resolved charge label alone does not determine it.

@@ -49,6 +49,8 @@ The following Born benchmarks use the fixed photon-norm convention of 97 and the
 | Finite neck at $b=.001$ | .0976611 | $9.34\times10^4$ | $1.47\times10^4$ | 897.4 | $2.77\times10^{-13}$ |
 | Uniform weak shrink | .0976611 | $1.63\times10^5$ | $3.54\times10^4$ | 897.4 | $2.60\times10^{-13}$ |
 
+The value 897.4 uses the prescribed mirror masses. With the locked spectators of [108.4–5](108_hopf_global_flux_and_anomaly_domain.md), the first omitted coloured particle at the compact fit is the boson at $1.27\times10^4 H_N$. That comparison does not fix the rest of the trajectory.
+
 These Born contacts refer to the projected action and the conditional hadronic calibration. For each $\Xi$ the static value of $H_N^2 C_{\ell\ell}$ is $\Xi/\sqrt2$. At $p=H_N$ the finite-neck and lower relative reductions from this value are about $5.5\times10^{-11}$ and $4.6\times10^{-12}$ as in 97. The weak poles remain outside the ordinary four-dimensional QCD window. At exact classical restoration the weak pole is massless and the mirrors return to zero mass if the extended Yukawa functions are finite. The strong coefficient is then that of twelve active flavours below the positive tower. The physical-mass nucleon conversion above does not carry over to this endpoint.
 
 Issue 29 puts these rows in one input-labelled table with the lifetime-held-out fit, the photon residue and the semileptonic-to-leptonic contact ratio. In the held-out rows $G_F$ becomes an independent prediction; $H_N$ stays a calibrated input, with $d\log\Xi/d\delta_{\rm match}=-15.6$ at four loops for the open strong matching coefficient. [Common table and matching sensitivity](issues/29.md#common-table)

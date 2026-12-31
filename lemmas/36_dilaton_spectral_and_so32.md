@@ -73,9 +73,9 @@ Item 2 is a negative statement with the following scope: the blocks of J-compati
 
 The finite KO signs restrict the symmetric block without producing the full representation. Light interval scalar modes, their boundary conditions and the physical string dictionary remain to be constructed.
 
-- Whether the type I' coupling, as a spectral function of D_F (Proposition 9.1), supplies the second scale of Proposition 1.5 in the flat family of lemmas 23 and 24.
+- Whether the type I' coupling, as a spectral function of D_F (Proposition 9.1), supplies the second scale of Proposition 1.5 in the flat family of lemmas 23 and 24. [Lemma 37, Propositions 10.5–6](37_dilaton_and_second_scale.md) gives the scale of the gradient and the conditions on the flat expansion.
 - The local dP_2 of the top's wall and its relation to the Witten base CP^2 x CP^1.
-- Spin: in type I' the strings of Proposition 9.2 belong to nine-dimensional vector multiplets, with one real scalar each (the relative position), the same gap as in Proposition 6.1. By Proposition 9.3 a finite triple in the labels 9 to 11 gives S²V, so the Λ²V scalars must come from the connection along the interval; the next computation is the inner fluctuations of the parent of lemma 22 with an SO(30) algebra, and whether its interval component carries Λ²V with the counts of lemma 21.
+- Spin: in type I' the strings of Proposition 9.2 belong to nine-dimensional vector multiplets, with one real scalar each (the relative position), the same gap as in Proposition 6.1. By Proposition 9.3 a finite triple in the labels 9 to 11 gives S²V, so the Λ²V scalars must come from the connection along the interval; the next computation is the inner fluctuations of the parent of lemma 22 with an SO(30) algebra, and whether its interval component carries Λ²V with the counts of lemma 21. [Lemma 38, Proposition 11.2 and Theorem 11.3](38_so30_fluctuations.md) computes the connection and the surviving interval components for specified wall algebras.
 - Whether the (15, 3bar) of the EPJC paper could be read as bilinears of two distinct multiplets (the paper itself gives one fundamental with itself) (for example left-handed quarks and conjugates of right-handed ones arranged into one 30), which Proposition 9.3 does not constrain.
 
 ## Further proofs (Terra 6.1, 4 November 2026)

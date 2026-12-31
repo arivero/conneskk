@@ -37,7 +37,38 @@ So the pairing terms match the charges of every content of zero modes on the fou
 
 *Topology.* $\pi_k(S^5)=0$ for $k\le4$, so a field on $S^5$ has no point, line or wall defects, no instantons and no theta term in four dimensions. A Wess–Zumino term exists for $S^5$ in four dimensions. Its coefficient vanishes here, because the pairing extends to all $X\in S^9$ with a gap, and the closed five-form on $S^9$ is exact.
 
-*Interpolation.* The source construction needs lists of vectors that are linearly independent in general position. On $S^5$ a list has at most six members. Cubes with eight corners fail, and tetrahedra work, with up to two further vectors while a rotor moves. For tetrahedra at a distance of nine lattice steps the bound of the source paper (its eq. S151) gives $0.927\lt1$, so the mirror gap follows for static fields. The number comes from [a program](https://github.com/arivero/chatpublic/blob/main/discussions/2026-12-24-freezing-pairing-field/code/closer/gap_bound.py) that reproduces the $0.992$ of the source paper for cubes. No second reader has checked it. The paths of moving rotors were not examined.
+**Proposition 129.3a (static interpolation, conditional on the flat hopping block).** Use the [Kuhn tetrahedron rule](https://github.com/arivero/chatpublic/blob/main/discussions/2026-12-24-freezing-pairing-field/nature.md) with a static $S^5$ field in general position and the flat links, spin symbol and momentum cutoffs of [42.4](issues/42.md#the-static-mirror-estimate). The following upper bounds on $\|[W,T]\|/2$ use integer arithmetic.
+
+| Node spacing | Site classes | Upper bound |
+|---:|---:|---:|
+| 9 | 2916 | 0.89912145 |
+| 8 | 2048 | 0.98082325 |
+
+Both are below the sufficient $0.993$ of [Craig, (S151)](https://arxiv.org/pdf/2612.33953v1#page=162). Thus the static singular-value floor is $0.05$ in the units of that block. The eight-step result also allows a perturbation of norm strictly below $0.01$ without crossing $0.04$. The older [nine-step estimate](https://github.com/arivero/chatpublic/blob/main/discussions/2026-12-24-freezing-pairing-field/code/closer/gap_bound.py) was $0.927$ rounded. The improved calculation keeps correlations among nested faces. The motion of the rotors and the dynamical gap remain open.
+
+**Proof and integer certificate.** At a site, sort the three fractional cube coordinates to get the Kuhn tetrahedron. Its barycentric weights are the successive differences including the endpoints 1 and 0. Write $a_F$ for the lengths of the threshold intervals on which the set of vertices of weight at least the threshold is $F$. A common factor cancels. For each such face let $p_F$ be the perpendicular projection of zero on its affine span and $u_F=p_F/\|p_F\|$. General position ensures nonzero projections. The output is $A/\|A\|$ for $A=\sum a_Fu_F$. Shared faces agree and ties add no interval. Four corners fit in the six real dimensions.
+
+For $F\subset G$, $p_F-p_G$ is orthogonal to $p_G$, hence
+$$
+ u_F\cdot u_G=\|p_G\|/\|p_F\|.
+$$
+On the real line with coordinates $-\log\|p_F\|$, put cuts of a Poisson process of unit intensity. The probability of no cut between two coordinates is exactly the displayed ratio. Along each nested list the coordinates are ordered. Therefore the Gram entries within the two lists of a hop are simultaneously averages of the indicators of membership in the same consecutive block, agreeing on common pairs. This device introduces no random sampling.
+
+For the other end write $B=\sum b_Fu_F$. Enumerate the two partitions (at most $8^2$ choices). In each pair use the indicators for every dot product within either list. For remaining cross terms use zero on nested pairs and $-1$ otherwise. Call the resulting values of the two squared norms and the lower cross term $x,y,z$. For fixed positive integers $s,t$ choose $d\ge0$ such that
+$$
+ 2stz\ge d(s^2x+t^2y)
+$$
+in every case. Averaging proves $A\cdot B\ge d\|A\|\|B\|$ by the arithmetic-geometric mean inequality. The chord is at most $\sqrt{2-2d}$. A nonpositive lower cross term permits the trivial bound 2. Maximizing over a finite list of scales only improves the certificate.
+
+In quarter-step coordinates take $4n+\epsilon$ modulo four times the spacing, $\epsilon_i=\pm1$ with product one. Each hop is $2h$ with two nonzero entries $h_i=\pm1$. Use common lifted face labels before reducing the endpoint modulo the period. For the upper chord $c_{ij}$ and positive periodic weights $w_i$, the weighted version of the spin estimate in 42.4 is
+$$
+ \frac12\|[W,T]\|\le\max_i\frac{1}{2w_i}
+ \left(\frac{\sum_j c_{ij}w_j}{\sqrt{24}}
+       +\frac{\|\sum_j c_{ij}w_j h_{ij}\|}{\sqrt{72}}\right).
+$$
+Indeed the Clifford pairing is linear and isometric in operator norm. The absolute spin coefficient is $I/\sqrt{24}+h\cdot\sigma/\sqrt{72}$. Insert $\sqrt{w_j/w_i}$ and its inverse in the two factors of Cauchy–Schwarz. The column bound reverses the Pauli vector and has the same largest eigenvalue. The periodic weights work on the entire lift.
+
+Run `python3 -I paper/tetrahedral_gap.py` with [the independent certificate](../paper/tetrahedral_gap.py). It rounds the cosine down and the chord and row roots up in units of $10^{-8}$. Damped iteration constructs one positive vector. Only the final simultaneous row inequalities enter the proof. $\square$
 
 ## 3. Loops of any length
 
@@ -53,7 +84,7 @@ The light quarks $(d,s,b\mid u,c)$ form a vector of $\mathbb C^5$ on which the e
 
 **Proposition 129.5.** The quadratic harmonics on the unit sphere $S^9$ of this vector are the $\mathbf{54}$ of $SO(10)$, that is $24+15+\overline{15}$ of $SU(5)$. On $S^5\times S^3$ they become $(2,0)+(1,1)+(0,2)$ of dimensions $20+24+9$ and one invariant function. The states of charge $\pm\frac43$ are the six charged ones in $(0,2)$. If a phase $(e^{ia\theta},e^{ib\theta})$ of the two parts leaves the pairs $dd$, $ud$ and $u\bar d$ invariant, it leaves $uu$ invariant too.
 
-**Proof.** The harmonics of degree two on $S^{9}$ are the traceless symmetric tensors of ten components. Restriction to $SO(6)\times SO(4)$ gives the dimensions. The phases of the four kinds of pairs are $2a$, $a+b$, $b-a$ and $2b=(a+b)+(b-a)$. $\square$
+**Proof.** The harmonics of degree two on $S^{9}$ are the traceless symmetric tensors of ten components. Restriction to $SO(6)\times SO(4)$ gives the dimensions. For a continuous phase the first two conditions already force $a=b=0$. For a discrete phase the following identity holds modulo its period. The phases of the four kinds of pairs are $2a$, $a+b$, $b-a$ and $2b=(a+b)+(b-a)$. $\square$
 
 The $\mathbf{54}$ is in [2407.05397](https://arxiv.org/abs/2407.05397), section 3.2. The three down quarks and two up quarks repeat the split $3+2$ of colour and weak isospin only if exactly one quark is heavy. The factor $\frac65$ in the charge separates the two towers, and nothing here links the two numbers three.
 
@@ -66,4 +97,4 @@ The $\mathbf{54}$ is in [2407.05397](https://arxiv.org/abs/2407.05397), section 
 | Proposition 129.4 | **Exercise**, on a rule from an unpublished study |
 | Proposition 129.5 | **Elementary.** The $\mathbf{54}$ is known, its reading as harmonics was not searched for. |
 
-**Provenance.** Claude Opus 5.6 wrote the note and the program. Claude Sonnet 5.6 redid the proofs by hand and corrected several sentences. No person has reviewed it.
+**Provenance.** Claude Opus 5.6 wrote the original note and six_floor.py. OpenAI Codex derived 129.3a and supplied tetrahedral_gap.py on 1 January 2027. Claude Sonnet 5.6 redid the proofs by hand and corrected several sentences. No person has reviewed it.

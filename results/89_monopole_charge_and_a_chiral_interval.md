@@ -75,7 +75,7 @@ $$
  M_{\rm can}=\epsilon A+\epsilon^3 C+O(\epsilon^5),\qquad
  C=V^\dagger R W_Q R V-\tfrac12\{V^\dagger R^2 V,A\}.
 $$
-In particular $\|C\|\le 2\|W\|^3/\Delta_F^2$. All operators in this coefficient are specified by the finite interval and its mass profiles.
+In particular $\|C\|\le 2\|W\|^3/\Delta_F^2$. All operators in this coefficient are specified by the finite interval and its mass profiles. With just the two holomorphic links and adjoints of [109.1](109_interval_mass_source_response.md), $V^\dagger R W_Q R V$ vanishes between the selected light states and $\operatorname{Re}(c/a)=-S/2$ in that notation.
 
 *Proof.* Use the signed mass pencil $D_0+\epsilon W-z$ with canonically normalized parent kinetic term. At zero external sources, Gaussian elimination of the heavy fermions gives the light Schur complement
 $$

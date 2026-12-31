@@ -18,7 +18,7 @@ The [spin-two comparison on a D3-brane](results/issues/d3-spin-two.md) gives a f
 
 The [wrapped two-torus](results/issues/d5-thresholds.md) relates the open and closed thresholds by an integral rotation and a single scale. Dualizing the shorter circle gives a D4 description of both ladders. The periodic scalar metric supplies a separate measurement of the torus. [Two photon rates on a wrapped D5-brane](paper/d5-thresholds.tex) · [PDF](docs/d5-thresholds.pdf)
 
-For photons of opposite helicity the [tree-level disk form factors](results/issues/disk-ratio.md) separate the string scale from compact thresholds. The D3 comparison uses one rate ratio below the first oscillator pole. The mixed D5 comparison uses independently calibrated thresholds and a common positive exposure bin. [Can the two photon rates determine the string scale?](paper/disk-ratio.tex) · [PDF](docs/disk-ratio.pdf)
+For photons of opposite helicity the [tree-level disk form factors](results/issues/disk-ratio.md) separate the string scale from compact thresholds. The D3 comparison uses one rate ratio below the first oscillator pole. On two separated branes the tagged neutral channel fixes the [crossed charged rate ratio](results/issues/disk-ratio.md#8-charged-scattering-on-two-separated-branes). The mixed D5 comparison uses independently calibrated thresholds and a common positive exposure bin. [Can the two photon rates determine the string scale?](paper/disk-ratio.tex) · [PDF](docs/disk-ratio.pdf)
 
 The reflected interval gives a Weyl field at ten and a Dirac field at nine. The two charge lifts agree on the light family. The first excited shell gives a squared-charge ratio $7/3$ and a limiting geometric pair threshold ratio $4/3$ after the dipole is included. [Geometric vertex, winding and absolute norms](results/113_reflected_photon_and_winding.md) · [PDF](docs/reflected_photon.pdf) Separate tests follow a calibrated chiral current, the flux torus and the gravitational poles. [Evolution and pair weight](results/issues/35.md) · [Fixed weak pole](results/issues/33.md) · [Mirror normalization](results/issues/34.md) · [Vortex and gravity](results/issues/32.md)
 
@@ -154,7 +154,7 @@ The K-theory obstruction and its scope, the 7-to-5 Kasparov factorization, the h
 
 ### 1.16 Fermion masses as internal momenta; Yukawa textures
 
-The [finite lepton connector](results/issues/44.md) gives a neutral rank condition for an odd first-order root. The full charged current tests the reflected family line. A finite messenger changes both the pole ratio and the signed reflection. [PDF](results/issues/44.pdf)
+The [finite lepton connector](results/issues/44.md) gives a neutral rank condition for an odd first-order root. The full charged current tests the reflected family line, and muon-to-tau appearance excludes exact alignment in the standard propagation model. A finite messenger changes both the pole ratio and the signed reflection. [PDF](results/issues/44.pdf)
 
 Quantized internal momentum, bulk masses in quadrature, exponential hierarchies from localization, the towerless D_F texture.
 

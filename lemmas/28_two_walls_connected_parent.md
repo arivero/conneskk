@@ -267,7 +267,7 @@ The results above give the following accounting.
 | Isolated 4 + 4 window | Proved under Setting 29.0 at the Fubini-Study radius. Other cases are in Conjecture 28.6 and Theorem 29.11. |
 | Limiting quaternionic core compression | Derived once convergence to the core model is established. |
 | Exact finite-mass quaternionic block | Requires b_+ = b_-; numerically not satisfied at the sample points resolved. |
-| Exact level-one boundary compression | Proved at rho = 1 for the separated collar connection. The explicit pull-back weight is conditional on the matrix of Proposition 28.13. |
+| Exact level-one boundary compression | Proved at rho = 1 for the separated collar connection. The pull-back weight is 2/3 geometrically at rho = 1. At other radii the formula is conditional on the matrix of Proposition 28.13. |
 | End grading | Inherited from the chosen self-adjoint doubling. |
 | Quaternionic grading axis | Input. |
 | The two Hom spaces | The odd part of the coarse correspondence; the selection is additional. |
