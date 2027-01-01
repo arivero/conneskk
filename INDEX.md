@@ -154,7 +154,7 @@ The K-theory obstruction and its scope, the 7-to-5 Kasparov factorization, the h
 
 ### 1.16 Fermion masses as internal momenta; Yukawa textures
 
-The [finite lepton connector](results/issues/44.md) gives a neutral rank condition for an odd first-order root. The full charged current tests the reflected family line, and muon-to-tau appearance excludes exact alignment in the standard propagation model. A finite messenger changes both the pole ratio and the signed reflection. [PDF](results/issues/44.pdf)
+The [finite lepton connector](results/issues/44.md) fixes two neutral-current identities for an odd first-order root. The [width test and Dirac pairing](results/issues/44.md#a-width-bound-without-flavour-alignment) distinguish light spectra. The [interval current inverse](results/118_third_lepton_moment.md#inverting-the-wall-from-two-weak-current-moments) recovers the wall from two inverse moments or [two spacelike responses](results/118_third_lepton_moment.md#two-spacelike-current-measurements). [Root PDF](results/issues/44.pdf) · [Current PDF](docs/lepton_current_moments.pdf)
 
 Quantized internal momentum, bulk masses in quadrature, exponential hierarchies from localization, the towerless D_F texture.
 

@@ -3414,6 +3414,63 @@ checked_by(third_moment_currents, claude_opus_5_6, by_hand).
 checked_by(third_moment_currents, claude_sonnet_5_6, by_hand). % Independent review of result 118 on 23 December 2026.
 addresses(t13, third_moment_currents).
 
+hypothesis(interval_inverse_action, "Known interval length, flat doublet bulk, constant Hermitian singlet localization, square invertible boundary link and canonical fermion kinetic terms of 12.1.").
+hypothesis(interval_flat_probe, "Complete absolute matrix residues of the constant normalized doublet probe in the interval, counting one term per charged Dirac level.").
+claim(interval_current_inverse, theorem, conditional, "Theorem 118.8", "Two inverse squared-mass moments of the complete current recover the singlet localizations and wall matrix up to right basis. Their range is A>I/3 and B>A squared+I/45. They fix the third inverse moment and the tower contribution to the charge.").
+source(interval_current_inverse, 'results/118_third_lepton_moment.md', 'inverting-the-wall-from-two-weak-current-moments').
+depends(interval_current_inverse, hyp(interval_inverse_action)).
+depends(interval_current_inverse, hyp(interval_flat_probe)).
+depends(interval_current_inverse, lepton_weak_residues).
+depends(interval_current_inverse, lepton_tower_charge).
+attempted_by(interval_current_inverse, codex_gpt_6).
+checked_by(interval_current_inverse, terra_6_1, partial("Right-handed boundary graph and spectral measure, noncommuting series, range and monotone inverse. The registered Python position-space test at 9662967 agrees to relative matrix error 6.8e-15.")).
+addresses(t8, interval_current_inverse).
+addresses(t13, interval_current_inverse).
+
+claim(interval_charged_offsets, proposition, conditional, "Proposition 118.9", "Excited charged poles approach integer multiples of pi plus or minus arctangents of the wall singular values in interval units, even for noncommuting singlet profiles. The explicit phase error in squared sine is of order inverse energy.").
+source(interval_charged_offsets, 'results/118_third_lepton_moment.md', 'inverting-the-wall-from-two-weak-current-moments').
+depends(interval_charged_offsets, hyp(interval_inverse_action)).
+depends(interval_charged_offsets, l12_secular).
+attempted_by(interval_charged_offsets, codex_gpt_6).
+checked_by(interval_charged_offsets, terra_6_1, partial("Boundary determinant, multiplier order, finite real error and grouped zeros at infinity for invertible links.")).
+addresses(t8, interval_charged_offsets).
+
+hypothesis(interval_known_probe, "Known nonzero common real profile of a normalized doublet source, with complete absolutely calibrated matrix weights on the interval.").
+claim(interval_profile_inverse, corollary, conditional, "Corollary 118.10", "Every known nonzero profile permits a two-moment wall inverse up to right basis. Nonzero mean uses the first two. The first excited Neumann-Dirichlet probe has one ninth the first inverse moment of the ground probe.").
+source(interval_profile_inverse, 'results/118_third_lepton_moment.md', 'a-calibrated-nonconstant-probe').
+depends(interval_profile_inverse, hyp(interval_inverse_action)).
+depends(interval_profile_inverse, hyp(interval_known_probe)).
+depends(interval_profile_inverse, l12_secular).
+attempted_by(interval_profile_inverse, codex_gpt_6).
+checked_by(interval_profile_inverse, terra_6_1, partial("Two inverse iterates, nonzero mean reconstruction, completeness tail bounds and the self-adjoint mixed-boundary recursion for zero mean.")).
+addresses(t8, interval_profile_inverse).
+addresses(t18, interval_profile_inverse).
+
+hypothesis(interval_spacelike_sources, "Dirac interval of 12.1 with known length and smooth Hermitian doublet mass, constant Hermitian singlet mass, no other wall terms, three absolutely calibrated doublet sources with invertible boundary overlaps and full response matrices at positive spacelike transfers.").
+claim(interval_spacelike_inverse, theorem, conditional, "Theorem 118.11", "One spacelike matrix response fixes the left boundary kernel. Two determine an invertible wall and singlet mass up to right basis. For a singular wall, reconstruction on the coupled support holds when the singlet mass preserves the kernel.").
+source(interval_spacelike_inverse, 'results/118_third_lepton_moment.md', 'two-spacelike-current-measurements').
+depends(interval_spacelike_inverse, hyp(interval_spacelike_sources)).
+depends(interval_spacelike_inverse, l12_index).
+depends(interval_spacelike_inverse, l12_secular).
+attempted_by(interval_spacelike_inverse, codex_gpt_6).
+checked_by(interval_spacelike_inverse, terra_6_1, partial("Boundary flux, generalized eigensystem, global monotone ratio, endpoints and singular support. The registered Python comparison at 89e869b gave relative matrix error 7.14e-15.")).
+prior_work(interval_spacelike_inverse, partial, "Behrndt, Malamud and Neidhardt, math-ph/0604013 equation (2.6), for the boundary resolvent formula. The two-transfer inverse uses the constant singlet profile.").
+addresses(t8, interval_spacelike_inverse).
+addresses(t13, interval_spacelike_inverse).
+addresses(t18, interval_spacelike_inverse).
+
+hypothesis(interval_neutral_calibration, "Flat doublet bulk with a rank-two neutral Dirac wall, constant neutral singlet mass, no coupled Majorana term, positive known weak ground profiles, canonical vertices, calibrated light neutral masses and coherent neutral-current matrix.").
+claim(interval_neutral_sources, corollary, conditional, "Corollary 118.12", "One active zero and two coupled Dirac states below pi/2 give three independent doublet probes. The neutral-current matrix fixes their Gram matrix. Two spacelike charged exchange matrices then determine all charged poles for an invertible wall.").
+source(interval_neutral_sources, 'results/118_third_lepton_moment.md', 'calibration-by-the-light-neutral-states').
+depends(interval_neutral_sources, hyp(interval_neutral_calibration)).
+depends(interval_neutral_sources, interval_spacelike_inverse).
+depends(interval_neutral_sources, l12_secular).
+attempted_by(interval_neutral_sources, codex_gpt_6).
+checked_by(interval_neutral_sources, terra_6_1, partial("Monotone boundary matrix, two coupled directions including multiplicity, coherent Gram division and invertible spacelike calibration in the shared flat bulk.")).
+addresses(t8, interval_neutral_sources).
+addresses(t13, interval_neutral_sources).
+addresses(t18, interval_neutral_sources).
+
 claim(dynamical_wall_three_masses, no_go, proved, "Proposition 118.5", "For equal bulk masses, a potential of the wall matrix X that is a sum over its singular values has equal singular values at a global minimum if the function has one global minimum. Without bulk masses the loop of the lepton tower is of this kind, falls monotonically with each angle and is convex in the squared singular values. At a stationary point of the renormalizable potential of a (3,3bar) wall field with nonzero single-trace quartic the squared singular values take at most two values.").
 source(dynamical_wall_three_masses, 'results/118_third_lepton_moment.md', 'a-dynamical-wall-does-not-give-three-masses').
 depends(dynamical_wall_three_masses, lepton_tower_charge).
@@ -5707,12 +5764,12 @@ addresses(t13, gh44_current_projector).
 checked_by(gh44_current_projector, terra_6_1, partial("Positivity and row orthogonality for a pure tau null line, standard matter propagation and three-state vacuum bound.")).
 addresses(t18, gh44_current_projector).
 
-claim(gh44_graph_zero, proposition, conditional, "Proposition 44.5", "At the rank-two family point on the Koide cone the doubled Jordan action with a positive finite gap on the opposite graph is invertible. Its compressed zero has nonzero leakage.").
+claim(gh44_graph_zero, proposition, conditional, "Proposition 44.5", "On the signed cone the doubled Jordan action with gap tC, C positive definite, has exactly one positive crossing if abs(det H) < s cubed/2 and none otherwise. For a common gap the crossing is at most 0.281s.").
 source(gh44_graph_zero, 'results/issues/44.md', 'the-proposed-zero-on-the-space-of-matrices').
 depends(gh44_graph_zero, gh44_reflected_line).
 depends(gh44_graph_zero, hyp(gh44_graph_gap)).
 attempted_by(gh44_graph_zero, codex_gpt_6).
-checked_by(gh44_graph_zero, terra_6_1, by_hand).
+checked_by(gh44_graph_zero, terra_6_1, by_hand).  % Includes the full-cone inertia and scalar gap eigenvector, 1 Jan 2027.
 addresses(t16, gh44_graph_zero).
 
 claim(gh44_reflected_poles, theorem, conditional, "Proposition 44.6 and Theorem 44.7", "At exact one-zero pole Koide the common finite messenger requires 2 < r + 1/r - 2 < 12. For the same-sign input pair the signed quotient of the reflected pole roots strictly exceeds two thirds. An additive singlet response can read the original signs.").
@@ -5730,6 +5787,102 @@ attempted_by(gh44_kinetic_bound, codex_gpt_6).
 checked_by(gh44_kinetic_bound, terra_6_1, by_hand).
 addresses(t8, gh44_kinetic_bound).
 addresses(t18, gh44_kinetic_bound).
+
+hypothesis(gh44_six_poles, "Canonical three-active, three-sterile lepton module, nonzero right Majorana block, exactly one massless state, full universal doublet current and the first-order root on the same quadratic action at its Higgs background.").
+hypothesis(gh44_distinct_signs, "All five positive neutral masses are distinct, their relative currents are resolved and the neutral root commutes with the neutral Dirac operator.").
+hypothesis(gh44_width_window, "Two light positive poles and the zero, negligible masses in phase space, three heavier poles above M_Z, standard tree weak vertices, lepton universality and no other invisible channels.").
+hypothesis(gh44_radial, "Scale only the Dirac link by a common positive Higgs amplitude, with constant Majorana block and constant fermion metric. Allow any pointwise root towards zero amplitude.").
+hypothesis(gh44_reflected_rank, "The reflected amplitude has the rank of the neutral Dirac map up to independent unitary changes of frame. Charged pole roots are a common nonnegative nondecreasing function of absolute amplitude with nonincreasing ratio to the amplitude, vanishing at zero.").
+hypothesis(gh44_one_line, "Flat doublet bulk, diagonal charged singlet localizations, specified positive wall singular shape, one pure constant active neutral zero and its absolute weak residues into the three lowest charged poles.").
+claim(gh44_joint_current, theorem, conditional, "Theorem 44.9", "The active Takagi rows are a row isometry obeying two zero-block congruences, one weighted by masses and one by phased square roots. The conditions suffice by unitary completion.").
+source(gh44_joint_current, 'results/issues/44.md', 'joint-pole-and-current-reconstruction').
+depends(gh44_joint_current, hyp(gh44_root_pattern)).
+depends(gh44_joint_current, l52_lepton_line).
+attempted_by(gh44_joint_current, codex_gpt_6).
+checked_by(gh44_joint_current, terra_6_1, partial("Simultaneous Takagi form including real orthogonal changes at a repeated mass, and both active congruences.")).
+addresses(t16, gh44_joint_current).
+addresses(t18, gh44_joint_current).
+
+claim(gh44_neutral_signs, corollary, conditional, "Corollary 44.9a", "Five distinct positive masses and two labelled cross ratios of the resolved current lines determine the relative neutral root signs. A Vandermonde formula predicts every two-column minor of the neutral-current projector and its diagonal entries.").
+source(gh44_neutral_signs, 'results/issues/44.md', 'joint-pole-and-current-reconstruction').
+depends(gh44_neutral_signs, gh44_joint_current).
+depends(gh44_neutral_signs, hyp(gh44_six_poles)).
+depends(gh44_neutral_signs, hyp(gh44_distinct_signs)).
+attempted_by(gh44_neutral_signs, codex_gpt_6).
+checked_by(gh44_neutral_signs, terra_6_1, partial("Common plane, positive minors, real cross ratios from the determinant identity and three fixed projective points.")).
+prior_work(gh44_neutral_signs, partial, "Wang, Algebraic Geometry 5 (2018), section 2.1, p. 364, credits the construction of the lines on the intersection of two quadrics to Elkies. Xing 0902.2469 supplies the ordinary seesaw identity.").
+addresses(t16, gh44_neutral_signs).
+addresses(t18, gh44_neutral_signs).
+
+claim(gh44_light_width, theorem, conditional, "Theorem 44.10", "One squared light singular weight is at most one half. The invisible width is at most 9/4 in active units, approached by a degenerate family. LEP exceeds the registered ratio ceiling 4.5, also with a 10 percent allowance.").
+source(gh44_light_width, 'results/issues/44.md', 'a-width-bound-without-flavour-alignment').
+depends(gh44_light_width, gh44_joint_current).
+depends(gh44_light_width, gh44_neutral_rank).
+depends(gh44_light_width, hyp(gh44_six_poles)).
+depends(gh44_light_width, hyp(gh44_width_window)).
+attempted_by(gh44_light_width, codex_gpt_6).
+checked_by(gh44_light_width, terra_6_1, partial("Real intersection in the complex three-space, singular bound, tree normalization, degenerate construction and threshold extension. Registration 3f4432f precedes the comparison.")).
+addresses(t13, gh44_light_width).
+addresses(t18, gh44_light_width).
+
+claim(gh44_mixed_poles, example, conditional, "Example 44.11", "A light Dirac pair and one mixed active direction occupy four light Takagi columns. Two equal heavy poles of mass M attain the minimal heavy weight sqrt(m/M)/(1+sqrt(m/M)) for the single mixed row.").
+source(gh44_mixed_poles, 'results/issues/44.md', 'light-dirac-pairs-and-the-higgs-fluctuation').
+depends(gh44_mixed_poles, gh44_joint_current).
+depends(gh44_mixed_poles, hyp(gh44_six_poles)).
+attempted_by(gh44_mixed_poles, codex_gpt_6).
+checked_by(gh44_mixed_poles, terra_6_1, partial("Row normalization, both cancellations, heavy fraction and spacelike mass numerator.")).
+addresses(t18, gh44_mixed_poles).
+
+claim(gh44_persistent_root, theorem, conditional, "Theorem 44.12 and Corollary 44.12a", "With one zero and T nonzero, first-order roots along a sequence of Higgs amplitudes tending to zero exist exactly when rank N is two and N T dagger vanishes. The light sector has two Dirac pairs and one active zero.").
+source(gh44_persistent_root, 'results/issues/44.md', 'light-dirac-pairs-and-the-higgs-fluctuation').
+depends(gh44_persistent_root, gh44_joint_current).
+depends(gh44_persistent_root, gh44_neutral_rank).
+depends(gh44_persistent_root, hyp(gh44_six_poles)).
+depends(gh44_persistent_root, hyp(gh44_radial)).
+attempted_by(gh44_persistent_root, codex_gpt_6).
+checked_by(gh44_persistent_root, terra_6_1, partial("Light cluster dimensions, determinant orders, the 3/4 coefficient in the split pair, degeneracies and converse. Analytic continuation and the local triangle example.")).
+addresses(t16, gh44_persistent_root).
+addresses(t18, gh44_persistent_root).
+
+claim(gh44_compact_line, proposition, conditional, "Proposition 44.13", "A fixed zero on a marked magnetic eigenline leaves c=s(1+i b)/2 and signed quotient (3+b squared)/6. Both first-order links and sterile parity persist along this family. Noncommuting primitive marks give a massless column with three equal probabilities.").
+source(gh44_compact_line, 'results/issues/44.md', 'what-the-compact-family-selects').
+depends(gh44_compact_line, gh44_persistent_root).
+depends(gh44_compact_line, gh34_local_mirror).
+depends(gh44_compact_line, gh34_mirror_heat).
+depends(gh44_compact_line, colour_invariant_family_coupling).
+attempted_by(gh44_compact_line, codex_gpt_6).
+checked_by(gh44_compact_line, terra_6_1, partial("Marked rank family and derivative, scalar versus fermion metrics, transposition, harmonic parity and noncommuting magnetic marks.")).
+addresses(t8, gh44_compact_line).
+addresses(t16, gh44_compact_line).
+
+claim(gh44_hierarchy, proposition, conditional, "Proposition 44.14", "A reflected neutral zero bounds the largest charged pole root by twice the sum of the others, independently of flavour rotation. The observed charged hierarchy requires a correction of relative operator norm at least 0.15946 in the amplitude frame.").
+source(gh44_hierarchy, 'results/issues/44.md', 'a-charged-pole-bound-independent-of-the-rotation').
+depends(gh44_hierarchy, hyp(gh44_reflected_rank)).
+attempted_by(gh44_hierarchy, codex_gpt_6).
+checked_by(gh44_hierarchy, terra_6_1, partial("Triangle and transfer inequalities, singular-value perturbation and equal trace of the two linear maps under the pole-root comparison.")).
+addresses(t8, gh44_hierarchy).
+addresses(t13, gh44_hierarchy).
+
+claim(gh44_interval_line, theorem, conditional, "Theorem 44.15", "Given a wall shape, three light masses and the absolute residues into one flat neutral zero, a strict range condition fixes the common charged scale, singlet profiles and neutral-line probabilities. Higher charged poles and doublet fractions are independent tests.").
+source(gh44_interval_line, 'results/issues/44.md', 'an-interval-test-with-one-flat-neutral-line').
+depends(gh44_interval_line, hyp(interval_inverse_action)).
+depends(gh44_interval_line, hyp(gh44_one_line)).
+depends(gh44_interval_line, l12_secular).
+depends(gh44_interval_line, interval_charged_offsets).
+attempted_by(gh44_interval_line, codex_gpt_6).
+checked_by(gh44_interval_line, terra_6_1, partial("Wall units and norm, both signs of localization, partial-fraction bound through v=2, endpoint limits, monotone row equation and condition numbers.")).
+addresses(t8, gh44_interval_line).
+addresses(t18, gh44_interval_line).
+
+hypothesis(gh44_vector_modes, "Flat doublet bulk with one pure constant active zero, flat gauge kinetic term, Neumann condition at zero and Dirichlet or positive Robin stiffness at the other wall. No other currents or mode mixing. Same nonzero open chiral channel on both poles.").
+claim(gh44_vector_widths, proposition, conditional, "Proposition 44.16", "The lowest two charged vector masses determine the ratio of their tree partial widths into the same charged state and one flat neutral zero, given that charged mass. The singlet profiles and the charged wall cancel.").
+source(gh44_vector_widths, 'results/issues/44.md', 'two-charged-vector-poles').
+depends(gh44_vector_widths, hyp(gh44_vector_modes)).
+depends(gh44_vector_widths, l12_secular).
+attempted_by(gh44_vector_widths, codex_gpt_6).
+checked_by(gh44_vector_widths, terra_6_1, partial("Wronskian, normalizations, chiral phase-space factor, Robin inversion and the Dirichlet limit.")).
+addresses(t4, gh44_vector_widths).
+addresses(t18, gh44_vector_widths).
 
 %% Transport of interval and disc spinors.
 hypothesis(gh35_product, "The static reflected particle Hamiltonian of Theorem 35.2, a parallel real diagonal link, periodic spatial box and two prescribed lengths. The three growing bands use ell=Rh and d=Rh squared.").

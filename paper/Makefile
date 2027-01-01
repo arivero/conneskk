@@ -8,7 +8,10 @@ LECTURE_PDFS = $(LECTURES:%=%.pdf) $(LECTURES:%=%_mobile.pdf)
 LECTURE_PLOTS = $(addprefix plots/lecture-,worldsheet.pdf circle-spectrum.pdf interval-window.pdf fibre-winding.pdf m-circle.pdf phase-torus.pdf)
 SUMMER_PLOTS = $(addprefix plots/summer-,window.pdf shared-circle.pdf running.pdf soft-mode.pdf)
 .PHONY: all lecture supplement supplements html docs clean
-all: $(PAPERS:%=%.pdf) $(PAPERS:%=%_mobile.pdf) $(LECTURE_PDFS) ../docs/magnetic_period_response.pdf ../docs/interval_leptoquark_current.pdf ../docs/hopf_angular_current.pdf ../docs/reflected_photon.pdf ../docs/minkowski_aspect.pdf
+all: $(PAPERS:%=%.pdf) $(PAPERS:%=%_mobile.pdf) $(LECTURE_PDFS) ../docs/magnetic_period_response.pdf ../docs/interval_leptoquark_current.pdf ../docs/hopf_angular_current.pdf ../docs/reflected_photon.pdf ../docs/minkowski_aspect.pdf ../docs/lepton_current_moments.pdf
+
+../docs/lepton_current_moments.pdf: ../results/118_third_lepton_moment.md ../tools/issue_pdfs.py
+	python3 -I ../tools/issue_pdfs.py 118
 
 ../docs/magnetic_period_response.pdf: ../results/110_quark_sources_and_the_magnetic_period.md
 	pandoc $< --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=22mm -V colorlinks=true -o $@

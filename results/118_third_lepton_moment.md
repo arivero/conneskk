@@ -1,6 +1,6 @@
 # The third charged-lepton moment and the currents that read it
 
-This is a calculation on the interval of [lemma 12](../lemmas/12_boundary_yukawa_interval.md) with three copies of the [lepton module of Proposition 52.1](../lemmas/52_lepton_generation_three_views.md#statements). It answers [issue 37](https://github.com/arivero/conneskk/issues/37). The family background consists of bulk masses and of a boundary Yukawa matrix $X$. We ask which currents see the third moment $p_3=\sum_km_k^6$ of the charged-lepton masses when the connector and the complete tower are included. The connector does not contribute. The charged weak current and the Thomson charge read $p_3$ with coefficients that the length $l$ of the interval fixes. The value of $p_3$ remains an input of the background. Proposition 118.6 carries the relation from the interval to every compact member with three equal families. Proposition 118.7 gives it for the weak residues on the weak sphere of the parent of [94](94_spin_hopf_trajectory_and_its_charge_lift.md), at leading order near the round point.
+This is a calculation on the interval of [lemma 12](../lemmas/12_boundary_yukawa_interval.md) with three copies of the [lepton module of Proposition 52.1](../lemmas/52_lepton_generation_three_views.md#statements). It answers [issue 37](https://github.com/arivero/conneskk/issues/37). The family background consists of bulk masses and of a boundary Yukawa matrix $X$. We ask which currents see the third moment $p_3=\sum_km_k^6$ of the charged-lepton masses when the connector and the complete tower are included. The connector does not contribute. The charged weak current and the Thomson charge read $p_3$ with coefficients that the length $l$ of the interval fixes. The value of $p_3$ remains an input of the background. Proposition 118.6 carries the relation from the interval to every compact member with three equal families. Proposition 118.7 gives it for the weak residues on the weak sphere of the parent of [94](94_spin_hopf_trajectory_and_its_charge_lift.md), at leading order near the round point. The [inverse in 118.8](#inverting-the-wall-from-two-weak-current-moments) determines the wall matrix up to right basis from two full matrix moments on the flat doublet interval. Proposition 118.9 gives a separate measurement using the excited poles, and 118.10 permits a known nonconstant weak profile. With three calibrated sources and a known doublet bulk, [118.11](#two-spacelike-current-measurements) uses two spacelike transfers and finds the active zero space from one. [118.12](#calibration-by-the-light-neutral-states) obtains the sources from the light neutral currents.
 
 ## The projected trace
 
@@ -184,6 +184,235 @@ $$
 
 **Family currents.** For equal bulk masses of the three doublets and of the three singlets every neutral current is diagonal in the mass basis, and $W^\dagger W$ is a function of the squared mass matrix. The background supplies no separate family projector, and the [alignment test](https://github.com/arivero/physres2/blob/792dd2d546d278e4fee17b8cd69cafa67c77da15/results/porter-currents/README.md) gives no signal. For unequal bulk masses $W^\dagger W$ has off-diagonal entries in the mass basis generically, and the test applies.
 
+## Inverting the wall from two weak-current moments
+
+This calculation for [question 44](https://github.com/arivero/conneskk/issues/44) allows unequal singlet localization in the interval of [Lemma 12](../lemmas/12_boundary_yukawa_interval.md). The measured charged masses alone can absorb a change of the wall into the profiles. We ask whether independent current data remove that freedom. The input to determine is the wall Gram matrix $XX^\dagger$, before any localization factors.
+
+Keep $l$ known, use the unit coordinate $v=x/l$, set $M_Q=0$, and use the square invertible wall $X$ and a constant Hermitian singlet bulk matrix $C=lM_U$. A unitary change of the right basis makes $C$ diagonal. There are no further kinetic terms, bulk mixings or boundary interactions. With normalized flat neutrino and $W$ profiles as in 118.3, the charged current of each charged Dirac level in units of $g/\sqrt2$ is the column $w_n=\int_0^1 Q_{L,n}(v)\,dv$. Here each chirality has total norm one in the unit coordinate. Write $u_n=m_n l>0$, summing each Dirac level once, including all heavy levels and multiplicities. Equivalently one can use an independently calibrated constant doublet probe in the same Hilbert space.
+
+**Theorem 118.8.** The two Hermitian matrices
+$$
+ A=\sum_n \frac{w_nw_n^\dagger}{u_n^2},\qquad
+ B=\sum_n \frac{w_nw_n^\dagger}{u_n^4}
+$$
+determine $C,X$ uniquely up to a change of the right family basis. No alignment of $X^\dagger X$ and $C$ is required. The exact range of $(A,B)$ in this model is
+$$
+ K_0=A-I/3>0,\qquad K_1=B-A^2-I/45>0 .
+$$
+Thus the third **inverse** moment and the tower term of the Thomson charge in 118.2 are fixed by these two matrices. This third inverse moment differs from the positive light-mass moment $p_3$ of 118.1.
+
+**Proof.** Put $g(x)=\sqrt{x}\coth\sqrt{x}$ with $g(0)=1$. For real $x<0$ above $-\pi^2$ use $\sqrt{-x}\cot\sqrt{-x}$. Let
+$$
+ b(c,y)=g(c^2-y)-c=b_0(c)-y b_1(c)-y^2 b_2(c)+O(y^3),
+ \qquad h(c)=b_1(c)/b_0(c).
+$$
+Here $b_0(c)=2c/(e^{2c}-1)$, $b_1(c)=g'(c^2)$ and $b_2(c)=-g''(c^2)/2$. The values at zero are $1,1/3,1/45$ respectively.
+
+Consider the right-handed square of the dimensionless interval operator. By 118.3, $Q_{R,n}(1)=u_n w_n$. Its Green matrix at the coupled wall, on the $Q_R$ entries, is
+$$
+ \mathcal G(y)=\sum_n\frac{u_n^2 w_n w_n^\dagger}{u_n^2-y}.
+$$
+Completeness on the left gives $\sum_n w_nw_n^\dagger=I$, so this is analytic near zero with absolutely converging moments. Invertibility of $X$ excludes a zero by 12.2.
+
+For a prescribed boundary value $q=Q_R(1)$, the right-handed singlet has $U_R(1)=X^{-1}q$. At the free end $Q_R(0)=0$ and $(\partial_v+C)U_R(0)=0$. The normal derivative at 1 for the doublet is $\sqrt y\cot\sqrt y\,q$. On an eigenline of $C$ the singlet solution is proportional to $\cosh(zv)-c\sinh(zv)/z$ with $z^2=c^2-y$. The value of $(\partial_v+c)U_R$ at 1 is $-y U_R(1)/b(c,y)$. The boundary term of the squared form, paired with a test value $\delta q$, is the doublet derivative plus the singlet derivative multiplied by $X^{-\dagger}=(X^\dagger)^{-1}$. Inverting this boundary relation therefore gives
+$$
+ \mathcal G(y)^{-1}=\sqrt y\cot\sqrt y\,I
+                   -y X^{-\dagger} b(C,y)^{-1}X^{-1}.            \tag{10}
+$$
+This is the graph version of a Dirichlet-to-Neumann calculation. See [Clark et al., §4](https://arxiv.org/abs/1204.3314) for boundary data maps and [Puyda, Theorems 3.2–3.3](https://arxiv.org/pdf/1307.7491#page=8) for recovery using a complete Dirac spectral sequence. Here the coefficients of the bulk equations are constant and the family of boundary conditions is specified. The two-moment assertion uses those restrictions. Equation (10) holds at regular points and elsewhere by meromorphic continuation.
+
+Use $\sqrt y\cot\sqrt y=1-y/3-y^2/45-2y^3/945+O(y^4)$ and $\mathcal G=I+yA+y^2 B+y^3 D+\cdots$. Comparing powers in (10) gives
+$$
+ \begin{aligned}
+ K_0 &= X^{-\dagger} b_0(C)^{-1} X^{-1},\\
+ K_1 &= X^{-\dagger} b_0(C)^{-1} h(C) X^{-1},\\
+ K_2 &= D-AB-BA+A^3-2I/945\\
+     &= X^{-\dagger} b_0(C)^{-1}
+                  [h(C)^2+b_2(C)/b_0(C)] X^{-1}.
+ \end{aligned}                                                    \tag{11}
+$$
+Both product orders matter.
+
+The map $h$ is strictly increasing from zero to infinity. In fact $b_1=\int_0^1[\sinh(cv)/\sinh c]^2\,dv$ by direct integration. For $c<0$ it increases while $b_0$ decreases, by the partial-fraction expansion of $g$ in 12.4. For $c>0$ the logarithmic derivative of the integrand is $2[v\coth(cv)-\coth c]\ge2[1/c-\coth c]$. Subtracting $(\log b_0)'=1/c-1-\coth c$ leaves at least $1+1/c-\coth c>0$. At zero use the continuous series. The limits follow from $b_1\sim1/(2|c|)$ at either end and the formula for $b_0$.
+
+Diagonalize the positive matrix $H=K_0^{-1/2}K_1K_0^{-1/2}=V\operatorname{diag}(h_i)V^\dagger$. Then
+$$
+ c_i=h^{-1}(h_i),\qquad C=\operatorname{diag}(c_i),\qquad
+ X=K_0^{-1/2}V b_0(C)^{-1/2}.                                   \tag{12}
+$$
+Indeed $K_0^{-1/2}X^{-\dagger}b_0(C)^{-1/2}$ is unitary by (11), and diagonalizes $H$. Column phases, permutations and changes of frame in a repeated eigenspace give the right basis freedom. Conversely (12) supplies an admissible interval for every positive $K_0,K_1$ and reproduces the input by (11). The last line of (11) then gives the held-out matrix $D$. $\square$
+
+**A check on a mixed wall.** The [frozen calibration](https://github.com/arivero/conneskk/blob/96629673fb427381621ebf392ae2797a651117a0/STRATEGY.md#registered-predictions) used $C=\operatorname{diag}(-1,0,3/2)$ and
+$$
+ X=\begin{pmatrix}1&i/3&0\\0&2/3&1/4\\1/5&0&3/4\end{pmatrix}.
+$$
+For an independent position-space calculation apply the inverse Dirac operator successively to the constant source $(I,0)$ on the left. The Gram matrices of the first, second and third iterates give $A,B,D$. For the first iterate one has $Q_R(v)=vI$, $U_R(v)=e^{C(1-v)}X^{-1}$. For a right source $(q,u)$ the next left solution has
+$$
+ U_L(v)=-\int_0^v e^{C(v-z)}u(z)\,dz,\qquad
+ Q_L(v)=-X^{-\dagger}U_L(1)+\int_v^1 q(z)\,dz .
+$$
+For a left source $(q,u)$ the right solution has $Q_R(v)=\int_0^v q(z)\,dz$ and
+$$
+ U_R(v)=e^{C(1-v)}X^{-1} Q_R(1)-\int_v^1 e^{C(z-v)}u(z)\,dz.
+$$
+The [Python calculation](../paper/interval_current_inverse.py) uses 32-point Gauss–Legendre integration for the two inputs. The inverse predicts $\operatorname{tr}D=2539.20141612$. The subsequent evaluation of the third iterate at 48 points gave $2539.201416119803$, with relative Frobenius error $6.8\times10^{-15}$ for the whole matrix against the registered tolerance $10^{-9}$. This is an internal check in the interval, with no experimental data. OpenAI Codex derived the inverse on 1 January 2027. GPT-6.1 Terra checked the boundary graph, coefficients and monotonicity independently and ran the comparison.
+
+**Visibility.** These are two matrix moments of the complete current with known absolute normalization. Three light masses or an uncalibrated sum of rates do not provide them. A constant unitary change of doublet frame conjugates the whole reconstruction. An uncoupled singlet can be invisible when the wall is singular. Extra boundary kinetic terms would change (10). The conclusion fixes the singular spectrum of $X$ and all visible residues. The signs of a putative charged root still need a phase reference as in [44.1](issues/44.md#the-charged-trace-and-the-allowed-fields). The case of only one accessible flat neutral direction is treated in [44.15](issues/44.md#an-interval-test-with-one-flat-neutral-line).
+
+**Proposition 118.9 (reading the wall in the excited poles).** In the same interval, even for noncommuting $C$ and $X^\dagger X$, let $\sigma_i>0$ denote the singular values of $X$. The high-frequency groups of charged poles in units of $1/l$ are
+$$
+ u_{n,i,\pm}=n\pi\pm\theta_i+O(1/n),\qquad \tan\theta_i=\sigma_i .
+                                                               \tag{13}
+$$
+A finite bound uses $c_*=\|C\|$, $k=\sqrt{u^2-c_*^2}$ for $u>c_*$. Every such pole satisfies
+$$
+ \min_i\left|\sin^2 u-\frac{\sigma_i^2}{1+\sigma_i^2}\right|
+ \le\sqrt{\epsilon_S^2+\epsilon_Y^2},\qquad
+ \epsilon_S=\frac{c_*^2}{u+k}\left(1+\frac1k\right),\quad
+ \epsilon_Y=\frac{c_*^2}{u+k}+\frac{c_*}{k}.
+$$
+
+**Proof.** Write $Z^2=C^2-u^2I$, $S(v)=\sinh(Zv)/Z$, $Y(v)=\cosh(Zv)-CS(v)$. The free-end solutions have components $(Q_L,Q_R)=(a\cos(uv),a\sin(uv))$ and $(U_L,U_R)=(u S(v)b,-Y(v)b)$ for constant columns $a,b$. The coupled boundary equations give
+$$
+ \det\left[u\sin u\,S(1)-\cos u\,X^\dagger X Y(1)\right]=0 .
+$$
+Eliminate $a$ where $\sin u\ne0$ and use the analytic identity of determinants elsewhere. In particular no commutation of $X^\dagger X$ and $Y$ was used. Each bulk wave number $k_i=\sqrt{u^2-c_i^2}$ differs from $u$ by at most $c_*^2/(u+k)$. The sine and cosine estimates therefore bound $\|uS(1)-I\sin u\|$ and $\|Y(1)-I\cos u\|$ by the two errors above. Multiply the characteristic matrix on the left by $(I+X^\dagger X)^{-1}$. Its leading term is
+$$
+ \sin^2u\,I-X^\dagger X(I+X^\dagger X)^{-1}.
+$$
+Each of the two left multipliers on the errors is a contraction. The triangle inequality and Cauchy–Schwarz bound the error by the displayed square root. A null vector of the full matrix now gives the bound.
+
+For $u=n\pi+v$ on a compact complex $v$-set the same leading matrix has error $O(1/n)$ by expanding $k_i$ uniformly. On disjoint small circles around the distinct limiting phases the leading matrix is invertible. The argument principle applied to the determinant gives the same number of roots with multiplicity inside each circle for large $n$. These boundary roots are real by self-adjointness, and the real bound gives $O(1/n)$ in the phase since $\sin(2\theta_i)\ne0$. At zero bulk masses (13) is exact as in 118.3. $\square$
+
+## A calibrated nonconstant probe
+
+**Corollary 118.10.** Replace the constant current in 118.8 by any known nonzero real profile $f\in L^2[0,1]$ common to the three sources. Let $A_f,B_f$ be the first two inverse moments with $w_n(f)=\int_0^1 f Q_{L,n}\,dv$. Write
+$$
+ F(v)=\int_0^v f(s)\,ds,\qquad d=F(1),\qquad J(v)=\int_v^1 F(s)\,ds .
+$$
+For $d\ne0$ the same wall and localization inverse applies, using
+$$
+ \begin{aligned}
+ A_f &= I\int_0^1 F^2\,dv+d^2 K_0,\\
+ B_f &= I\int_0^1 J^2\,dv+2d K_0\int_0^1 J\,dv+d^2(K_0^2+K_1).
+ \end{aligned}                                                    \tag{14}
+$$
+
+**Proof.** The first right iterate in the position-space calculation above is $(F(v)I,d e^{C(1-v)}X^{-1})$. The second left iterate is
+$$
+ \left(J(v)I+d K_0,\ -d e^C\frac{\sinh(Cv)}{C}X^{-1}\right).
+$$
+The continuous value of the quotient at zero is $v$. The squared singlet norm in the second iterate is $d^2 K_1$ by the integral for $b_1$. Taking the two Gram matrices proves (14).
+
+If $d=0$ the first two moments depend only on $f$. In this case the inverse square maps $(fI,0)$ to $((Tf)I,0)$ for $T=(-\partial_v^2)^{-1}$ with Neumann condition at 0 and Dirichlet at 1, since $Tf=J$. Hence the moment of order $n+2$ on $f$ equals that of order $n$ on $Tf$. Take the first $j$ with $\int T^j f\ne0$. Such $j$ exists since $T$ is self-adjoint and $T^j 1$ is a polynomial of degree $j$ in $v^2$ with leading coefficient $(-1)^j/(2j)!$. These polynomials span a dense subspace. Orders $2j+1$ and $2j+2$ on the original probe now give (14) for the known unnormalized $T^j f$. $\square$
+
+**Finite resolution.** For a normalized probe and a measured list, let $D_{\rm miss}=I-\sum_{\rm list} w_n(f)w_n(f)^\dagger$. If every omitted $u_n\ge U>0$, the unmeasured contribution to the inverse moment of order $k$ lies between zero and $D_{\rm miss}/U^{2k}$ in positive matrix order. This follows term by term. The total for an unnormalized probe starts at $\|f\|^2 I$. These bounds apply before inversion. Small mean and a nearly singular $K_0$ amplify errors.
+
+For the broken generator with [boundary conditions of 22.8](../lemmas/22_dirac_operator_as_boundary_condition.md#the-gauge-sector-and-the-10---9-family), let $k_j=(j+1/2)\pi$ and $f_j(v)=\sqrt2\cos(k_jv)$. Direct integration in (14) gives
+$$
+ k_j^2 A_{f_j}=I+2K_0,\qquad
+ k_j^2 B_{f_j}=2(K_0^2+K_1)+(I+4K_0)/k_j^2 .
+$$
+Thus the first inverse moment of the first excited weak probe is one ninth of the ground probe's, for every singlet localization and invertible wall in 118.8. The projected identity survives with just one common flat neutral line. A [partial-width test on that line](issues/44.md#two-charged-vector-poles) needs no sum over the charged tower.
+
+## Two spacelike current measurements
+
+We can replace the complete spectral sums by two values of a matrix response. The inputs needed in this version are the calibrated sources and the doublet bulk operator. Keep the boundary conditions, length and kinetic terms of [12.1](../lemmas/12_boundary_yukawa_interval.md). Allow even a known continuously differentiable Hermitian doublet mass $M(v)$ in interval units. Such a bounded addition to the Dirac operator leaves its self-adjoint domain unchanged. Vary the constant Hermitian singlet mass $C$ and the wall $X$. There is no Majorana term on the probed links.
+
+Write $\Phi(v)$ for three known doublet sources in columns, with zero singlet component. At positive $t=-l^2p^2$ the observable is the coefficient of the chiral momentum numerator in tree exchange, in dimensionless units,
+$$
+ \Pi(t)=\Phi^\dagger[(lD_X)^2_L+t]^{-1}\Phi
+       =\sum_n\frac{w_n w_n^\dagger}{u_n^2+t},\qquad
+ w_n=\int_0^1\Phi(v)^\dagger Q_{L,n}(v)\,dv .
+$$
+Here the square is restricted to the left sector and the operator notation includes integration. Each normalized left mode enters once, including any left zero. The transfer requires absolute matrix amplitudes, including their interference, with contact and other exchange terms separated. An inclusive rate need not give this information.
+
+Set $L=\partial_v-M(v)$ and let $D_t$ solve
+$$
+ (L^\dagger L+t)D_t=0,\qquad (LD_t)(0)=0,\qquad D_t(1)=I .
+$$
+Use the known matrices $P_t=(LD_t)(1)$ and $K_t=\int_0^1D_t^\dagger\Phi\,dv$. Write $\Pi_D(t)$ for the response of the doublet alone with $(LQ)(0)=0$ and $Q(1)=0$. These three calibrations are independent of $C,X$. For $M=0$, $D_t(v)=I\cosh(\sqrt t\,v)/\cosh\sqrt t$ and $P_t=\sqrt t\tanh\sqrt t\,I$.
+
+**Theorem 118.11.** Choose any $0<t_1<t_2$ with both $K_{t_j}$ invertible. Define
+$$
+ B_t=K_t[\Pi(t)-\Pi_D(t)]^{-1}K_t^\dagger-P_t .
+$$
+For an invertible three by three wall the two responses determine $C,X$ uniquely up to right basis and predict the entire response at a third transfer. The exact range is
+$$
+ \Pi(t_j)-\Pi_D(t_j)>0,\qquad
+ 0<B_{t_1}<B_{t_2}< (t_2/t_1)B_{t_1} .                    \tag{15}
+$$
+With a singular wall, one such transfer already recovers the left zero space. Two suffice on the coupled subspace if $C$ preserves $\ker X$.
+
+**Proof.** This is a boundary resolvent calculation. Compare [Behrndt, Malamud and Neidhardt, (2.6)](https://arxiv.org/pdf/math-ph/0604013#page=6) for the extension formula. In the present graph, let $q$ denote the doublet value at 1. The left singlet solves the homogeneous equation with values zero at 0 and $-X^\dagger q$ at 1. Its outward derivative minus $C$ times its value at 1 is $-b_t(C)X^\dagger q$, where
+$$
+ b_t(c)=g(c^2+t)-c,\qquad g(z)=\sqrt z\coth\sqrt z .
+$$
+Applying the right boundary condition to the Dirac image gives $(LQ)(1)=-X b_t(C)X^\dagger q$. Write $Q=Q_D+D_t q$ with $Q_D$ the solution for source $\Phi$ and vanishing value at 1. Integration against $D_t$ gives $(LQ_D)(1)=-K_t$. Also $P_t$ is positive definite by integrating the homogeneous equation, with form $\int_0^1(|LD_t a|^2+t|D_t a|^2)\,dv$ on $a$. Consequently
+$$
+ \Pi(t)-\Pi_D(t)
+ =K_t^\dagger[P_t+X b_t(C) X^\dagger]^{-1}K_t,\qquad
+ B_t=X b_t(C)X^\dagger .                                    \tag{16}
+$$
+
+The ratio $r(c)=b_{t_2}(c)/b_{t_1}(c)$ increases strictly from $1$ to $t_2/t_1$ on the whole real axis. Indeed
+$$
+ b_t(c)=b_0(c)+\int_0^t g'(c^2+s)\,ds .
+$$
+For $c\le0$ the denominator decreases with $c$ while the difference $b_{t_2}-b_{t_1}$ is positive and nondecreasing. For $c>0$ the partial fractions in 12.4 give
+$$
+ g'(z)=2\sum_{n\ge1}\frac{n^2\pi^2}{(z+n^2\pi^2)^2}.
+$$
+Each summand is log convex in $z$, so the sum is log convex by Hölder's inequality. Thus $\partial_c\log g'(c^2+s)$ is nondecreasing in $s$. Even its initial value is strictly above $\partial_c\log b_0(c)$ by the logarithmic derivative estimate in 118.8. The derivative $\partial_c\log b_t$ is the weighted mean of these derivatives with the positive initial weight $b_0$ and density $g'(c^2+s)$. Extending the integration strictly raises that mean. Finally $b_t(c)\sim2|c|$ at negative infinity and $b_t(c)\sim t/(2c)$ at positive infinity for fixed $t>0$.
+
+Write $B_1=B_{t_1}, B_2=B_{t_2}$. Diagonalize
+$$
+ B_1^{-1/2}B_2B_1^{-1/2}=V\operatorname{diag}(r_i)V^\dagger .
+$$
+In a singlet eigenbasis the inverse is
+$$
+ C=\operatorname{diag}(r^{-1}(r_i)),\qquad
+ X=B_1^{1/2}V b_{t_1}(C)^{-1/2}.
+$$
+This follows since $B_1^{-1/2}X b_{t_1}(C)^{1/2}$ is unitary. The strict range of $r$ proves necessity and sufficiency of (15), also for repeated eigenvalues. Substitution in (16) gives the third response without a new coefficient.
+
+For any rank, $\ker B_t=\ker X^\dagger$ since $b_t(C)>0$. The left zero modes are exactly $(D_0(v)a,0)$ with $a$ in this kernel. Indeed $LD_0=0$ and the singlet zero with vanishing initial value is identically zero. If $C$ preserves $\ker X$, restrict the two congruences to the orthogonal complements of the two kernels and apply the invertible result. The uncoupled singlet masses drop out. $\square$
+
+For a one-dimensional kernel take any nonzero $a\in\ker B_t$. The physical projector is the outer product of $D_0a$ divided by its integrated squared norm. This supplies a direct test of the [reflected line in 44.3](issues/44.md#the-zero-and-the-reflected-line) in calibrated coordinates even for unequal doublet profiles. Only the singular data and the left frame of the wall are fixed. A right reference is still needed for a signed charged block. The test assumes three independent sources. With just one flat neutral line, [44.15](issues/44.md#an-interval-test-with-one-flat-neutral-line) instead uses a specified wall shape.
+
+There is a concrete calibration when all three zero profiles of an auxiliary uncoupled doublet current are available. Let $G=\int_0^1D_0^\dagger D_0\,dv$ and take $\Phi=f D_0 G^{-1/2}$ with $f$ the positive ground vector profile in [44.16](issues/44.md#two-charged-vector-poles). Then $K_0 G^{1/2}=\int_0^1 f D_0^\dagger D_0\,dv>0$ because the first-order evolution $D_0$ is invertible pointwise. Two sufficiently small positive transfers work by continuity. In this paragraph $K_0$ denotes $K_t$ at zero. The physical single-zero problem by itself supplies only one of these directions.
+
+## Calibration by the light neutral states
+
+**Corollary 118.12.** The three sources in 118.11 can come from the physical weak vertices even with only one active zero. Take the flat doublet bulk of 118.8. On the same doublet use a neutral Dirac wall $N$ of rank two and a constant Hermitian neutral singlet mass $C_\nu$. Allow a sterile spectator if completely decoupled. There is no Majorana mixing in the coupled sector. These hypotheses implement the active mass pattern of [44.12](issues/44.md#light-dirac-pairs-and-the-higgs-fluctuation) on the interval. We assume known ground weak profiles $f_W,f_Z$ positive in the interior, as for the broken generators of [22.8](../lemmas/22_dirac_operator_as_boundary_condition.md#the-gauge-sector-and-the-10---9-family), canonical bulk vertices, and weakly neutral singlet neutrinos.
+
+The three lowest active neutral masses and their normalized left neutral-current matrix determine the charged sources up to one common doublet basis. For every $t>0$ the calibration is invertible. Thus two charged exchange matrices in these external states determine an invertible charged wall and its constant singlet localization up to family bases. The charged pole masses can all be held out.
+
+**Proof.** In units $1/l$ there is one active zero $n_0=0$ and exactly two positive neutral Dirac masses $n_1,n_2$ below $\pi/2$, counting multiplicity. Indeed their left doublet profiles are $a_i\cos(n_i v)$ and the equation at $y=n_i^2$ is
+$$
+ \left[N\{g(C_\nu^2-yI)-C_\nu\}N^\dagger
+       -\sqrt y\tan\sqrt y\, I\right]a_i=0 .
+$$
+This follows by eliminating the singlet as in (16) at negative transfer, or by 12.4. The singlet Dirichlet solution is regular throughout the window. At zero this matrix is positive of rank two. It decreases strictly in matrix order and tends to negative infinity on every line. The positive roots have $a_i\in\operatorname{ran}N$, orthogonal to the pure active $a_0$. Distinct roots cannot share a line by strict decrease. At a repeated root a basis of the two-dimensional kernel works by 12.4. Hence $A=(a_0,a_1,a_2)$ is invertible.
+
+Normalize each full left mode to one and strip the common neutral charge from the measured left vertex $Z_{ij}$. Then
+$$
+ (A^\dagger A)_{ij}
+ =\frac{Z_{ij}}{\int_0^1 f_Z(v)\cos(n_i v)\cos(n_j v)\,dv}.
+$$
+Every denominator is positive. In particular $Z_{0i}=0$ for $i>0$ and $Z_{00}=\int_0^1 f_Z$. Equivalently a complete sum over the charged intermediate states gives the same Gram matrix by replacing $Z$ with the sum of charged residue matrices and $f_Z$ with $f_W^2$, by completeness. Choose $A$ to be the positive square root of the reconstructed Gram matrix. This fixes a permissible doublet basis since the doublet bulk mass vanishes.
+
+Now $\Phi(v)=f_W(v)A\operatorname{diag}(\cos(n_i v))$. Thus $K_t$ is $A$ times a diagonal matrix with entries
+$$
+ \int_0^1\frac{\cosh(\sqrt t\,v)}{\cosh\sqrt t}
+                f_W(v)\cos(n_i v)\,dv>0 .
+$$
+Apply 118.11 in this frame. $\square$
+
+The inputs are coherent matrix elements in the same conventions for each external state. A sum over unresolved neutrinos loses those data. In this reconstruction one can compare the active projector $a_0a_0^\dagger$ to each recovered charged wall projector of $XX^\dagger$, as well as testing the [two singular-value ratios of 44.15](issues/44.md#an-interval-test-with-one-flat-neutral-line). Unequal singlet masses can change the charged pole projectors. The signs of a right-handed charged transition still require the independent reference of 44.1.
+
+OpenAI Codex derived 118.9–12 on 1 January 2027. GPT-6.1 Terra independently checked the pole estimates, profile recursion, boundary signs, monotonicity, the singular-wall restriction and the neutral-state calibration.
+
 ## Novelty and exit
 
 | Result | Novelty judgment |
@@ -202,7 +431,7 @@ Can a charged-lepton spectral moment be derived from the connector and the norma
 * **Its value: no.** The connector drops out of the projected trace exactly (118.1). For equal families and one link the currents are functions of the three masses for every family matrix, so they read the moment and do not constrain it (118.6).
 * **Its variation: yes.** At fixed lower moments the change of $p_3$ is tied to the weak residues and to the Thomson charge, by (5) on the interval, by (7) on every compact member with equal families, and by (9) with an exact coefficient on the round weak sphere.
 
-The first statement concerns the two sources that the ticket names and the backgrounds examined. It is no general theorem against a derivation of the value.
+The first statement concerns the original equal-family data and light observables. With unequal singlet localization and complete inverse spectral moments as additional inputs, 118.8 reconstructs the wall and the light masses. This inverse does not explain the values of those inputs.
 
 **Exit:** reached. The relation between the variation of the third moment and a current residue is delivered, and the value is not derived.
 
