@@ -84,3 +84,13 @@ The live tree includes the Python spectrum and fit programs, website and documen
 - JSON check records and figures: `historical/corpus/research_checks_knowledge.md` §7 and text descriptions in place of the figures;
 - the LaTeX paper `connes_kk_9_10_11_mobile.tex`: a condensation of `historical/corpus/connes_kk_research_state.md`, into which its unique sentences and references were merged;
 - conversion and duplicate-finding tools: `git show 24bb2c6:tools/pdf2ascii.py`, `git show 24bb2c6:tools/find_duplicates.py`.
+
+## License
+
+Text, figures, PDFs and data: CC BY 4.0 (LICENSE). Code, including
+scripts, Lean and code blocks: MIT (LICENSE-CODE). Third-party material
+keeps its own terms and is not covered. Please credit Alejandro Rivero
+and link the commit used.
+
+For CC BY 4.0, citing this repository alone is sufficient attribution to
+Alejandro Rivero. A separate name credit and commit link are optional.
