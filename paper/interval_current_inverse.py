@@ -2,6 +2,8 @@
 
 python3 -I paper/interval_current_inverse.py             # two calibration moments
 python3 -I paper/interval_current_inverse.py --compare   # also test the third
+python3 -I paper/interval_current_inverse.py --spacelike # use two nonzero transfers
+python3 -I paper/interval_current_inverse.py --spacelike --compare
 
 The inverse accepts only normalized matrix moments. The position-space
 calculation uses the original first-order equations and wall conditions.
@@ -10,6 +12,8 @@ calculation uses the original first-order equations and wall conditions.
 import argparse
 import numpy as np
 from numpy.polynomial.legendre import leggauss
+from scipy.integrate import solve_ivp
+from scipy.linalg import eigh
 from scipy.optimize import brentq
 
 # A non-real, nondiagonal wall and three different singlet localizations.
@@ -112,10 +116,111 @@ def interval_moments(wall, bulk, count, order=32):
         yield gram(right(pair))
 
 
+def propagate(t, mass, initial, slope, source):
+    """Integrate left value, (derivative - mass) flux and source overlap."""
+    shape = (3, *initial.shape)
+    start = np.stack((initial, slope, np.zeros_like(initial))).astype(complex)
+
+    def equation(v, state):
+        y, flux, _ = state.reshape(shape)
+        m = mass(v)
+        f = np.sqrt(2)*np.cos(np.pi*v/2)
+        return np.stack((m@y + flux, t*y - m@flux - f*source, f*y)).ravel()
+
+    result = solve_ivp(equation, (0., 1.), start.ravel(), method="DOP853",
+                       rtol=2.e-13, atol=2.e-14)
+    if not result.success:
+        raise RuntimeError(result.message)
+    return result.y[:, -1].reshape(shape)
+
+
+def doublet(t):
+    """Three homogeneous columns and three driven columns on the known bulk."""
+    def mass(v):
+        return np.diag([-.4, .15, .65]) + v*np.array(
+            [[0, .3j, 0], [-.3j, 0, .25], [0, .25, 0]])
+    eye = np.eye(3)
+    zero = np.zeros_like(eye)
+    return propagate(t, mass, np.hstack((eye, zero)), np.zeros((3, 6)),
+                     np.hstack((zero, eye)))
+
+
+def shoot(t, wall, bulk):
+    """Direct response from the two coupled boundary equations of 12.1."""
+    q, p, j = doublet(t)
+    eye = np.eye(3)
+    zero = np.zeros_like(eye)
+    u, s, _ = propagate(t, lambda v: np.diag(bulk), zero, eye, zero)
+    # Unknowns are the initial doublet value and initial singlet flux.
+    system = np.block([[p[:, :3], -wall@s], [adjoint(wall)@q[:, :3], u]])
+    rhs = -np.vstack((p[:, 3:], adjoint(wall)@q[:, 3:]))
+    return j[:, 3:] + j[:, :3]@np.linalg.solve(system, rhs)[:3]
+
+
+def calibration(t):
+    """Doublet Dirichlet response, normal derivative and K_t of 118.11."""
+    q, p, j = doublet(t)
+    lift = np.linalg.inv(q[:, :3])
+    k = adjoint(j[:, :3]@lift)
+    return j[:, 3:] - adjoint(k)@q[:, 3:], p[:, :3]@lift, k
+
+
+def spacelike_factor(c, t):
+    z = np.sqrt(c*c + t)
+    return z/np.tanh(z) - c
+
+
+def reconstruct_transfers(t1, pi1, t2, pi2):
+    """Use only the known doublet and the two response matrices."""
+    def boundary(t, pi):
+        reference, p, k = calibration(t)
+        difference = hermitian(pi - reference)
+        np.linalg.cholesky(difference)
+        return hermitian(k@np.linalg.solve(difference, adjoint(k)) - p)
+    if not 0 < t1 < t2:
+        raise ValueError("the two transfers must be positive and ordered")
+    b1, b2 = boundary(t1, pi1), boundary(t2, pi2)
+    ratios, axes = eigh(b2, b1)
+    if ratios[0] <= 1 or ratios[-1] >= t2/t1:
+        raise ValueError("the wall response is outside (15)")
+
+    def ratio(c):
+        return spacelike_factor(c, t2)/spacelike_factor(c, t1)
+    # As in the moment test, the bracket is local to this example.
+    c = np.array([brentq(lambda z: ratio(z)-r, -20, 20) for r in ratios])
+    x = (b1@axes)/np.sqrt(spacelike_factor(c, t1))
+    return c, x
+
+
+def spacelike_test(compare):
+    t1, t2, t3 = .125, 1., 2.5
+    c, x = reconstruct_transfers(t1, shoot(t1, WALL, BULK),
+                                 t2, shoot(t2, WALL, BULK))
+    reference, p, k = calibration(t3)
+    boundary = (x*spacelike_factor(c, t3))@adjoint(x)
+    prediction = reference + adjoint(k)@np.linalg.solve(p + boundary, k)
+    print("Singlet localizations:", c)
+    print("Response at transfer", t3)
+    print(np.array2string(prediction, precision=12))
+    print("Trace:", np.trace(prediction).real)
+    if compare:
+        direct = shoot(t3, WALL, BULK)
+        error = np.linalg.norm(prediction-direct)/np.linalg.norm(direct)
+        print("Direct trace:", np.trace(direct).real)
+        print("Relative Frobenius error:", error)
+        assert np.linalg.norm(c-BULK) < 1.e-9
+        assert np.linalg.norm(x@adjoint(x)-WALL@adjoint(WALL)) < 1.e-9
+        assert error < 1.e-9
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--compare", action="store_true")
+    parser.add_argument("--spacelike", action="store_true")
     args = parser.parse_args()
+    if args.spacelike:
+        spacelike_test(args.compare)
+        return
     a, b = interval_moments(WALL, BULK, 2)
     c, x, third = inverse(a, b)
     print("Inverse from moments one and two")
