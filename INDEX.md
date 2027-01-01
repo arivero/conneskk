@@ -8,6 +8,14 @@ The paper states results with their labels; the appendices hold the derivations 
 
 ### 1.1 The counts 9, 10 and 11
 
+The [research plan](STRATEGY.md#research-priorities) and [endpoint route](results/README.md#reading-routes) follow [issue #43](https://github.com/arivero/conneskk/issues/43). Start with the [reflected KK family](results/54_chiral_family_over_the_five_sphere.md) and the [finite algebra and wall inputs](lemmas/22_dirac_operator_as_boundary_condition.md#what-is-input-and-what-is-derived).
+
+The reflected interval gives a Weyl field at ten and a Dirac field at nine. The two charge lifts agree on the light family. The first excited shell gives a squared-charge ratio $7/3$ and a limiting geometric pair threshold ratio $4/3$ after the dipole is included. [Geometric vertex, winding and absolute norms](results/113_reflected_photon_and_winding.md) · [PDF](docs/reflected_photon.pdf) Separate tests follow a calibrated chiral current, the flux torus and the gravitational poles. [Evolution and pair weight](results/issues/35.md) · [Fixed weak pole](results/issues/33.md) · [Mirror normalization](results/issues/34.md) · [Vortex and gravity](results/issues/32.md)
+
+With Minkowski spacetime fixed, a determinant on the two intervals tests which shape is selected by the particle spectrum. In the paired example the lengths have powers $4/9$ and $5/9$ of the area, leaving a growing ten-dimensional window. [Area selection and the critical mass splitting](results/issues/43.md) · [PDF](results/issues/43.pdf) · [Shape selection and its assumptions](results/114_minkowski_aspect_selection.md) · [PDF](docs/minkowski_aspect.pdf) · [Classical KK precedents](paper/LITERATURE.md#the-geometric-photon-and-selection-of-the-interval-lengths-12-december-2026)
+
+The interval calculation follows three generations, their weak currents and candidate scalar partners. [Two limits of the finite KO-six window](paper/two_endpoint_limits.tex)
+
 The [transverse current calculation](results/132_transverse_currents_on_the_localized_membrane_resolution.md) tests which electric lifts on the [localized membrane resolution](results/131_weak_divisors_and_localized_membrane_flux.md) carry a long-distance response. Both matched neutral directions survive in the undeformed throat. Moving the source by a charged weak rotation gives a different response with a logarithmic correction.
 
 The [weak divisor and localized membrane calculation](results/131_weak_divisors_and_localized_membrane_flux.md) follows an electric generator from the large seven-dimensional link to a local orbifold throat. The two fixed weak five-cycles carry different periods. A neutral linearized quadrupole tests the ultraviolet boundary condition of a possible further deformation.
@@ -20,13 +28,7 @@ The [wrapped two-torus](results/issues/d5-thresholds.md) relates the open and cl
 
 For photons of opposite helicity the [tree-level disk form factors](results/issues/disk-ratio.md) separate the string scale from compact thresholds. The D3 comparison uses one rate ratio below the first oscillator pole. On two separated branes the tagged neutral channel fixes the [crossed charged rate ratio](results/issues/disk-ratio.md#8-charged-scattering-on-two-separated-branes). The mixed D5 comparison uses independently calibrated thresholds and a common positive exposure bin. [Can the two photon rates determine the string scale?](paper/disk-ratio.tex) · [PDF](docs/disk-ratio.pdf)
 
-The reflected interval gives a Weyl field at ten and a Dirac field at nine. The two charge lifts agree on the light family. The first excited shell gives a squared-charge ratio $7/3$ and a limiting geometric pair threshold ratio $4/3$ after the dipole is included. [Geometric vertex, winding and absolute norms](results/113_reflected_photon_and_winding.md) · [PDF](docs/reflected_photon.pdf) Separate tests follow a calibrated chiral current, the flux torus and the gravitational poles. [Evolution and pair weight](results/issues/35.md) · [Fixed weak pole](results/issues/33.md) · [Mirror normalization](results/issues/34.md) · [Vortex and gravity](results/issues/32.md)
-
-With Minkowski spacetime fixed, a determinant on the two intervals tests which shape is selected by the particle spectrum. In the paired example the lengths have powers $4/9$ and $5/9$ of the area, leaving a growing ten-dimensional window. [Area selection and the critical mass splitting](results/issues/43.md) · [PDF](results/issues/43.pdf) · [Shape selection and its assumptions](results/114_minkowski_aspect_selection.md) · [PDF](docs/minkowski_aspect.pdf) · [Classical KK precedents](paper/LITERATURE.md#the-geometric-photon-and-selection-of-the-interval-lengths-12-december-2026)
-
 The unit Einstein–Hilbert coefficient occurs at ten for the curvature coupling of the spinning particle. A periodic circle example computes the change in the residue after dimensional reduction. [Supersymmetric curvature residue](docs/susy_curvature_residue.html)
-
-The interval calculation follows three generations, their weak currents and candidate scalar partners. [Two limits of the finite KO-six window](paper/two_endpoint_limits.tex)
 
 The three colour-singlet [form kernels](results/124_lepton_families_as_form_kernels.md) are parallel. A [separate family sphere](results/issues/37.md) gives a derivative coupling through vectorlike mixing. Its extra fermion masses and a transition vertex test the relative sign of the mixings. [Three chiral modes on a sphere and a bound on the extra fermions](paper/family-sphere.tex) · [PDF](docs/family-sphere.pdf)
 
@@ -203,6 +205,12 @@ From lemmas 06, 21 and 22 and the lemmas 35, 36 and 38: SO(30) as the identity c
 ### Strategy: [STRATEGY.md](STRATEGY.md)
 
 - [The question](STRATEGY.md#the-question)
+  - [Research priorities](STRATEGY.md#research-priorities)
+  - [A common fermion test for the two limits](STRATEGY.md#a-common-fermion-test-for-the-two-limits)
+- [The shared ninth direction and the two scales](STRATEGY.md#plan-for-the-shared-ninth-direction-and-the-two-scales)
+- [Supporting calculations and comparisons](STRATEGY.md#supporting-calculations-and-comparisons)
+- [Inputs put in by hand](STRATEGY.md#inputs-put-in-by-hand)
+- [Registered predictions](STRATEGY.md#registered-predictions)
 - [What the corpus already settles](STRATEGY.md#what-the-corpus-already-settles)
 - [Working hypothesis H: the two sheets are a towerless interval](STRATEGY.md#working-hypothesis-h-the-two-sheets-are-a-towerless-interval)
   - [What job 05 settled (T1)](STRATEGY.md#what-job-05-settled-t1)

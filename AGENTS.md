@@ -33,6 +33,8 @@ Judge the purpose of each ticket and each closure plan. A negative result from a
 
 ## What counts as progress
 
+The [research priorities](STRATEGY.md#research-priorities) concern the origin of Connes’ finite geometry in Kaluza–Klein theory and the two limits $9\leftarrow10\to11$. Use the `endpoints` reading route for this question. Flavour relations such as Koide’s are supporting tests when they constrain that construction.
+
 The rules above guard against false claims. This section says what the work aims at. On 26 November 2026 the ledger held 469 proved claims, 14 no-go results and two conjectures, it had no kind for a prediction, and most tickets of that week closed on a check, a scoped negative result or a free coefficient. Careful work drifts towards what a strict referee accepts cheaply. The aim is discovery, and the following rules point the work at it.
 
 **Two outcomes move a STRATEGY item**, in this order of value.

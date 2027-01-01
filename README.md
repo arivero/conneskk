@@ -1,6 +1,8 @@
 # Connes / Kaluza-Klein limits in 9, 10 and 11 dimensions: working folder
 
-The deep index of developments is [INDEX.md](INDEX.md). The machine-readable ledger of claims, dependencies, checks and contradictions is [ledger.pl](ledger.pl).
+Can one Kaluza–Klein geometry give Connes’ finite Standard Model geometry at low energy and explain both $10\to9$ and $10\to11$? [Issue #43](https://github.com/arivero/conneskk/issues/43) tracks this open question. The [research priorities](STRATEGY.md#research-priorities) are to derive the finite algebra and fermion data, and to explain how the same action selects the two limits.
+
+Start with the [endpoint reading route](results/README.md#reading-routes). Run `python3 -I tools/read_step.py endpoints --paths` to list its sources. The [topic index](INDEX.md) and [claim ledger](ledger.pl) cover the wider project.
 
 ## The two limits
 
@@ -55,9 +57,9 @@ The live set, read by agents and by readers:
 2. `lemmas/`: the proofs, one file per lemma (01 to 53, job 04 parked; 31 to 40 are the eleven-dimensional line, moved here on 4 Nov 2026), with [lemmas/README.md](lemmas/README.md) as the table of their main statements; every proved statement is a row of `ledger.pl`.
 3. `results/`: the results whose proof is written there, one file each. Start from the [reading routes](results/README.md#reading-routes) or run `python3 -I tools/read_step.py` to list the questions. The [full catalogue](results/README.md#all-results) includes the specialised cases.
 4. `paper/`: the papers and notes (REVTeX; `make` builds the Phys Rev two-column PDF and a one-column PDF of the same width for phones; `make docs` rebuilds `docs/`), the Supplemental Material built from `lemmas/`, `results/` and `paper/` only, and the two literature records: `paper/LITERATURE.md` (prior work for each claim, with verdicts known / partial / not found) and `paper/NCG_HISTORY.md` (noncommutative geometry in particle physics and its ramifications, to November 2026, beside the closure of the Kaluza-Klein programme).
-5. `current_framework.md`: background note on the current Connes et al. framework, and what truncation reaches (STRATEGY T0b). `d9_masses_fermi_qcd_steer.md`: the steer for the next paper (T13).
+5. [The Connes framework](current_framework.md) explains what truncation reaches (T0b). The [nine-to-four-dimensional mass proposal](d9_masses_fermi_qcd_steer.md) concerns the QCD and Fermi scales after reduction (T13).
 6. `INDEX.md`: the index of the live set by topic.
-7. Open directions: the [GitHub issues](https://github.com/arivero/conneskk/issues) of the repository.
+7. The [research plan](STRATEGY.md#research-priorities) sets the direction. [GitHub issues](https://github.com/arivero/conneskk/issues) track individual questions and calculations.
 
 `historical/` is never read into context (AGENTS.md). It holds, as provenance: `historical/corpus/` (the files the project started from: the consolidated paper *Nine, Ten and Eleven Dimensions*, its three appendices, the finite checks and the research-state notes, all read in full on 4 Nov 2026 with the outcome in `historical/CORPUS_SALVAGE.md`); `historical/reviews/` (the referee reports, verbatim; what they established is written into the lemmas and `results/`); `historical/prompts/` (the prompts of the Astra and Terra jobs); `historical/transcripts/` (the four chat printouts); `historical/11D/` (the plan, the README with the results table and the unfinished file 06 of the eleven-dimensional line); the two dated evaluations and `DUPLICATES.md`.
 

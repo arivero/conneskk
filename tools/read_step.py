@@ -36,7 +36,7 @@ def check_routes(routes):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("topic", nargs="?", help="route name or strategy ID, e.g. scale or T13")
+    parser.add_argument("topic", nargs="?", help="route name or strategy ID, e.g. endpoints or T0")
     parser.add_argument("--paths", action="store_true", help="print just the selected paths")
     parser.add_argument("--check", action="store_true", help="check route files and strategy coverage")
     args = parser.parse_args()
@@ -45,8 +45,9 @@ def main():
         check_routes(routes)
         return
     if args.topic is None:
+        width = max(len(", ".join(items)) for _, items, _, _ in routes)
         for key, strategies, question, _ in routes:
-            print(f"{key:12} {', '.join(strategies):22} {question}")
+            print(f"{key:12} {', '.join(strategies):{width}} {question}")
         return
 
     topic = args.topic.casefold()
